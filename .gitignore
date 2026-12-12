@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.astro/
+
+# Environment variables
+.env
+.env.*
+
+# Test & coverage
+coverage/
+
+# Local scratch & OS files
+.scratch/
+.DS_Store
+*.log
