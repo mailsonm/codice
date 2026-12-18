@@ -1,0 +1,88 @@
+---
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/inter';
+import '@fontsource/noto-serif-hebrew';
+import '@fontsource/gentium-plus';
+import '../styles/tokens.css';
+import '../styles/global.css';
+
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import { buildOpenGraphMeta, withBase } from '../domain/url';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  type?: 'website' | 'article';
+}
+
+const {
+  title,
+  description,
+  path = '/',
+  type = 'website',
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL;
+const siteUrl = Astro.site?.toString() ?? 'https://mailsonm.github.io';
+const og = buildOpenGraphMeta({
+  title,
+  description,
+  path,
+  siteUrl,
+  basePath: base,
+  type,
+});
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{og.title}</title>
+    <meta name="description" content={og.description} />
+    <link rel="canonical" href={og.canonicalUrl} />
+
+    <meta property="og:title" content={og.ogTitle} />
+    <meta property="og:description" content={og.ogDescription} />
+    <meta property="og:type" content={og.ogType} />
+    <meta property="og:url" content={og.ogUrl} />
+    <meta property="og:locale" content="pt_BR" />
+
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg', base)} />
+    <link rel="manifest" href={withBase('/manifest.webmanifest', base)} />
+    <meta name="theme-color" content="#1F4E79" />
+
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('codice_theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.dataset.theme =
+            saved === 'dark' || saved === 'light'
+              ? saved
+              : prefersDark
+                ? 'dark'
+                : 'light';
+        } catch (e) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+    <Header />
+    <main id="main-content" class="container">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      import '../scripts/theme';
+    </script>
+  </body>
+</html>

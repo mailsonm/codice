@@ -1,0 +1,30 @@
+{
+  "slug": "diakonos",
+  "term": "Diakonos",
+  "originalScript": "διάκονος",
+  "transliteration": "diakonos",
+  "language": "grego",
+  "traditionalRendering": "que serve / serva",
+  "directSense": "diácono / diácona, ministro ou emissário oficial de uma comunidade",
+  "philologicalFacts": "Substantivo grego de gênero comum (os dois gêneros usam a mesma forma flexional: ὁ διάκονος / ἡ διάκονος). Em Romanos 16:1, Paulo qualifica Febe como οὖσαν καὶ διάκονον τῆς ἐκκλησίας ('sendo também diácona da assembleia'), usando exatamente o mesmo título ministerial que aplica a si mesmo, a Apolo, a Timóteo e aos diáconos de Filipos.",
+  "misconceptionHistory": "Enquanto as mesmas traduções vertem diakonos por 'ministro' ou 'diácono' quando aplicado a homens, diversas versões em português traduzem o termo em Romanos 16:1 por 'que serve' (Almeida 1911) ou 'serva', apagando o reconhecimento formal do ministério de Febe.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "ROM/16/1"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "pp. 230-231"
+    },
+    {
+      "sourceId": "jewett-2007",
+      "locator": "pp. 944-946"
+    },
+    {
+      "sourceId": "moo-2018",
+      "locator": "pp. 935-937"
+    }
+  ]
+}

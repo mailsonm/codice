@@ -1,0 +1,43 @@
+---
+import PassageReader from '../../components/PassageReader.astro';
+import { canonicalIdToSlug } from '../../domain/canonical';
+import { buildOpenGraphMeta, getPassagePath } from '../../domain/url';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadValidatedCorpus } from '../../lib/content-loader';
+
+export function getStaticPaths() {
+  const corpus = loadValidatedCorpus();
+  return corpus.passages.map((passage) => ({
+    params: { id: canonicalIdToSlug(passage.id) },
+    props: { passage },
+  }));
+}
+
+const { passage } = Astro.props;
+const corpus = loadValidatedCorpus();
+const base = import.meta.env.BASE_URL;
+const siteUrl = Astro.site?.toString() ?? 'https://mailsonm.github.io';
+const routePath = `/passagens/${canonicalIdToSlug(passage.id)}/`;
+const og = buildOpenGraphMeta({
+  title: `${passage.referenceLabel} — Códice`,
+  description: passage.comparisonSummary,
+  path: routePath,
+  siteUrl,
+  basePath: base,
+  type: 'article',
+});
+---
+
+<BaseLayout
+  title={og.title}
+  description={og.description}
+  path={routePath}
+  type="article"
+>
+  <PassageReader
+    passage={passage}
+    canonicalUrl={og.canonicalUrl}
+    dossierMap={corpus.dossierMap}
+    sourceMap={corpus.sourceMap}
+  />
+</BaseLayout>

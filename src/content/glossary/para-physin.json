@@ -1,0 +1,30 @@
+{
+  "slug": "para-physin",
+  "term": "Para physin",
+  "originalScript": "παρὰ φύσιν",
+  "transliteration": "para physin",
+  "language": "grego",
+  "traditionalRendering": "contra a natureza",
+  "directSense": "além do costumeiro, fora do padrão social ou da ordem convencionada (physis)",
+  "philologicalFacts": "Expressão preposicional formada por παρά (para, ao lado de / além de) + φύσις (physis, natureza, caráter inato, costume ou ordem estabelecida). O mesmo Paulo usa para physin em Romanos 11:24 para descrever a ação de Deus ao enxertar ramos de oliveira brava 'contra a natureza' (isto é, além do processo agrícola comum), sem qualquer conotação de pecado.",
+  "misconceptionHistory": "Lida pela tradição posterior através da lei natural escolástica, a expressão passou a significar violação metafísica da biologia humana, apagando seu uso flexível no próprio texto de Romanos e no estoicismo popular do século I.",
+  "consensusLevel": "debate-ativo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "ROM/1/26-27"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 1069"
+    },
+    {
+      "sourceId": "brooten-1996",
+      "locator": "pp. 239-253"
+    },
+    {
+      "sourceId": "jewett-2007",
+      "locator": "pp. 174-180"
+    }
+  ]
+}

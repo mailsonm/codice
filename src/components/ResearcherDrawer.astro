@@ -1,0 +1,105 @@
+---
+import type { BibliographySource, KeyTerm } from '../domain/schemas';
+import { getGlossaryPath } from '../domain/url';
+
+interface Props {
+  term: KeyTerm;
+  sourceMap: Map<string, BibliographySource>;
+}
+
+const { term, sourceMap } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const isRtl = term.language === 'hebraico' || term.language === 'aramaico';
+const langCode =
+  term.language === 'hebraico'
+    ? 'he'
+    : term.language === 'aramaico'
+      ? 'arc'
+      : 'el';
+---
+
+<dialog
+  class="researcher-dialog"
+  data-term-dialog={term.id}
+  aria-labelledby={`dialog-title-${term.id}`}
+>
+  <div class="dialog-header">
+    <div>
+      <p class="muted" style="margin: 0 0 0.25rem;">Camada de Pesquisadores</p>
+      <h2 id={`dialog-title-${term.id}`} style="margin: 0;">
+        {term.surfacePtBr}
+      </h2>
+    </div>
+    <button
+      type="button"
+      class="btn"
+      data-dialog-close
+      aria-label={`Fechar análise de ${term.surfacePtBr}`}
+    >
+      Fechar
+    </button>
+  </div>
+
+  <div class="original-block">
+    <p
+      dir={isRtl ? 'rtl' : 'ltr'}
+      lang={langCode}
+      class={isRtl ? 'script-hebrew' : 'script-greek'}
+      style="margin: 0 0 0.35rem;"
+    >
+      {term.originalScript}
+    </p>
+    <p style="margin: 0;">
+      <strong>Transliteração:</strong> <em>{term.transliteration}</em> ·{' '}
+      <strong>Sentido lexical direto:</strong> {term.literalMeaning}
+    </p>
+  </div>
+
+  <section>
+    <h3>Fatos Filológicos</h3>
+    <p>{term.philologicalFacts}</p>
+  </section>
+
+  <section>
+    <h3>Análise Acadêmica</h3>
+    <p>{term.scholarlyAnalysis}</p>
+  </section>
+
+  {
+    term.divergences && (
+      <section>
+        <h3>Divergências Documentadas</h3>
+        <p>{term.divergences}</p>
+      </section>
+    )
+  }
+
+  {
+    term.glossarySlug && (
+      <p>
+        <a href={getGlossaryPath(term.glossarySlug, base)}>
+          Ver verbete completo no Dicionário de Equívocos →
+        </a>
+      </p>
+    )
+  }
+
+  <section>
+    <h3>Fontes Bibliográficas</h3>
+    <ul>
+      {
+        term.bibliography.map((ref) => {
+          const source = sourceMap.get(ref.sourceId);
+          return (
+            <li>
+              {source
+                ? `${source.authors.join(', ')} (${source.year}). ${source.title}.`
+                : ref.sourceId}
+              {ref.locator ? ` (${ref.locator})` : ''}
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+</dialog>

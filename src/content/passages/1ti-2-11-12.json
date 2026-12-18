@@ -1,0 +1,94 @@
+{
+  "id": "1TI/2/11-12",
+  "dossierSlugs": [
+    "genero-e-papel-da-mulher"
+  ],
+  "bookTitlePtBr": "1 Timóteo",
+  "referenceLabel": "1 Timóteo 2:11-12",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "γυνὴ ἐν ἡσυχίᾳ μανθανέτω ἐν πάσῃ ὑποταγῇ· διδάσκειν δὲ γυναικὶ οὐκ ἐπιτρέπω, οὐδὲ αὐθεντεῖν ἀνδρός, ἀλλʼ εἶναι ἐν ἡσυχίᾳ.",
+  "transliterationPtBr": "gynē en hēsuchia manthanetō en pasē hypotagē; didaskein de gynaiki ouk epitrepō, oude authentein andros, all' einai en hēsuchia",
+  "directTranslation": "Que a mulher aprenda em quietude, com toda a submissão ordenada; porém, não estou permitindo à mulher ensinar, nem exercer domínio arbitrário sobre um homem, mas permanecer em quietude.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "A mulher aprenda em silêncio, com toda a sujeição. Não permito, porém, que a mulher ensine, nem use de autoridade sobre o marido, mas que esteja em silêncio."
+  },
+  "comparisonSummary": "A tradução tradicional transforma 'hēsuchia' (quietude/serenidade de aprendiz) em 'silêncio' absoluto, universaliza o verbo no presente 'não estou permitindo' ('epitrepō') e suaviza o hápax raro 'authentein' como 'usar de autoridade' legítima.",
+  "historicalContext": "Escrita para enfrentar falsos ensinos específicos em Éfeso (1 Timóteo 1:3-7; 5:13), cidade marcada pelo culto a Ártemis e por tensões domésticas, a carta dirige uma instrução pontual sobre postura de aprendizagem e conflitos de autoridade na assembleia.",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Este é um dos textos mais debatidos da exegese contemporânea. Estudiosos como Cynthia Long Westfall e Philip Payne sustentam que o presente 'epitrepō' ('não estou permitindo'), combinado com o hápax 'authentein' (exercer domínio arbitrário ou usurpado), restringe apenas um abuso local em Éfeso. Já comentaristas como William Mounce e Andreas Köstenberger defendem que a ligação com Gênesis 2–3 (vv. 13-14) estabelece uma proibição permanente de mulheres exercerem ensino e autoridade doutrinária sobre homens na igreja.",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hesuchia",
+      "surfacePtBr": "quietude",
+      "originalScript": "ἡσυχίᾳ",
+      "transliteration": "hēsuchia",
+      "language": "grego",
+      "literalMeaning": "quietude, tranquilidade, sossego",
+      "philologicalFacts": "Substantivo feminino (ἡσυχία) diferente de σιγή (sigē, silêncio absoluto). No mesmo capítulo (v. 2), o autor usa o adjetivo cognato (ἡσύχιος) para pedir que todos os cristãos levem uma vida 'tranquila e sossegada'.",
+      "scholarlyAnalysis": "No contexto de aprendizagem rabínica e greco-romana, aprender 'en hēsuchia' significava ouvir sem interromper ou causar tumulto, e não mudez permanente.",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 440"
+        },
+        {
+          "sourceId": "payne-2009",
+          "locator": "pp. 312-316"
+        }
+      ]
+    },
+    {
+      "id": "authentein",
+      "surfacePtBr": "exercer domínio arbitrário",
+      "originalScript": "αὐθεντεῖν",
+      "transliteration": "authentein",
+      "language": "grego",
+      "literalMeaning": "dominar, agir por conta própria com poder",
+      "philologicalFacts": "Única ocorrência (hápax legômeno) em todo o Novo Testamento. O autor evita o verbo padrão de Paulo para autoridade eclesial legítima (ἐξουσιάζω) e escolhe um termo raro de forte carga de dominação unilateral na koiné.",
+      "scholarlyAnalysis": "A escolha lexical sugere que o alvo da restrição não é toda liderança feminina — já que Paulo elogia profetisas e líderes como Febe e Júnia em Romanos 16 —, mas uma forma específica de usurpação ou domínio.",
+      "divergences": "Köstenberger argumenta que a conjunção 'oude' liga dois elementos positivos/neutros ('ensinar' e 'exercer autoridade'), enquanto Payne e Westfall apontam que 'authentein' mantém sentido negativo ou de dominação excessiva na maioria dos paralelos antigos.",
+      "glossarySlug": "authentein",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 150"
+        },
+        {
+          "sourceId": "westfall-2016",
+          "locator": "pp. 291-306"
+        },
+        {
+          "sourceId": "kostenberger-2016",
+          "locator": "pp. 121-166"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "1 Tim 2:11-12"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "1 Tim 2:11-12"
+    },
+    {
+      "sourceId": "mounce-2000",
+      "locator": "pp. 117-130"
+    },
+    {
+      "sourceId": "westfall-2016",
+      "locator": "pp. 279-312"
+    },
+    {
+      "sourceId": "payne-2009",
+      "locator": "pp. 291-359"
+    }
+  ]
+}

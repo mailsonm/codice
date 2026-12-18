@@ -1,0 +1,85 @@
+{
+  "id": "GEN/19/1-11",
+  "dossierSlugs": [
+    "sexualidade-e-relacoes-homoafetivas"
+  ],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 19:1-11",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיִּקְרְאוּ אֶל־לוֹט וַיֹּאמְרוּ לוֹ אַיֵּה הָאֲנָשִׁים אֲשֶׁר־בָּאוּ אֵלֶיךָ הַלָּיְלָה הוֹצִיאֵם אֵלֵינוּ וְנֵדְעָה אֹתָם",
+  "transliterationPtBr": "vayiqre'u el-Lot vayomru lo ayeh ha'anashim asher-ba'u elekha halaylah hotsi'em eleinu venêd'ah otam",
+  "directTranslation": "E chamaram a Ló e lhe disseram: Onde estão os homens que vieram a ti esta noite? Faze-os sair para nós, para que os conheçamos pela força.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E chamaram a Ló, e disseram-lhe: Onde estão os homens que a ti vieram nesta noite? Traze-os fora a nós, para que os conheçamos."
+  },
+  "comparisonSummary": "A leitura isolada do verbo 'conhecer' como sinônimo de relação homoafetiva consensual apaga o cenário de violência coletiva, estupro de guerra/humilhação e violação do código sagrado de hospitalidade.",
+  "historicalContext": "No Antigo Oriente Próximo, a hospitalidade ao estrangeiro sob o teto de um anfitrião era um dever inviolável. A narrativa de Sodoma (Gênesis 19:1-11) apresenta uma multidão inteira cercando a casa de Ló para subjugar sexualmente os visitantes — padrão também visto em Juízes 19 e explicitamente reinterpretado por Ezequiel 16:49 como arrogância e crueldade social.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [
+    "EZK/16/49"
+  ],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "anashim",
+      "surfacePtBr": "os homens",
+      "originalScript": "הָאֲנָשִׁים",
+      "transliteration": "ha'anashim",
+      "language": "hebraico",
+      "literalMeaning": "os homens, os varões",
+      "philologicalFacts": "Substantivo plural com artigo definido (אֲנָשִׁים, anashim). No versículo 4, o texto enfatiza que 'todos os homens da cidade, desde o jovem até o velho, todo o povo de toda a extremidade', cercaram a casa.",
+      "scholarlyAnalysis": "A totalidade da população masculina indica um ato coletivo de hostilidade cívica contra estrangeiros vulneráveis, não uma expressão de afeto ou orientação sexual.",
+      "bibliography": [
+        {
+          "sourceId": "bdb-1906",
+          "locator": "p. 35"
+        },
+        {
+          "sourceId": "wenham-1994",
+          "locator": "pp. 54-56"
+        }
+      ]
+    },
+    {
+      "id": "yada",
+      "surfacePtBr": "conheçamos pela força",
+      "originalScript": "וְנֵדְעָה",
+      "transliteration": "venêd'ah (raiz y-d-')",
+      "language": "hebraico",
+      "literalMeaning": "para que conheçamos",
+      "philologicalFacts": "Imperfeito coortativo do verbo יָדַע (yada, conhecer), que ocorre mais de 940 vezes na Bíblia Hebraica, geralmente com sentido cognitivo e cerca de uma dezena de vezes como eufemismo para ato sexual.",
+      "scholarlyAnalysis": "No contexto de cerco noturno e ameaça à integridade da casa (v. 9), a intenção declarada é humilhação e agressão sexual coletiva contra forasteiros, prática documentada no Antigo Oriente Próximo para submeter inimigos.",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 390-392"
+        },
+        {
+          "sourceId": "nissinen-1998",
+          "locator": "pp. 45-49"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Gen 19:5"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Gen 19:5"
+    },
+    {
+      "sourceId": "wenham-1994",
+      "locator": "pp. 53-58"
+    },
+    {
+      "sourceId": "nissinen-1998",
+      "locator": "pp. 45-50"
+    }
+  ]
+}

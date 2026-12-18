@@ -1,0 +1,284 @@
+[
+  {
+    "id": "oshb-wlc",
+    "authors": [
+      "Open Scriptures Hebrew Bible Project",
+      "Westminster Leningrad Codex"
+    ],
+    "title": "Westminster Leningrad Codex (WLC) / Open Scriptures Hebrew Bible (OSHB)",
+    "year": 2023,
+    "publisher": "Open Scriptures",
+    "type": "primary-edition",
+    "identifier": "CC BY 4.0 / Public Domain"
+  },
+  {
+    "id": "sr-gnt-2023",
+    "authors": [
+      "Alan Bunning"
+    ],
+    "title": "Statistical Restoration Greek New Testament (SR GNT)",
+    "year": 2023,
+    "publisher": "Center for New Testament Restoration",
+    "type": "primary-edition",
+    "identifier": "CC BY 4.0"
+  },
+  {
+    "id": "almeida-1911",
+    "authors": [
+      "João Ferreira de Almeida"
+    ],
+    "title": "Bíblia Sagrada — Edição Revista e Corrigida (Almeida Clássica)",
+    "year": 1911,
+    "publisher": "Sociedade Bíblica Britânica e Estrangeira",
+    "type": "primary-edition",
+    "identifier": "Domínio Público"
+  },
+  {
+    "id": "bdag-2000",
+    "authors": [
+      "Walter Bauer",
+      "Frederick W. Danker",
+      "William F. Arndt",
+      "F. Wilbur Gingrich"
+    ],
+    "title": "A Greek-English Lexicon of the New Testament and Other Early Christian Literature (3rd ed.)",
+    "year": 2000,
+    "publisher": "University of Chicago Press",
+    "type": "lexicon",
+    "identifier": "ISBN 978-0226039336"
+  },
+  {
+    "id": "halot-2000",
+    "authors": [
+      "Ludwig Koehler",
+      "Walter Baumgartner"
+    ],
+    "title": "The Hebrew and Aramaic Lexicon of the Old Testament",
+    "year": 2000,
+    "publisher": "Brill",
+    "type": "lexicon",
+    "identifier": "ISBN 978-9004140370"
+  },
+  {
+    "id": "bdb-1906",
+    "authors": [
+      "Francis Brown",
+      "S. R. Driver",
+      "Charles A. Briggs"
+    ],
+    "title": "A Hebrew and English Lexicon of the Old Testament",
+    "year": 1906,
+    "publisher": "Clarendon Press",
+    "type": "lexicon"
+  },
+  {
+    "id": "martin-1995",
+    "authors": [
+      "Dale B. Martin"
+    ],
+    "title": "The Corinthian Body",
+    "year": 1995,
+    "publisher": "Yale University Press",
+    "type": "book",
+    "identifier": "ISBN 978-0300081725"
+  },
+  {
+    "id": "martin-1996",
+    "authors": [
+      "Dale B. Martin"
+    ],
+    "title": "Arsenokoitēs and Malakos: Meanings and Consequences (in Biblical Ethics and Homosexuality)",
+    "year": 1996,
+    "publisher": "Westminster John Knox Press",
+    "type": "article",
+    "identifier": "ISBN 978-0664256388"
+  },
+  {
+    "id": "nissinen-1998",
+    "authors": [
+      "Martti Nissinen"
+    ],
+    "title": "Homoeroticism in the Biblical World: A Historical Perspective",
+    "year": 1998,
+    "publisher": "Fortress Press",
+    "type": "book",
+    "identifier": "ISBN 978-0800629854"
+  },
+  {
+    "id": "milgrom-2000",
+    "authors": [
+      "Jacob Milgrom"
+    ],
+    "title": "Leviticus 17–22: A New Translation with Introduction and Commentary (Anchor Bible)",
+    "year": 2000,
+    "publisher": "Doubleday",
+    "type": "commentary",
+    "identifier": "ISBN 978-0385412551"
+  },
+  {
+    "id": "brooten-1996",
+    "authors": [
+      "Bernadette J. Brooten"
+    ],
+    "title": "Love Between Women: Early Christian Responses to Female Homoeroticism",
+    "year": 1996,
+    "publisher": "University of Chicago Press",
+    "type": "book",
+    "identifier": "ISBN 978-0226075921"
+  },
+  {
+    "id": "jewett-2007",
+    "authors": [
+      "Robert Jewett"
+    ],
+    "title": "Romans: A Commentary (Hermeneia)",
+    "year": 2007,
+    "publisher": "Fortress Press",
+    "type": "commentary",
+    "identifier": "ISBN 978-0800660840"
+  },
+  {
+    "id": "wenham-1994",
+    "authors": [
+      "Gordon J. Wenham"
+    ],
+    "title": "Genesis 16–50 (Word Biblical Commentary)",
+    "year": 1994,
+    "publisher": "Word Books",
+    "type": "commentary",
+    "identifier": "ISBN 978-0849902017"
+  },
+  {
+    "id": "block-1997",
+    "authors": [
+      "Daniel I. Block"
+    ],
+    "title": "The Book of Ezekiel: Chapters 1–24 (NICOT)",
+    "year": 1997,
+    "publisher": "Eerdmans",
+    "type": "commentary",
+    "identifier": "ISBN 978-0802825353"
+  },
+  {
+    "id": "gagnon-2001",
+    "authors": [
+      "Robert A. J. Gagnon"
+    ],
+    "title": "The Bible and Homosexual Practice: Texts and Hermeneutics",
+    "year": 2001,
+    "publisher": "Abingdon Press",
+    "type": "book",
+    "identifier": "ISBN 978-0687022793"
+  },
+  {
+    "id": "brownson-2013",
+    "authors": [
+      "James V. Brownson"
+    ],
+    "title": "Bible, Gender, Sexuality: Reframing the Church's Debate on Same-Sex Relationships",
+    "year": 2013,
+    "publisher": "Eerdmans",
+    "type": "book",
+    "identifier": "ISBN 978-0802868633"
+  },
+  {
+    "id": "walsh-2001",
+    "authors": [
+      "Jerome T. Walsh"
+    ],
+    "title": "Leviticus 18:22 and 20:13: Who Is Doing What to Whom?",
+    "year": 2001,
+    "publisher": "Journal of Biblical Literature",
+    "type": "article",
+    "identifier": "JBL 120/2, pp. 201–209"
+  },
+  {
+    "id": "trible-1978",
+    "authors": [
+      "Phyllis Trible"
+    ],
+    "title": "God and the Rhetoric of Sexuality",
+    "year": 1978,
+    "publisher": "Fortress Press",
+    "type": "book",
+    "identifier": "ISBN 978-0800604646"
+  },
+  {
+    "id": "alter-1996",
+    "authors": [
+      "Robert Alter"
+    ],
+    "title": "Genesis: Translation and Commentary",
+    "year": 1996,
+    "publisher": "W. W. Norton & Company",
+    "type": "commentary",
+    "identifier": "ISBN 978-0393039818"
+  },
+  {
+    "id": "epp-2005",
+    "authors": [
+      "Eldon Jay Epp"
+    ],
+    "title": "Junia: The First Woman Apostle",
+    "year": 2005,
+    "publisher": "Fortress Press",
+    "type": "book",
+    "identifier": "ISBN 978-0800637712"
+  },
+  {
+    "id": "moo-2018",
+    "authors": [
+      "Douglas J. Moo"
+    ],
+    "title": "The Letter to the Romans (NICNT, 2nd ed.)",
+    "year": 2018,
+    "publisher": "Eerdmans",
+    "type": "commentary",
+    "identifier": "ISBN 978-0802871213"
+  },
+  {
+    "id": "mounce-2000",
+    "authors": [
+      "William D. Mounce"
+    ],
+    "title": "Pastoral Epistles (Word Biblical Commentary)",
+    "year": 2000,
+    "publisher": "Thomas Nelson",
+    "type": "commentary",
+    "identifier": "ISBN 978-0849902451"
+  },
+  {
+    "id": "westfall-2016",
+    "authors": [
+      "Cynthia Long Westfall"
+    ],
+    "title": "Paul and Gender: Reclaiming the Apostle's Vision for Men and Women in Christ",
+    "year": 2016,
+    "publisher": "Baker Academic",
+    "type": "book",
+    "identifier": "ISBN 978-0801097942"
+  },
+  {
+    "id": "payne-2009",
+    "authors": [
+      "Philip B. Payne"
+    ],
+    "title": "Man and Woman, One in Christ: An Exegetical and Theological Study of Paul's Letters",
+    "year": 2009,
+    "publisher": "Zondervan",
+    "type": "book",
+    "identifier": "ISBN 978-0310219880"
+  },
+  {
+    "id": "kostenberger-2016",
+    "authors": [
+      "Andreas J. Köstenberger",
+      "Thomas R. Schreiner"
+    ],
+    "title": "Women in the Church: An Interpretation and Application of 1 Timothy 2:9–15 (3rd ed.)",
+    "year": 2016,
+    "publisher": "Crossway",
+    "type": "book",
+    "identifier": "ISBN 978-1433549410"
+  }
+]

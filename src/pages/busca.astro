@@ -1,0 +1,29 @@
+---
+import SearchWidget from '../components/SearchWidget.astro';
+import { isSafeHttpsUrl } from '../domain/sanitize';
+import { withBase } from '../domain/url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL;
+const rawFeedbackUrl = import.meta.env.PUBLIC_FEEDBACK_FORM_URL as string | undefined;
+const feedbackUrl =
+  rawFeedbackUrl && isSafeHttpsUrl(rawFeedbackUrl)
+    ? rawFeedbackUrl
+    : withBase('/metodologia/#feedback', base);
+---
+
+<BaseLayout
+  title="Busca — Códice"
+  description="Pesquise dossiês, passagens bíblicas em USFM, termos originais e verbetes do Dicionário de Equívocos."
+  path="/busca/"
+>
+  <section class="measure" style="margin-bottom: 1.5rem;">
+    <h1>Buscar no Códice</h1>
+    <p>
+      A busca é insensível a acentos e pontuações — pesquise por tema,
+      referência (ex.: <code>1co 6:9</code>), transliteração ou termo-chave.
+    </p>
+  </section>
+
+  <SearchWidget feedbackUrl={feedbackUrl} />
+</BaseLayout>

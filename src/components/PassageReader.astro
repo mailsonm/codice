@@ -1,0 +1,215 @@
+---
+import { formatCanonicalPtBr } from '../domain/canonical';
+import {
+  buildHighlightedSegments,
+  formatComparisonShareText,
+} from '../domain/comparison';
+import type { BibliographySource, Dossier, Passage } from '../domain/schemas';
+import { getDossierPath, getPassagePath } from '../domain/url';
+import ConsensusBadge from './ConsensusBadge.astro';
+import ResearcherDrawer from './ResearcherDrawer.astro';
+
+interface Props {
+  passage: Passage;
+  canonicalUrl: string;
+  dossierMap: Map<string, Dossier>;
+  sourceMap: Map<string, BibliographySource>;
+}
+
+const { passage, canonicalUrl, dossierMap, sourceMap } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const isRtl =
+  passage.language === 'hebraico' || passage.language === 'aramaico';
+const langCode =
+  passage.language === 'hebraico'
+    ? 'he'
+    : passage.language === 'aramaico'
+      ? 'arc'
+      : 'el';
+
+const segments = buildHighlightedSegments(
+  passage.directTranslation,
+  passage.keyTerms,
+);
+const shareText = formatComparisonShareText(passage, canonicalUrl);
+---
+
+<article class="measure">
+  <header>
+    <p class="pill-row">
+      {
+        passage.dossierSlugs.map((slug) => {
+          const dossier = dossierMap.get(slug);
+          return (
+            <a href={getDossierPath(slug, base)}>
+              ← {dossier ? dossier.title : slug}
+            </a>
+          );
+        })
+      }
+    </p>
+    <h1>{passage.referenceLabel}</h1>
+    <ConsensusBadge
+      consensusLevel={passage.consensusLevel}
+      editorialStatus={passage.editorialStatus}
+    />
+  </header>
+
+  <section class="original-block" aria-label="Bloco Original Transliterado">
+    <p class="muted" style="margin: 0 0 0.4rem;">
+      Texto original ({passage.sourceEdition})
+    </p>
+    <p
+      dir={isRtl ? 'rtl' : 'ltr'}
+      lang={langCode}
+      class={isRtl ? 'script-hebrew' : 'script-greek'}
+      style="margin: 0 0 0.5rem;"
+    >
+      {passage.originalText}
+    </p>
+    <p style="margin: 0;">
+      <strong>Transliteração PT-BR:</strong> <em>{passage.transliterationPtBr}</em>
+    </p>
+  </section>
+
+  <div class="pill-row" style="margin-bottom: 1rem;">
+    <button
+      type="button"
+      class="btn"
+      data-compare-toggle
+      aria-pressed="false"
+    >
+      Modo Comparativo (Tradicional vs. Original)
+    </button>
+    <button
+      type="button"
+      class="btn"
+      data-copy-comparison
+      data-share-text={shareText}
+    >
+      Copiar comparativo
+    </button>
+  </div>
+
+  <section class="card" data-direct-panel>
+    <h2>Leitura Direta</h2>
+    <p class="biblical-text">
+      {
+        segments.map((segment) =>
+          segment.type === 'term' ? (
+            <button
+              type="button"
+              class="key-term-btn"
+              data-key-term-trigger={segment.term.id}
+            >
+              {segment.text}
+            </button>
+          ) : (
+            segment.text
+          ),
+        )
+      }
+    </p>
+    <p class="muted" style="margin-bottom: 0;">
+      Toque nos termos destacados para abrir a Camada de Pesquisadores.
+    </p>
+  </section>
+
+  <section class="compare-grid" data-compare-panel hidden>
+    <div class="card">
+      <h3>{passage.traditionalBaseline.edition}</h3>
+      <p class="biblical-text">{passage.traditionalBaseline.text}</p>
+    </div>
+    <div class="card">
+      <h3>Leitura Direta (Códice)</h3>
+      <p class="biblical-text">{passage.directTranslation}</p>
+    </div>
+  </section>
+
+  <section style="margin-top: 1.75rem;">
+    <h2>Síntese do Deslocamento de Sentido</h2>
+    <p>{passage.comparisonSummary}</p>
+  </section>
+
+  <section>
+    <h2>Contexto Histórico-Filológico</h2>
+    <p>{passage.historicalContext}</p>
+  </section>
+
+  {
+    passage.divergences && (
+      <section>
+        <h2>Divergências Acadêmicas</h2>
+        <p>{passage.divergences}</p>
+      </section>
+    )
+  }
+
+  {
+    passage.criticalCitations.length > 0 && (
+      <section>
+        <h2>Notas Analíticas sobre Traduções Modernas</h2>
+        {passage.criticalCitations.map((citation) => (
+          <div class="citation-card">
+            <p style="margin-top: 0;">
+              <strong>
+                {citation.sourceEdition}
+                {citation.editionYear ? ` (${citation.editionYear})` : ''}:
+              </strong>{' '}
+              “{citation.quotedFragment}”
+            </p>
+            <p class="muted" style="font-size: 0.85rem;">
+              Atribuição: {citation.attribution}
+            </p>
+            <p style="margin-bottom: 0;">{citation.analyticalNote}</p>
+          </div>
+        ))}
+      </section>
+    )
+  }
+
+  {
+    passage.companionRefs.length > 0 && (
+      <section>
+        <h2>Passagens Relacionadas</h2>
+        <ul>
+          {passage.companionRefs.map((ref) => (
+            <li>
+              <a href={getPassagePath(ref, base)}>{formatCanonicalPtBr(ref)}</a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section>
+    <h2>Bibliografia da Passagem</h2>
+    <ul>
+      {
+        passage.bibliography.map((ref) => {
+          const source = sourceMap.get(ref.sourceId);
+          return (
+            <li>
+              {source
+                ? `${source.authors.join(', ')} (${source.year}). ${source.title}.`
+                : ref.sourceId}
+              {ref.locator ? ` (${ref.locator})` : ''}
+            </li>
+          );
+        })
+      }
+    </ul>
+  </section>
+
+  {
+    passage.keyTerms.map((term) => (
+      <ResearcherDrawer term={term} sourceMap={sourceMap} />
+    ))
+  }
+</article>
+
+<script>
+  import '../scripts/passage-reader';
+</script>

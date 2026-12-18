@@ -1,0 +1,114 @@
+---
+import ConsensusBadge from '../../components/ConsensusBadge.astro';
+import { formatCanonicalPtBr } from '../../domain/canonical';
+import { getPassagePath, withBase } from '../../domain/url';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadValidatedCorpus } from '../../lib/content-loader';
+
+export function getStaticPaths() {
+  const corpus = loadValidatedCorpus();
+  return corpus.glossary.map((entry) => ({
+    params: { slug: entry.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const corpus = loadValidatedCorpus();
+const base = import.meta.env.BASE_URL;
+
+const isRtl = entry.language === 'hebraico' || entry.language === 'aramaico';
+const langCode =
+  entry.language === 'hebraico'
+    ? 'he'
+    : entry.language === 'aramaico'
+      ? 'arc'
+      : 'el';
+---
+
+<BaseLayout
+  title={`${entry.term} — Dicionário de Equívocos — Códice`}
+  description={entry.directSense}
+  path={`/dicionario/${entry.slug}/`}
+  type="article"
+>
+  <article class="measure">
+    <p>
+      <a href={withBase('/dicionario/', base)}>← Voltar ao Dicionário</a>
+    </p>
+    <h1>{entry.term}</h1>
+    <ConsensusBadge
+      consensusLevel={entry.consensusLevel}
+      editorialStatus={entry.editorialStatus}
+    />
+
+    <div class="original-block">
+      <p
+        dir={isRtl ? 'rtl' : 'ltr'}
+        lang={langCode}
+        class={isRtl ? 'script-hebrew' : 'script-greek'}
+        style="margin: 0 0 0.4rem;"
+      >
+        {entry.originalScript}
+      </p>
+      <p style="margin: 0;">
+        <strong>Transliteração:</strong> <em>{entry.transliteration}</em> ·{' '}
+        <strong>Idioma:</strong> {entry.language}
+      </p>
+    </div>
+
+    <section>
+      <h2>Tradução Tradicional vs. Sentido Direto</h2>
+      <p>
+        <strong>Tradução tradicional comum:</strong> {entry.traditionalRendering}
+      </p>
+      <p>
+        <strong>Sentido direto:</strong> {entry.directSense}
+      </p>
+    </section>
+
+    <section>
+      <h2>Fatos Filológicos</h2>
+      <p>{entry.philologicalFacts}</p>
+    </section>
+
+    <section>
+      <h2>Histórico do Equívoco</h2>
+      <p>{entry.misconceptionHistory}</p>
+    </section>
+
+    <section>
+      <h2>Passagens Relacionadas</h2>
+      <ul>
+        {
+          entry.relatedPassages.map((passageId) => (
+            <li>
+              <a href={getPassagePath(passageId, base)}>
+                {formatCanonicalPtBr(passageId)}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section>
+      <h2>Bibliografia</h2>
+      <ul>
+        {
+          entry.bibliography.map((ref) => {
+            const source = corpus.sourceMap.get(ref.sourceId);
+            return (
+              <li>
+                {source
+                  ? `${source.authors.join(', ')} (${source.year}). ${source.title}.`
+                  : ref.sourceId}
+                {ref.locator ? ` (${ref.locator})` : ''}
+              </li>
+            );
+          })
+        }
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

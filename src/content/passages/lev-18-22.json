@@ -1,0 +1,86 @@
+{
+  "id": "LEV/18/22",
+  "dossierSlugs": [
+    "sexualidade-e-relacoes-homoafetivas"
+  ],
+  "bookTitlePtBr": "Levítico",
+  "referenceLabel": "Levítico 18:22",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וְאֶת־זָכָר לֹא תִשְׁכַּב מִשְׁכְּבֵי אִשָּׁה תּוֹעֵבָה הִוא",
+  "transliterationPtBr": "ve'et-zakhar lo tishkav mishkevei ishah to'evah hi",
+  "directTranslation": "E com um indivíduo do sexo masculino não te deitarás nos leitos de uma mulher; é uma abominação ritual.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Com varão não te deitarás, como se fosse mulher: abominação é."
+  },
+  "comparisonSummary": "A tradução tradicional suaviza a sintaxe rara 'mishkevei ishah' ('leitos de uma mulher') e verte 'to'evah' como 'abominação' moral absoluta, obscurecendo o vocabulário de pureza cultual e fronteiras sacerdotais do Código de Santidade.",
+  "historicalContext": "Levítico 18 integra o chamado Código de Santidade (Levítico 17–26), dirigido aos homens israelitas com o objetivo de preservar a pureza ritual da terra e distinguir Israel das práticas atribuídas ao Egito e a Canaã (v. 3), no mesmo capítulo que proíbe relações durante a menstruação e o uso de tecidos mistos ou sementes mistas em capítulos adjacentes.",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Pesquisadores divergem sobre o alcance exato de 'mishkevei ishah': Jerome Walsh argumenta que a construção visa proteger a honra masculina contra a submissão sexual de outro homem livre no papel social atribuído à mulher, enquanto Jacob Milgrom restringe a aplicação ao território de Israel e outros intérpretes a leem como proibição universal permanente.",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "mishkevei-ishah",
+      "surfacePtBr": "nos leitos de uma mulher",
+      "originalScript": "מִשְׁכְּבֵי אִשָּׁה",
+      "transliteration": "mishkevei ishah",
+      "language": "hebraico",
+      "literalMeaning": "os leitos/deitares de uma mulher (plural construto)",
+      "philologicalFacts": "Construção idiomática incomum usando o plural de מִשְׁכָּב (mishkav, leito/ato de deitar-se). Fora de Levítico 18:22 e 20:13, aparece apenas em Gênesis 49:4 (referindo-se à violação do leito paterno).",
+      "scholarlyAnalysis": "A expressão não equivale simplesmente a 'como se fosse mulher', mas remete ao domínio ou estatuto sexual reservado ao leito de uma mulher sob a lógica patriarcal antiga.",
+      "divergences": "Autores debatem se o foco é a inversão de papéis de gênero e status masculino (Walsh) ou o desperdício de sêmen e a mistura de categorias na teologia sacerdotal (Milgrom).",
+      "bibliography": [
+        {
+          "sourceId": "milgrom-2000",
+          "locator": "pp. 1565-1569"
+        },
+        {
+          "sourceId": "walsh-2001",
+          "locator": "pp. 201-209"
+        }
+      ]
+    },
+    {
+      "id": "toevah",
+      "surfacePtBr": "abominação ritual",
+      "originalScript": "תּוֹעֵבָה",
+      "transliteration": "to'evah",
+      "language": "hebraico",
+      "literalMeaning": "coisa repulsiva, tabu cultual",
+      "philologicalFacts": "Substantivo feminino usado em todo o Pentateuco para designar tanto práticas idólatras e injustiças quanto alimentos impuros (Deuteronômio 14:3) e animais defeituosos em sacrifício.",
+      "scholarlyAnalysis": "No Código de Santidade, o termo marca a transgressão de fronteiras sagradas que diferenciam Israel dos povos vizinhos.",
+      "glossarySlug": "toevah",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "p. 1702"
+        },
+        {
+          "sourceId": "bdb-1906",
+          "locator": "p. 1072"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Lev 18:22"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Lev 18:22"
+    },
+    {
+      "sourceId": "milgrom-2000",
+      "locator": "pp. 1565-1570"
+    },
+    {
+      "sourceId": "walsh-2001",
+      "locator": "pp. 201-209"
+    }
+  ]
+}

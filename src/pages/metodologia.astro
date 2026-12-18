@@ -1,0 +1,111 @@
+---
+import { isSafeHttpsUrl } from '../domain/sanitize';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { loadValidatedCorpus } from '../lib/content-loader';
+
+const corpus = loadValidatedCorpus();
+const rawFeedbackUrl = import.meta.env.PUBLIC_FEEDBACK_FORM_URL as string | undefined;
+const feedbackFormUrl =
+  rawFeedbackUrl && isSafeHttpsUrl(rawFeedbackUrl) ? rawFeedbackUrl : undefined;
+const githubIssuesUrl = 'https://github.com/mailsonm/codice/issues';
+---
+
+<BaseLayout
+  title="Metodologia e Fontes — Códice"
+  description="Transparência metodológica, fontes textuais abertas, rubrica de consenso acadêmico, licenciamento e canal duplo de feedback."
+  path="/metodologia/"
+>
+  <article class="measure">
+    <h1>Metodologia e Transparência Editorial</h1>
+    <p>
+      O <strong>Códice</strong> traduz diretamente de fontes críticas abertas em
+      hebraico, aramaico e grego, separando fatos filológicos verificáveis de
+      interpretações confessionais.
+    </p>
+
+    <section>
+      <h2>Fontes Textuais Abertas</h2>
+      <ul>
+        <li>
+          <strong>WLC / OSHB:</strong> Westminster Leningrad Codex / Open
+          Scriptures Hebrew Bible para Hebraico e Aramaico.
+        </li>
+        <li>
+          <strong>SR GNT (CC BY 4.0):</strong> Statistical Restoration Greek New
+          Testament para Grego koiné.
+        </li>
+        <li>
+          <strong>Almeida Clássica (1911):</strong> Linha de base comparativa em
+          Domínio Público.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Rubrica de Consenso e Selo Editorial</h2>
+      <ul>
+        <li>
+          <strong>Consenso amplo:</strong> Leitura sustentada por léxicos
+          padrão e ampla maioria da literatura especializada.
+        </li>
+        <li>
+          <strong>Leitura majoritária:</strong> Posição predominante com
+          nuances documentadas entre tradutores.
+        </li>
+        <li>
+          <strong>Debate ativo:</strong> Questão com divergências relevantes
+          explicitadas obrigatoriamente na ficha da passagem.
+        </li>
+        <li>
+          <strong>Estágio da Fase 1:</strong> Todas as passagens recebem o selo{' '}
+          <code>curated-bibliography</code> (bibliografia curada e verificável).
+        </li>
+      </ul>
+    </section>
+
+    <section id="feedback">
+      <h2>Canal Duplo de Feedback</h2>
+      <p>
+        Encontrou uma errata, deseja sugerir uma passagem ou propor revisão
+        bibliográfica? Escolha o canal adequado:
+      </p>
+      <ul>
+        {
+          feedbackFormUrl && (
+            <li>
+              <strong>Leitores gerais (sem login):</strong>{' '}
+              <a href={feedbackFormUrl} target="_blank" rel="noopener noreferrer">
+                Formulário de sugestão e erratas
+              </a>
+            </li>
+          )
+        }
+        <li>
+          <strong>Revisão acadêmica e técnica:</strong>{' '}
+          <a href={githubIssuesUrl} target="_blank" rel="noopener noreferrer">
+            GitHub Issues e Pull Requests
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Licenciamento e Referências do Acervo ({corpus.bibliography.length})</h2>
+      <p>
+        Código-fonte sob licença <strong>MIT</strong>; textos e notas editoriais
+        sob <strong>CC BY-SA 4.0</strong>.
+      </p>
+      <ul>
+        {
+          corpus.bibliography.map((source) => (
+            <li>
+              {source.authors.join(', ')} ({source.year}).{' '}
+              <em>{source.title}</em>.
+              {source.publisher ? ` ${source.publisher}.` : ''}
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

@@ -1,0 +1,30 @@
+{
+  "slug": "arsenokoitai",
+  "term": "Arsenokoitai",
+  "originalScript": "ἀρσενοκοῖται",
+  "transliteration": "arsenokoitai",
+  "language": "grego",
+  "traditionalRendering": "sodomitas / homossexuais",
+  "directSense": "composto grego raro (homem + leito) ligado a práticas sexuais masculinas, frequentemente associado a exploração ou abuso de poder",
+  "philologicalFacts": "Termo composto de ἄρσην (arsēn, homem/macho) e κοίτη (koitē, leito/cama). Sua primeira ocorrência literária documentada em todo o corpus grego antigo aparece em 1 Coríntios 6:9, reaparecendo em 1 Timóteo 1:10 e em listas posteriores de vícios, muitas vezes junto a práticas de exploração econômica ou tráfico de pessoas.",
+  "misconceptionHistory": "Na tradição portuguesa, foi vertido como 'sodomitas' (Almeida 1911), fundindo o termo paulino com a narrativa de Sodoma em Gênesis 19. Em 1946, a Revised Standard Version (RSV) introduziu o termo clínico moderno 'homosexuals', influenciando traduções contemporâneas como a NVI ('praticam homossexualismo'), apesar de o conceito moderno de orientação sexual não existir no século I.",
+  "consensusLevel": "debate-ativo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "1CO/6/9"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 135"
+    },
+    {
+      "sourceId": "martin-1996",
+      "locator": "pp. 117-136"
+    },
+    {
+      "sourceId": "gagnon-2001",
+      "locator": "pp. 303-332"
+    }
+  ]
+}

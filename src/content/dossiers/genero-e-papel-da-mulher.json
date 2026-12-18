@@ -1,0 +1,13 @@
+{
+  "slug": "genero-e-papel-da-mulher",
+  "order": 3,
+  "title": "Gênero e Papel da Mulher",
+  "subtitle": "Exame filológico de textos sobre criação, liderança feminina e restrições eclesiais.",
+  "summary": "Este dossiê analisa quatro passagens centrais sobre gênero e liderança no hebraico massorético (WLC/OSHB) e no grego koiné (SR GNT), destacando deslocamentos lexicais como ezer kenegdo, a apóstola Júnia, a diácona Febe e o verbo raro authentein.",
+  "passageIds": [
+    "GEN/2/18",
+    "ROM/16/1",
+    "ROM/16/7",
+    "1TI/2/11-12"
+  ]
+}

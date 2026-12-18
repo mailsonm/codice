@@ -1,0 +1,30 @@
+{
+  "slug": "iounian-junia",
+  "term": "Iounian (Júnia)",
+  "originalScript": "Ἰουνιᾶν / Ἰουνίαν",
+  "transliteration": "Iounian",
+  "language": "grego",
+  "traditionalRendering": "Júnias (masculino)",
+  "directSense": "Júnia (nome feminino romano comum, Junia)",
+  "philologicalFacts": "Nos manuscritos gregos unciais antigos (sem acentos), ΙΟΥΝΙΑΝ pode ser acentuado como paroxítono feminino (Ἰουνίαν, Júnia) ou circunflexo masculino hipotético (Ἰουνιᾶν, Júnias). O nome feminino latino Junia é amplamente atestado em inscrições romanas, ao passo que 'Junias' masculino não possui atestação comprovada na antiguidade greco-romana. Todos os comentaristas patrísticos do primeiro milênio (incluindo João Crisóstomo) leram o nome como feminino.",
+  "misconceptionHistory": "A partir da Idade Média tardia e de edições impressas do século XVI em diante, copistas e tradutores (inclusive Almeida 1911 e várias versões modernas até recentemente) masculinizaram o nome para 'Júnias' por pressuporem que uma mulher não poderia ser 'notável entre os apóstolos'.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "ROM/16/7"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "epp-2005",
+      "locator": "pp. 23-68"
+    },
+    {
+      "sourceId": "jewett-2007",
+      "locator": "pp. 961-964"
+    },
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 480"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+---
+import ConsensusBadge from '../../components/ConsensusBadge.astro';
+import { getGlossaryPath } from '../../domain/url';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadValidatedCorpus } from '../../lib/content-loader';
+
+const corpus = loadValidatedCorpus();
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Dicionário de Equívocos — Códice"
+  description="Termos hebraicos, aramaicos e gregos frequentemente fundidos ou distorcidos em traduções tradicionais."
+  path="/dicionario/"
+>
+  <section class="measure">
+    <h1>Dicionário de Equívocos</h1>
+    <p>
+      Consulte termos originais em hebraico, aramaico e grego, sua transliteração
+      para o português e o histórico de deslocamentos semânticos.
+    </p>
+
+    <div class="pill-row" style="margin-bottom: 1.5rem;" data-glossary-filters>
+      <button type="button" class="btn" data-lang-filter="todos" aria-pressed="true">
+        Todos ({corpus.glossary.length})
+      </button>
+      <button type="button" class="btn" data-lang-filter="hebraico" aria-pressed="false">
+        Hebraico
+      </button>
+      <button type="button" class="btn" data-lang-filter="aramaico" aria-pressed="false">
+        Aramaico
+      </button>
+      <button type="button" class="btn" data-lang-filter="grego" aria-pressed="false">
+        Grego
+      </button>
+    </div>
+  </section>
+
+  <div class="card-grid" data-glossary-grid>
+    {
+      corpus.glossary.map((entry) => (
+        <article class="card" data-glossary-lang={entry.language}>
+          <h2>
+            <a href={getGlossaryPath(entry.slug, base)}>{entry.term}</a>
+          </h2>
+          <p class="muted" style="margin-top: 0;">
+            <em>{entry.transliteration}</em> · {entry.language}
+          </p>
+          <div style="margin-bottom: 0.75rem;">
+            <ConsensusBadge
+              consensusLevel={entry.consensusLevel}
+              editorialStatus={entry.editorialStatus}
+            />
+          </div>
+          <p style="margin-bottom: 0;">
+            <strong>Sentido direto:</strong> {entry.directSense}
+          </p>
+        </article>
+      ))
+    }
+  </div>
+
+  <script is:inline>
+    (function () {
+      var buttons = document.querySelectorAll('[data-lang-filter]');
+      var cards = document.querySelectorAll('[data-glossary-lang]');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang-filter');
+          buttons.forEach(function (b) {
+            b.setAttribute('aria-pressed', String(b === btn));
+          });
+          cards.forEach(function (card) {
+            var cardLang = card.getAttribute('data-glossary-lang');
+            card.hidden = lang !== 'todos' && cardLang !== lang;
+          });
+        });
+      });
+    })();
+  </script>
+</BaseLayout>

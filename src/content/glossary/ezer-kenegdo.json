@@ -1,0 +1,30 @@
+{
+  "slug": "ezer-kenegdo",
+  "term": "Ezer kenegdo",
+  "originalScript": "עֵזֶר כְּנֶגְדּוֹ",
+  "transliteration": "ezer kenegdo",
+  "language": "hebraico",
+  "traditionalRendering": "ajudadora idônea",
+  "directSense": "socorro / força correspondente diante dele",
+  "philologicalFacts": "O substantivo עֵזֶר (ezer, auxílio/socorro) ocorre 21 vezes na Bíblia Hebraica; em 16 delas designa Deus como salvador ou protetor militar de Israel (como em Salmos 121:2 e Êxodo 18:4), nunca um subalterno. A preposição composta כְּנֶגְדּוֹ (kenegdo) significa literalmente 'como diante dele' ou 'correspondente em pé de igualdade'.",
+  "misconceptionHistory": "Ao verter ezer por 'ajudadora' ou 'auxiliadora' com ressonância doméstica moderna, traduções tradicionais sugeriram subordinação ontológica ou funcional da mulher, apagando a conotação de força equivalente e parceria recíproca.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "GEN/2/18"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "halot-2000",
+      "locator": "pp. 666, 811"
+    },
+    {
+      "sourceId": "bdb-1906",
+      "locator": "pp. 617, 740"
+    },
+    {
+      "sourceId": "trible-1978",
+      "locator": "pp. 88-90"
+    }
+  ]
+}

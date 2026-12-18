@@ -1,0 +1,14 @@
+{
+  "slug": "sexualidade-e-relacoes-homoafetivas",
+  "order": 1,
+  "title": "Sexualidade e Relações Homoafetivas",
+  "subtitle": "Análise filológica e histórico-cultural das passagens bíblicas mais citadas no debate sobre sexualidade.",
+  "summary": "Este dossiê examina cinco textos centrais no hebraico massorético (WLC/OSHB) e no grego koiné (SR GNT), comparando a leitura direta com a tradução tradicional em português e situando termos como arsenokoitai, malakoi, toevah e para physin em seus contextos antigos.",
+  "passageIds": [
+    "GEN/19/1-11",
+    "LEV/18/22",
+    "EZK/16/49",
+    "ROM/1/26-27",
+    "1CO/6/9"
+  ]
+}

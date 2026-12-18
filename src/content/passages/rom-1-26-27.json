@@ -1,0 +1,90 @@
+{
+  "id": "ROM/1/26-27",
+  "dossierSlugs": [
+    "sexualidade-e-relacoes-homoafetivas"
+  ],
+  "bookTitlePtBr": "Romanos",
+  "referenceLabel": "Romanos 1:26-27",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Διὰ τοῦτο παρέδωκεν αὐτοὺς ὁ θεὸς εἰς πάθη ἀτιμίας· αἵ τε γὰρ θήλειαι αὐτῶν μετήλλαξαν τὴν φυσικὴν χρῆσιν εἰς τὴν παρὰ φύσιν, ὁμοίως τε καὶ οἱ ἄρσενες ἀφέντες τὴν φυσικὴν χρῆσιν τῆς θηλείας ἐξεκαύθησαν ἐν τῇ ὀρέξει αὐτῶν εἰς ἀλλήλους",
+  "transliterationPtBr": "Dia touto paredōken autous ho theos eis pathē atimias; hai te gar thēleiai autōn metēllaxan tēn physikēn chrēsin eis tēn para physin, homoiōs te kai hoi arsenes aphentes tēn physikēn chrēsin tēs thēleias exekauthēsan en tē orexei autōn eis allēlous",
+  "directTranslation": "Por isso Deus os entregou a paixões desonrosas; pois tanto as suas fêmeas trocaram o uso conforme a ordem estabelecida por aquele além do padrão costumeiro, como também semelhantemente os machos, deixando o uso natural da fêmea, arderam em seu apetite uns pelos outros",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Por isso Deus os abandonou às paixões infames. Porque até as suas mulheres mudaram o uso natural no contrário à natureza. E, semelhantemente, também os varões, deixando o uso natural da mulher, se inflamaram em sua sensualidade uns para com os outros"
+  },
+  "comparisonSummary": "O argumento retórico de Paulo em Romanos 1 vincula 'paixões desonrosas' e 'para physin' à idolatria e ao excesso desenfreado na filosofia greco-romana, não à noção moderna de orientação afetiva inata.",
+  "historicalContext": "Na abertura da Carta aos Romanos (1:18-32), Paulo adota um recurso retórico comum ao judaísmo helenístico (como em Sabedoria de Salomão 13–14) para criticar a idolatria do império greco-romano, preparando uma reviravolta retórica em Romanos 2:1 contra quem julga os outros.",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Intérpretes debatem se Paulo descreve uma troca voluntária por excesso/idolatria ligada à luxúria cultual (Brownson, Jewett) ou se estende uma condenação de ordem criacional a qualquer relação entre pessoas do mesmo sexo (Brooten sobre a recepção antiga; Gagnon).",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "pathe-atimias",
+      "surfacePtBr": "paixões desonrosas",
+      "originalScript": "πάθη ἀτιμίας",
+      "transliteration": "pathē atimias",
+      "language": "grego",
+      "literalMeaning": "paixões/afetos de desonra",
+      "philologicalFacts": "Combinação de πάθος (pathos, paixão/desejo descontrolado na filosofia estoica) com ἀτιμία (atimia, perda de honra social).",
+      "scholarlyAnalysis": "Na ética greco-romana do século I, o problema central de pathos era a perda de autodomínio e a subversão das hierarquias de honra e vergonha.",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "pp. 148, 747"
+        },
+        {
+          "sourceId": "jewett-2007",
+          "locator": "pp. 172-176"
+        }
+      ]
+    },
+    {
+      "id": "para-physin",
+      "surfacePtBr": "além do padrão costumeiro",
+      "originalScript": "παρὰ φύσιν",
+      "transliteration": "para physin",
+      "language": "grego",
+      "literalMeaning": "ao lado de / além da natureza ou costume",
+      "philologicalFacts": "Expressão idêntica à usada pelo próprio Paulo em Romanos 11:24 para descrever Deus enxertando a oliveira brava 'além do processo natural' sem conotação moral negativa.",
+      "scholarlyAnalysis": "No contexto romano, physis designava frequentemente a convenção social ou ordem percebida das coisas, e não uma categoria biológica moderna de orientação sexual.",
+      "divergences": "Bernadette Brooten sustenta que Paulo compartilhava o repúdio antigo à subversão de papéis de gênero, enquanto James Brownson destaca que o foco paulino está no excesso desordenado e na idolatria.",
+      "glossarySlug": "para-physin",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 1069"
+        },
+        {
+          "sourceId": "brooten-1996",
+          "locator": "pp. 239-253"
+        },
+        {
+          "sourceId": "brownson-2013",
+          "locator": "pp. 150-178"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Rom 1:26-27"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Rom 1:26-27"
+    },
+    {
+      "sourceId": "jewett-2007",
+      "locator": "pp. 172-182"
+    },
+    {
+      "sourceId": "brooten-1996",
+      "locator": "pp. 215-266"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+---
+import ConsensusBadge from '../../components/ConsensusBadge.astro';
+import { compareCanonicalIds } from '../../domain/canonical';
+import { getPassagePath, withBase } from '../../domain/url';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadValidatedCorpus } from '../../lib/content-loader';
+
+export function getStaticPaths() {
+  const corpus = loadValidatedCorpus();
+  return corpus.dossiers.map((dossier) => ({
+    params: { slug: dossier.slug },
+    props: { dossier },
+  }));
+}
+
+const { dossier } = Astro.props;
+const corpus = loadValidatedCorpus();
+const base = import.meta.env.BASE_URL;
+
+const passages = [...dossier.passageIds]
+  .sort(compareCanonicalIds)
+  .map((id) => corpus.passageMap.get(id))
+  .filter((p): p is NonNullable<typeof p> => p !== undefined);
+---
+
+<BaseLayout
+  title={`${dossier.title} — Códice`}
+  description={dossier.subtitle}
+  path={`/dossies/${dossier.slug}/`}
+>
+  <article class="measure">
+    <p>
+      <a href={withBase('/', base)}>← Voltar aos dossiês</a>
+    </p>
+    <h1>{dossier.title}</h1>
+    <p class="biblical-text">{dossier.subtitle}</p>
+    <p>{dossier.summary}</p>
+  </article>
+
+  <section style="margin-top: 2rem;">
+    <h2>Passagens Críticas ({passages.length})</h2>
+    <div class="card-grid">
+      {
+        passages.map((passage) => (
+          <article class="card">
+            <h3>
+              <a href={getPassagePath(passage.id, base)}>
+                {passage.referenceLabel}
+              </a>
+            </h3>
+            <div style="margin-bottom: 0.75rem;">
+              <ConsensusBadge
+                consensusLevel={passage.consensusLevel}
+                editorialStatus={passage.editorialStatus}
+              />
+            </div>
+            <p style="margin-bottom: 0;">{passage.comparisonSummary}</p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

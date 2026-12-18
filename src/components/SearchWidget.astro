@@ -1,0 +1,44 @@
+---
+import { withBase } from '../domain/url';
+
+interface Props {
+  feedbackUrl?: string;
+}
+
+const base = import.meta.env.BASE_URL;
+const { feedbackUrl = withBase('/metodologia/#feedback', base) } = Astro.props;
+---
+
+<section data-search-widget data-index-url={withBase('/search-index.json', base)}>
+  <div class="search-controls">
+    <label class="skip-link" for="codice-search-input">Buscar no acervo</label>
+    <input
+      id="codice-search-input"
+      type="search"
+      placeholder="Ex.: 1co 6:9, sheol, arsenokoitai, genero..."
+      data-search-input
+      autocomplete="off"
+    />
+    <select aria-label="Filtrar por tipo" data-search-kind>
+      <option value="">Todos os tipos</option>
+      <option value="dossier">Dossiês</option>
+      <option value="passage">Passagens</option>
+      <option value="glossary">Dicionário</option>
+    </select>
+  </div>
+
+  <p class="muted" data-search-count aria-live="polite"></p>
+  <div class="card-grid" data-search-results></div>
+
+  <div class="card" data-search-empty hidden>
+    <h3>Nenhum resultado encontrado</h3>
+    <p>
+      Não encontramos passagens, dossiês ou verbetes para essa busca. Você pode
+      <a href={feedbackUrl}>sugerir uma nova passagem ou termo</a>.
+    </p>
+  </div>
+</section>
+
+<script>
+  import '../scripts/search-client';
+</script>

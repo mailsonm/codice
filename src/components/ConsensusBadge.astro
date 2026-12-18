@@ -1,0 +1,26 @@
+---
+interface Props {
+  consensusLevel: 'consenso-amplo' | 'leitura-majoritaria' | 'debate-ativo';
+  editorialStatus: 'curated-bibliography' | 'scholar-reviewed';
+}
+
+const { consensusLevel, editorialStatus } = Astro.props;
+
+const consensusLabels: Record<Props['consensusLevel'], { label: string; className: string }> = {
+  'consenso-amplo': { label: 'Consenso amplo', className: 'pill pill--broad' },
+  'leitura-majoritaria': { label: 'Leitura majoritária', className: 'pill pill--majority' },
+  'debate-ativo': { label: 'Debate ativo', className: 'pill pill--debate' },
+};
+
+const statusLabels: Record<Props['editorialStatus'], string> = {
+  'curated-bibliography': 'Selo: Bibliografia curada',
+  'scholar-reviewed': 'Selo: Revisado por especialistas',
+};
+
+const badge = consensusLabels[consensusLevel];
+---
+
+<div class="pill-row">
+  <span class={badge.className}>{badge.label}</span>
+  <span class="pill pill--status">{statusLabels[editorialStatus]}</span>
+</div>

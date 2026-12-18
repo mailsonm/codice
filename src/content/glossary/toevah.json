@@ -1,0 +1,30 @@
+{
+  "slug": "toevah",
+  "term": "To'evah",
+  "originalScript": "תּוֹעֵבָה",
+  "transliteration": "to'evah",
+  "language": "hebraico",
+  "traditionalRendering": "abominação",
+  "directSense": "algo ritualmente repulsivo, tabu cultual ou violação de fronteiras sagradas atribuídas a Israel",
+  "philologicalFacts": "Substantivo feminino hebraico que ocorre mais de cem vezes na Bíblia Hebraica, designando práticas idólatras, alimentos impuros, sacrifícios defeituosos (Deuteronômio 17:1), pesos fraudulentos (Provérbios 11:1) e violações do Código de Santidade (Levítico 18 e 20). Frequentemente sinaliza fronteiras identitárias que distinguem Israel dos povos vizinhos.",
+  "misconceptionHistory": "A tradução automática por 'abominação' em português carrega um peso exclusivamente moral absoluto no imaginário moderno, ocultando o fato de que to'evah também descreve tabus rituais e alimentares no Pentateuco sem distinção vocabular.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "LEV/18/22"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "halot-2000",
+      "locator": "p. 1702"
+    },
+    {
+      "sourceId": "bdb-1906",
+      "locator": "p. 1072"
+    },
+    {
+      "sourceId": "milgrom-2000",
+      "locator": "pp. 1565-1569"
+    }
+  ]
+}

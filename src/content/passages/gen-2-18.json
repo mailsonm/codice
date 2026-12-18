@@ -1,0 +1,84 @@
+{
+  "id": "GEN/2/18",
+  "dossierSlugs": [
+    "genero-e-papel-da-mulher"
+  ],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 2:18",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיֹּאמֶר יְהוָה אֱלֹהִים לֹא־טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ אֶעֱשֶׂה־לּוֹ עֵזֶר כְּנֶגְדּוֹ",
+  "transliterationPtBr": "vayomer YHWH Elohim lo-tov heyot ha'adam levado e'eseh-lo ezer kenegdo",
+  "directTranslation": "E disse YHWH Elohim: Não é bom que o ser humano esteja só; farei para ele um socorro correspondente diante dele.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E disse o Senhor Deus: Não é bom que o homem esteja só; far-lhe-ei uma ajudadora idônea para ele."
+  },
+  "comparisonSummary": "A expressão tradicional 'ajudadora idônea' sugere subordinação doméstica e apaga que 'ha'adam' aqui ainda designa o ser humano indiferenciado antes da diferenciação em homem e mulher, enquanto 'ezer' é o termo bíblico clássico para auxílio forte.",
+  "historicalContext": "Na segunda narrativa da criação (Gênesis 2:4b-25), 'ha'adam' ('o humano', formado da 'adamah', terra) antecede a divisão sexual dos versículos 21-23. A solidão do ser humano contrasta com a repetição de 'bom' em Gênesis 1, estabelecendo a reciprocidade como condição de plenitude.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "ha-adam",
+      "surfacePtBr": "o ser humano",
+      "originalScript": "הָאָדָם",
+      "transliteration": "ha'adam",
+      "language": "hebraico",
+      "literalMeaning": "o humano, o ser da terra",
+      "philologicalFacts": "Substantivo masculino gramatical com artigo definido (הָאָדָם), derivado de אֲדָמָה (adamah, solo/terra). O texto só introduz os termos sexualmente diferenciados אִישׁ (ish, homem/varão) e אִשָּׁה (ishah, mulher) no versículo 23.",
+      "scholarlyAnalysis": "Traduzir ha'adam por 'o homem' em Gênesis 2:18 antecipa uma distinção de gênero que o narrador hebraico só constrói após a formação da mulher.",
+      "bibliography": [
+        {
+          "sourceId": "trible-1978",
+          "locator": "pp. 76-80"
+        },
+        {
+          "sourceId": "alter-1996",
+          "locator": "p. 9"
+        }
+      ]
+    },
+    {
+      "id": "ezer-kenegdo",
+      "surfacePtBr": "um socorro correspondente diante dele",
+      "originalScript": "עֵזֶר כְּנֶגְדּוֹ",
+      "transliteration": "ezer kenegdo",
+      "language": "hebraico",
+      "literalMeaning": "socorro/auxílio como diante dele",
+      "philologicalFacts": "Em 16 das 21 ocorrências de עֵזֶר (ezer) na Bíblia Hebraica, o termo refere-se a Deus como socorro e força libertadora. Já כְּנֶגְדּוֹ (kenegdo) combina 'como' + 'diante de', indicando simetria e igualdade.",
+      "scholarlyAnalysis": "A junção dos dois vocábulos designa uma parceria indispensável e equivalente, jamais uma assistente subalterna.",
+      "glossarySlug": "ezer-kenegdo",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 666, 811"
+        },
+        {
+          "sourceId": "trible-1978",
+          "locator": "pp. 88-90"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Gen 2:18"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Gen 2:18"
+    },
+    {
+      "sourceId": "trible-1978",
+      "locator": "pp. 72-104"
+    },
+    {
+      "sourceId": "alter-1996",
+      "locator": "pp. 9-10"
+    }
+  ]
+}

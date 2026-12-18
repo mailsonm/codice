@@ -1,0 +1,81 @@
+{
+  "id": "EZK/16/49",
+  "dossierSlugs": [
+    "sexualidade-e-relacoes-homoafetivas"
+  ],
+  "bookTitlePtBr": "Ezequiel",
+  "referenceLabel": "Ezequiel 16:49",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "הִנֵּה־זֶה הָיָה עֲוֺן סְדֹם אֲחוֹתֵךְ גָּאוֹן שִׂבְעַת־לֶחֶם וְשַׁלְוַת הַשְׁקֵט הָיָה לָהּ וְלִבְנוֹתֶיהָ וְיַד־עָנִי וְאֶבְיוֹן לֹא הֶחֱזִיקָה",
+  "transliterationPtBr": "hineh-zeh hayah avon Sedom achotekh ga'on siv'at-lechem veshalvat hashqet hayah lah velivnoteiha veyad-ani ve'evyon lo hecheziqah",
+  "directTranslation": "Eis que esta foi a culpa moral de Sodoma, tua irmã: arrogância, saciedade de pão e tranquilidade despreocupada houve para ela e suas filhas, e a mão do aflito e do indigente ela não amparou.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Eis que esta foi a iniquidade de Sodoma, tua irmã: soberba, fartura de pão e abundância de ociosidade teve ela e suas filhas; mas nunca fortaleceu a mão do pobre e do necessitado."
+  },
+  "comparisonSummary": "O texto profético define explicitamente o pecado de Sodoma como soberba, fartura egoísta e omissão diante dos pobres, sem mencionar homoafetividade — em contraste direto com o sentido adquirido pela palavra 'sodomia' séculos depois.",
+  "historicalContext": "Escrito durante o exílio babilônico (século VI a.C.), o oráculo de Ezequiel 16 usa Sodoma como espelho retórico para denunciar a injustiça social e o orgulho de Jerusalém, articulando a tradição de Gênesis 19 sob a ótica da opressão aos vulneráveis.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [
+    "GEN/19/1-11"
+  ],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "avon",
+      "surfacePtBr": "culpa moral",
+      "originalScript": "עֲוֺן",
+      "transliteration": "avon",
+      "language": "hebraico",
+      "literalMeaning": "iniquidade, culpa, torção moral",
+      "philologicalFacts": "Substantivo masculino (עָוֺן) derivado da raiz '-w-h (torcer, desviar). Nos profetas pré e pós-exílicos, sintetiza a responsabilidade ética e estrutural de uma comunidade.",
+      "scholarlyAnalysis": "Ezequiel usa o termo no singular para apresentar um diagnóstico definitivo da culpa de Sodoma, seguido imediatamente por uma lista de pecados socioeconômicos.",
+      "bibliography": [
+        {
+          "sourceId": "bdb-1906",
+          "locator": "p. 730"
+        },
+        {
+          "sourceId": "block-1997",
+          "locator": "pp. 512-514"
+        }
+      ]
+    },
+    {
+      "id": "ani-evyon",
+      "surfacePtBr": "do aflito e do indigente",
+      "originalScript": "עָנִי וְאֶבְיוֹן",
+      "transliteration": "ani ve'evyon",
+      "language": "hebraico",
+      "literalMeaning": "pobre/oprimido e necessitado/mendigo",
+      "philologicalFacts": "Par lexical clássico da poesia e da profecia hebraica (Salmos, Amós, Isaías, Ezequiel) que designa os estratos mais vulneráveis e desprotegidos da sociedade.",
+      "scholarlyAnalysis": "A expressão 'não fortaleceu a mão' (lo hecheziqah yad) indica recusa ativa de solidariedade material e jurídica a estrangeiros, viúvas e pobres.",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 4, 855"
+        },
+        {
+          "sourceId": "block-1997",
+          "locator": "pp. 513-515"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Ezek 16:49"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Ezek 16:49"
+    },
+    {
+      "sourceId": "block-1997",
+      "locator": "pp. 511-516"
+    }
+  ]
+}

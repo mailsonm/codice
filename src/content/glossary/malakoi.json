@@ -1,0 +1,30 @@
+{
+  "slug": "malakoi",
+  "term": "Malakoi",
+  "originalScript": "μαλακοί",
+  "transliteration": "malakoi",
+  "language": "grego",
+  "traditionalRendering": "efeminados / passivos",
+  "directSense": "macios, delicados, entregues ao luxo ou à passividade conforme convenções de gênero greco-romanas",
+  "philologicalFacts": "Adjetivo plural de μαλακός (malakos), cujo sentido primário é 'macio' ou 'suave' (como vestes macias em Mateus 11:8). Em autores gregos antigos, aplicava-se a homens vistos como moles, indulgentes, excessivamente preocupados com aparência ou que assumiam papel passivo em relações sexuais com outros homens.",
+  "misconceptionHistory": "Ao traduzir malakoi por 'efeminados' e fundi-lo com arsenokoitai na expressão única 'homosexuals' (RSV 1946) ou 'praticam homossexualismo' (NVI), traduções modernas apagaram a distinção antiga entre status social, indulgência ao luxo e papéis de penetração no mundo greco-romano.",
+  "consensusLevel": "debate-ativo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "1CO/6/9"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 613"
+    },
+    {
+      "sourceId": "martin-1996",
+      "locator": "pp. 124-128"
+    },
+    {
+      "sourceId": "nissinen-1998",
+      "locator": "pp. 113-118"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "1CO/6/9",
+  "dossierSlugs": [
+    "sexualidade-e-relacoes-homoafetivas"
+  ],
+  "bookTitlePtBr": "1 Coríntios",
+  "referenceLabel": "1 Coríntios 6:9",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Ἢ οὐκ οἴδατε ὅτι ἄδικοι θεοῦ βασιλείαν οὐ κληρονομήσουσιν; μὴ πλανᾶσθε· οὔτε πόρνοι οὔτε εἰδωλολάτραι οὔτε μοιχοὶ οὔτε μαλακοὶ οὔτε ἀρσενοκοῖται",
+  "transliterationPtBr": "Ē ouk oidate hoti adikoi theou basileian ou klēronomēsousin? Mē planasthe: oute pornoi oute eidōlolatrai oute moichoi oute malakoi oute arsenokoitai",
+  "directTranslation": "Ou não sabeis que injustos não herdarão o reino de Deus? Não vos enganeis: nem prostituidores, nem idólatras, nem adúlteros, nem homens macios-passivos, nem praticantes de leito masculino com exploração",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Não sabeis que os injustos não hão de herdar o reino de Deus? Não erreis: nem os devassos, nem os idólatras, nem os adúlteros, nem os efeminados, nem os sodomitas"
+  },
+  "comparisonSummary": "A tradução tradicional converte dois termos gregos distintos ligados a papéis sociais e exploração sexual no século I ('malakoi' e 'arsenokoitai') em categorias anacrônicas como 'efeminados', 'sodomitas' ou 'homossexuais'.",
+  "historicalContext": "Na Corinto romana do século I, a sexualidade masculina era estruturada por hierarquia de status, pederastia, prostituição templária e escravidão sexual. Paulo escreve uma lista de vícios para uma comunidade urbana marcada por desigualdades sociais e litígios internos (1 Coríntios 6:1-11).",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Léxicos e historiadores divergem sobre o alcance exato de arsenokoitai: autores como Dale Martin argumentam que o composto visava exploração econômica ou sexual assimétrica, enquanto outros como Robert Gagnon defendem que abrangia qualquer relação sexual entre homens, à luz de Levítico 18:22 e 20:13 na Septuaginta.",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [
+    {
+      "sourceEdition": "RSV",
+      "editionYear": 1946,
+      "quotedFragment": "nor homosexuals",
+      "attribution": "Revised Standard Version (National Council of Churches, 1946)",
+      "analyticalNote": "Primeira grande tradução inglesa a fundir malakoi e arsenokoitai no termo clínico moderno 'homosexuals', decisão posteriormente revisada pelo próprio comitê na NRSV."
+    },
+    {
+      "sourceEdition": "NVI",
+      "quotedFragment": "nem os que praticam homossexualismo",
+      "attribution": "Nova Versão Internacional (Biblica)",
+      "analyticalNote": "Adota terminologia patologizante do século XX ('homossexualismo') inexistente no grego koiné e apaga a distinção entre os dois vocábulos da lista paulina."
+    }
+  ],
+  "keyTerms": [
+    {
+      "id": "malakoi",
+      "surfacePtBr": "homens macios-passivos",
+      "originalScript": "μαλακοὶ",
+      "transliteration": "malakoi",
+      "language": "grego",
+      "literalMeaning": "macios, delicados, moles",
+      "philologicalFacts": "Adjetivo plural masculino de μαλακός (malakos). Fora de contextos sexuais significa 'macio' (Mateus 11:8); em textos greco-romanos, designava homens vistos como indulgentes ao luxo ou que assumiam papel passivo em relações com outros homens.",
+      "scholarlyAnalysis": "A literatura clássica associava malakia a falta de autocontrole e submissão de status, não a uma orientação afetiva contemporânea.",
+      "divergences": "Estudiosos debatem se o termo aqui se refere especificamente a parceiros passivos pagos (garotos de programa/escravos) ou a qualquer homem que adotasse postura considerada feminina.",
+      "glossarySlug": "malakoi",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 613"
+        },
+        {
+          "sourceId": "martin-1996",
+          "locator": "pp. 124-128"
+        }
+      ]
+    },
+    {
+      "id": "arsenokoitai",
+      "surfacePtBr": "praticantes de leito masculino com exploração",
+      "originalScript": "ἀρσενοκοῖται",
+      "transliteration": "arsenokoitai",
+      "language": "grego",
+      "literalMeaning": "homem-leito (composto de arsen + koitē)",
+      "philologicalFacts": "Neologismo ou composto raríssimo cuja primeira ocorrência literária registrada em todo o grego antigo está em 1 Coríntios 6:9. Provavelmente ecoa a tradução grega (LXX) de Levítico 20:13.",
+      "scholarlyAnalysis": "Em listas pós-paulinas de vícios (como nos Oráculos Sibilinos e em Atos de João), o termo aparece próximo a exploração econômica, roubo e abuso de vulneráveis.",
+      "divergences": "Não há consenso sobre se o foco primário era a exploração sexual/econômica (Martin, Brownson) ou a condenação ampla de atos homoeróticos masculinos (Gagnon).",
+      "glossarySlug": "arsenokoitai",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 135"
+        },
+        {
+          "sourceId": "martin-1995",
+          "locator": "pp. 120-125"
+        },
+        {
+          "sourceId": "gagnon-2001",
+          "locator": "pp. 303-332"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "1 Cor 6:9"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "1 Cor 6:9"
+    },
+    {
+      "sourceId": "bdag-2000",
+      "locator": "pp. 135, 613"
+    },
+    {
+      "sourceId": "martin-1996",
+      "locator": "pp. 117-136"
+    }
+  ]
+}

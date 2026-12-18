@@ -1,0 +1,86 @@
+{
+  "id": "ROM/16/7",
+  "dossierSlugs": [
+    "genero-e-papel-da-mulher"
+  ],
+  "bookTitlePtBr": "Romanos",
+  "referenceLabel": "Romanos 16:7",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ἀσπάσασθε Ἀνδρόνικον καὶ Ἰουνιᾶν τοὺς συγγενεῖς μου καὶ συναιχμαλώτους μου, οἵτινές εἰσιν ἐπίσημοι ἐν τοῖς ἀποστόλοις, οἳ καὶ πρὸ ἐμοῦ γέγοναν ἐν Χριστῷ.",
+  "transliterationPtBr": "aspasasthe Andronikon kai Iounian tous syngeneis mou kai synaichmalōtous mou, hoitines eisin episēmoi en tois apostolois, hoi kai pro emou gegonan en Christō",
+  "directTranslation": "Saudai a Andrônico e a Júnia, meus parentes e meus companheiros de prisão, os quais são notáveis entre os apóstolos e que também antes de mim estiveram em Cristo.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Saudai a Andrônico e a Júnias, meus parentes e meus companheiros na prisão, os quais se distinguiram entre os apóstolos e que antes de mim estiveram em Cristo."
+  },
+  "comparisonSummary": "A grafia 'Júnias' (masculino) na tradição impressa resultou de uma escolha editorial tardia de acentuação grega sem respaldo em nomes romanos antigos, ocultando que Paulo saúda uma mulher como figura notável entre os apóstolos.",
+  "historicalContext": "Nos primeiros séculos do cristianismo, Orígenes, Jerônimo e João Crisóstomo reconheceram naturalmente Júnia como mulher e apóstola. Somente a partir da Idade Média tardia copistas começaram a alterar o acento para o masculino 'Júnias', mudança que dominou edições críticas do Novo Testamento até o fim do século XX.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Embora haja consenso amplo de que o nome é feminino (Júnia), uma corrente minoritária de exegetas debate se 'episēmoi en tois apostolois' significa 'notáveis entre os apóstolos' (sentido inclusivo, majoritário) ou 'bem conhecidos pelos apóstolos' (sentido exclusivo).",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "iounian-junia",
+      "surfacePtBr": "Júnia",
+      "originalScript": "Ἰουνιᾶν",
+      "transliteration": "Iounian",
+      "language": "grego",
+      "literalMeaning": "Júnia (nome próprio latino feminino)",
+      "philologicalFacts": "Nos manuscritos unciais mais antigos não há acentos; a acentuação circunflexa masculina (Ἰουνιᾶν) em edições modernas (inclusive na SR GNT como herança editorial) contrasta com a ausência absoluta do nome masculino 'Junias' em inscrições romanas.",
+      "scholarlyAnalysis": "Eldon Jay Epp demonstrou que o nome feminino Junia aparece centenas de vezes no mundo romano e foi lido unanimemente como feminino pelos Pais da Igreja.",
+      "glossarySlug": "iounian-junia",
+      "bibliography": [
+        {
+          "sourceId": "epp-2005",
+          "locator": "pp. 23-68"
+        },
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 480"
+        }
+      ]
+    },
+    {
+      "id": "episemoi-en-tois-apostolois",
+      "surfacePtBr": "notáveis entre os apóstolos",
+      "originalScript": "ἐπίσημοι ἐν τοῖς ἀποστόλοις",
+      "transliteration": "episēmoi en tois apostolois",
+      "language": "grego",
+      "literalMeaning": "distintos/notáveis entre os apóstolos",
+      "philologicalFacts": "A construção adjetivo + ἐν + dativo plural ('entre os X') na sintaxe grega clássica e koiné expressa normalmente pertencimento ao grupo citado.",
+      "scholarlyAnalysis": "Na leitura majoritária (Epp, Jewett, Moo), Andrônico e Júnia faziam parte do círculo mais amplo de apóstolos itinerantes da primeira geração cristã, anteriores à conversão de Paulo.",
+      "divergences": "Alguns autores propõem que ἐν + dativo teria sentido de referência ('estimados pelos apóstolos'), leitura considerada gramaticalmente forçada pela maioria dos helenistas.",
+      "bibliography": [
+        {
+          "sourceId": "jewett-2007",
+          "locator": "pp. 963-965"
+        },
+        {
+          "sourceId": "epp-2005",
+          "locator": "pp. 69-78"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Rom 16:7"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Rom 16:7"
+    },
+    {
+      "sourceId": "epp-2005",
+      "locator": "pp. 23-78"
+    },
+    {
+      "sourceId": "jewett-2007",
+      "locator": "pp. 961-965"
+    }
+  ]
+}

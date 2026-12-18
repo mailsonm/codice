@@ -1,0 +1,48 @@
+---
+import { withBase } from '../domain/url';
+
+const base = import.meta.env.BASE_URL;
+const currentPath = Astro.url.pathname;
+
+const navItems = [
+  { label: 'Início', href: withBase('/', base) },
+  { label: 'Dicionário', href: withBase('/dicionario/', base) },
+  { label: 'Metodologia', href: withBase('/metodologia/', base) },
+  { label: 'Busca', href: withBase('/busca/', base) },
+];
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href={withBase('/', base)}>
+      <span>Códice</span> · Texto &amp; Origem
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <ul class="nav-list">
+        {
+          navItems.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                aria-current={currentPath === item.href ? 'page' : undefined}
+              >
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <button
+            type="button"
+            class="btn"
+            data-theme-toggle
+            aria-pressed="false"
+          >
+            Tema escuro
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
