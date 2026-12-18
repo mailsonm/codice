@@ -84,5 +84,19 @@ const og = buildOpenGraphMeta({
     <script>
       import '../scripts/theme';
     </script>
+    {
+      import.meta.env.PROD && (
+        <script
+          is:inline
+          define:vars={{ swUrl: withBase('/sw.js', base) }}
+        >
+          if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function () {
+              navigator.serviceWorker.register(swUrl).catch(function () {});
+            });
+          }
+        </script>
+      )
+    }
   </body>
 </html>
