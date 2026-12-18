@@ -1,0 +1,60 @@
+{
+  "id": "JOS/6/17-21",
+  "dossierSlugs": [
+    "violencia-guerra-e-retaliacao"
+  ],
+  "bookTitlePtBr": "Josué",
+  "referenceLabel": "Josué 6:17-21",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וְהָיְתָה הָעִיר חֵרֶם הִיא וְכָל־אֲשֶׁר־בָּהּ לַיהוָה",
+  "transliterationPtBr": "vehayetah ha'ir cherem hi vekhol-asher-bah laYHWH",
+  "directTranslation": "E será a cidade consagrada à destruição ritual, ela e tudo o que há nela, para YHWH",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Porém a cidade será anátema ao Senhor, ela e tudo quanto houver nela"
+  },
+  "comparisonSummary": "O termo eclesiástico tardio 'anátema' obscurece o conceito antigo de 'cherem' (interdição cultual de guerra), que na literatura deuteronomista funciona como retórica teológica de separação absoluta e devoção exclusiva do espólio à divindade.",
+  "historicalContext": "Narrado séculos após a Idade do Bronze Tardio sob perspectiva teológica deuteronomista, o relato da queda de Jericó usa o conceito de 'cherem' (também documentado na Estela de Mesha moabita) como discurso idealizado de fidelidade religiosa a YHWH, contrastando o despojo proibido com a proteção concedida a Raabe e sua família (v. 17b).",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "cherem",
+      "surfacePtBr": "consagrada à destruição ritual",
+      "originalScript": "חֵרֶם",
+      "transliteration": "cherem",
+      "language": "hebraico",
+      "literalMeaning": "coisa interditada/consagrada irrevogavelmente",
+      "philologicalFacts": "Substantivo masculino (חֵרֶם) traduzido pela Septuaginta como ἀνάθεμα (anathema, oferta dedicada), de onde passou ao português 'anátema'.",
+      "scholarlyAnalysis": "Richard Nelson observa que o cherem em Josué reflete uma ideologia teológica tardia sobre pureza cultual e não deve ser confundido com a prática histórica real de toda a conquista.",
+      "glossarySlug": "herem",
+      "bibliography": [
+        {
+          "sourceId": "nelson-1997",
+          "locator": "pp. 91-95"
+        },
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 353-354"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Josh 6:17"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Josh 6:17"
+    },
+    {
+      "sourceId": "nelson-1997",
+      "locator": "pp. 88-96"
+    }
+  ]
+}

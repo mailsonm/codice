@@ -1,0 +1,60 @@
+{
+  "id": "JHN/10/10",
+  "dossierSlugs": [
+    "dinheiro-dizimo-e-prosperidade"
+  ],
+  "bookTitlePtBr": "João",
+  "referenceLabel": "João 10:10",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ὁ κλέπτης οὐκ ἔρχεται εἰ μὴ ἵνα κλέψῃ καὶ θύσῃ καὶ ἀπολέσῃ· ἐγὼ ἦλθον ἵνα ζωὴν ἔχωσιν καὶ περισσὸν ἔχωσιν.",
+  "transliterationPtBr": "ho kleptēs ouk erchetai ei mē hina klepsē kai thysē kai apolesē; egō ēlthon hina zōēn echōsin kai perisson echōsin",
+  "directTranslation": "O ladrão não vem senão para roubar, abater e destruir; eu vim para que tenham vida e a tenham em plenitude transbordante.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "O ladrão não vem senão a roubar, a matar e a destruir; eu vim para que tenham vida, e a tenham com abundância."
+  },
+  "comparisonSummary": "A expressão 'em abundância' ('perisson') refere-se à plenitude da vida eterna ('zōē') concedida pelo Bom Pastor que entrega sua vida pelo rebanho (v. 11), e não a acúmulo financeiro ou riqueza material.",
+  "historicalContext": "No discurso do Bom Pastor (João 10:1-18), que dá continuidade à controvérsia com as lideranças religiosas após a cura do cego de nascença (capítulo 9), Jesus contrapõe os falsos pastores/ladrões ao pastor legítimo. No Evangelho de João, 'vida' (zōē) designa consistentemente a comunhão eterna com Deus, culminando na crucificação e ressurreição.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "perisson",
+      "surfacePtBr": "em plenitude transbordante",
+      "originalScript": "περισσὸν",
+      "transliteration": "perisson",
+      "language": "grego",
+      "literalMeaning": "abundante, extraordinário, além da medida",
+      "philologicalFacts": "Adjetivo neutro singular de περισσός (perissos) funcionando como objeto ou advérbio ligado a ζωὴν ἔχωσιν ('tenham vida').",
+      "scholarlyAnalysis": "Craig Keener observa que a 'abundância' joanina expressa a qualidade escatológica da vida no Espírito (João 4:14; 7:38), jamais prosperidade econômica.",
+      "glossarySlug": "perisson",
+      "bibliography": [
+        {
+          "sourceId": "keener-2003",
+          "locator": "pp. 814-816"
+        },
+        {
+          "sourceId": "bdag-2000",
+          "locator": "pp. 805-806"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "John 10:10"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "John 10:10"
+    },
+    {
+      "sourceId": "keener-2003",
+      "locator": "pp. 812-818"
+    }
+  ]
+}

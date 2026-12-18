@@ -1,0 +1,64 @@
+{
+  "id": "EPH/6/5-9",
+  "dossierSlugs": [
+    "escravidao-poder-e-submissao"
+  ],
+  "bookTitlePtBr": "Efésios",
+  "referenceLabel": "Efésios 6:5-9",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Οἱ δοῦλοι, ὑπακούετε τοῖς κατὰ σάρκα κυρίοις μετὰ φόβου καὶ τρόμου",
+  "transliterationPtBr": "Hoi douloi, hypakouete tois kata sarka kyriois meta phobou kai tromou",
+  "directTranslation": "Os escravos, obedecei aos senhores segundo a carne com temor e tremor",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Vós, servos, obedecei a vossos senhores segundo a carne, com temor e tremor"
+  },
+  "comparisonSummary": "A tradução 'servos' mascara o termo jurídico 'douloi' ('escravos'), ocultando que o código doméstico (Haustafel) de Efésios se dirige diretamente a pessoas escravizadas e a seus proprietários ('kyriois') no sistema escravista romano.",
+  "historicalContext": "Nos códigos domésticos greco-romanos adaptados pelas cartas paulinas e pós-paulinas (Efésios 5:21–6:9; Colossenses 3:18–4:1), a casa patriarcal incluía marido/esposa, pais/filhos e senhores/escravos. Embora o v. 9 ordene aos senhores que deixem as ameaças porque o verdadeiro Senhor está nos céus, o texto não decreta a abolição da escravidão — fato que foi usado por defensores da escravidão no século XIX e que só é compreendido com honestidade quando 'doulos' não é suavizado.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hoi-douloi",
+      "surfacePtBr": "Os escravos",
+      "originalScript": "Οἱ δοῦλοι",
+      "transliteration": "Hoi douloi",
+      "language": "grego",
+      "literalMeaning": "os escravos",
+      "philologicalFacts": "Nominativo plural com artigo usado como vocativo de δοῦλος (doulos, escravo).",
+      "scholarlyAnalysis": "Jennifer Glancy e Harold Hoehner confirmam que o termo designa escravos domésticos sob poder absoluto de proprietários romanos.",
+      "glossarySlug": "doulos",
+      "bibliography": [
+        {
+          "sourceId": "glancy-2002",
+          "locator": "pp. 142-145"
+        },
+        {
+          "sourceId": "hoehner-2002",
+          "locator": "pp. 801-806"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Eph 6:5"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Eph 6:5"
+    },
+    {
+      "sourceId": "hoehner-2002",
+      "locator": "pp. 800-816"
+    },
+    {
+      "sourceId": "glancy-2002",
+      "locator": "pp. 140-152"
+    }
+  ]
+}

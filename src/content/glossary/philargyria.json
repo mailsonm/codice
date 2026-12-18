@@ -1,0 +1,26 @@
+{
+  "slug": "philargyria",
+  "term": "Philargyria",
+  "originalScript": "φιλαργυρία",
+  "transliteration": "philargyria",
+  "language": "grego",
+  "traditionalRendering": "amor ao dinheiro",
+  "directSense": "afeição excessiva à prata/dinheiro, avareza",
+  "philologicalFacts": "Composto de φίλος (philos, amigo/amante) + ἄργυρος (argyros, prata/moeda). Em 1 Timóteo 6:10, o substantivo aparece sem artigo definido, o que na gramática grega enfatiza a qualidade ('uma raiz de todo tipo de males é o amor ao dinheiro').",
+  "misconceptionHistory": "O provérbio popular frequentemente cita o texto de forma truncada como 'o dinheiro é a raiz de todos os males', confundindo o objeto material (dinheiro) com a disposição psicológica e ética (philargyria, a ganância).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "1TI/6/10"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 1056"
+    },
+    {
+      "sourceId": "mounce-2000",
+      "locator": "pp. 346-349"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "slug": "herem",
+  "term": "Herem",
+  "originalScript": "חֵרֶם",
+  "transliteration": "cherem",
+  "language": "hebraico",
+  "traditionalRendering": "anátema / condenado à destruição",
+  "directSense": "consagrado irrevogavelmente à divindade mediante interdição ou destruição total (espólio sagrado)",
+  "philologicalFacts": "Substantivo hebraico ligado à raiz ח־ר־ם (separar, interditar, dedicar irrevogavelmente). Paralelos epigráficos como a Estela de Mesha (Moabe, século IX a.C.) mostram que o herem era uma prática guerreira-cultual compartilhada por povos do Levante.",
+  "misconceptionHistory": "Traduzido por 'anátema' (termo eclesiástico grego posterior), o vocábulo perde seu vínculo com a teologia de guerra antiga do Antigo Oriente Próximo e com a retórica deuteronomista de fronteiras identitárias.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "JOS/6/17-21"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "halot-2000",
+      "locator": "pp. 353-354"
+    },
+    {
+      "sourceId": "nelson-1997",
+      "locator": "pp. 91-95"
+    }
+  ]
+}

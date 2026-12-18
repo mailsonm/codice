@@ -1,0 +1,85 @@
+{
+  "id": "ROM/13/1-7",
+  "dossierSlugs": [
+    "escravidao-poder-e-submissao"
+  ],
+  "bookTitlePtBr": "Romanos",
+  "referenceLabel": "Romanos 13:1-7",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Πᾶσα ψυχὴ ἐξουσίαις ὑπερεχούσαις ὑποτασσέσθω· οὐ γὰρ ἔστιν ἐξουσία εἰ μὴ ὑπὸ θεοῦ",
+  "transliterationPtBr": "Pasa psychē exousiais hyperechousais hypotassesthō; ou gar estin exousia ei mē hypo theou",
+  "directTranslation": "Toda pessoa submeta-se ordenadamente às autoridades superiores; pois não há autoridade senão sob Deus",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Toda alma esteja sujeita às potestades superiores; porque não há potestade que não venha de Deus"
+  },
+  "comparisonSummary": "O verbo 'hypotassesthō' indica ordenamento cívico prudente ('submeter-se ordenadamente') em vez de obediência cega e incondicional a tiranias, sendo dirigido a comunidades cristãs vulneráveis em Roma sob o governo de Nero.",
+  "historicalContext": "Escrita por volta de 57 d.C., durante os primeiros anos do reinado de Nero e logo após a expulsão e retorno dos judeus de Roma (Édito de Cláudio), a passagem orienta os cristãos romanos a não provocarem repressão fiscal ou rebeliões armadas (vv. 6-7), mantendo-se dentro da ética do amor ao próximo (vv. 8-10).",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Intérpretes debatem se Romanos 13:1-7 formula uma teologia política universal de legitimação estatal (leitura tradicional) ou uma exortação pragmática e contextual de sobrevivência comunitária diante do fisco romano, em tensão com Apocalipse 13 e Atos 5:29 (Jewett).",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "exousiais",
+      "surfacePtBr": "autoridades superiores",
+      "originalScript": "ἐξουσίαις ὑπερεχούσαις",
+      "transliteration": "exousiais hyperechousais",
+      "language": "grego",
+      "literalMeaning": "autoridades/poderes que estão acima",
+      "philologicalFacts": "Dativo plural de ἐξουσία (exousia, poder/autoridade) qualificado pelo particípio ὑπερεχούσαις (que exercem preeminência).",
+      "scholarlyAnalysis": "Designa os magistrados e coletores de impostos do Império Romano na capital, não regimes absolutistas modernos.",
+      "bibliography": [
+        {
+          "sourceId": "jewett-2007",
+          "locator": "pp. 786-791"
+        },
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 353"
+        }
+      ]
+    },
+    {
+      "id": "hypotassestho",
+      "surfacePtBr": "submeta-se ordenadamente",
+      "originalScript": "ὑποτασσέσθω",
+      "transliteration": "hypotassesthō",
+      "language": "grego",
+      "literalMeaning": "coloque-se em ordem sob",
+      "philologicalFacts": "Imperativo presente médio-passivo de ὑποτάσσω (hypotassō), diferente de πειθαρχέω (obedecer cegamente). Implica reconhecer a ordem civil sem necessariamente aprovar moralmente o governante.",
+      "scholarlyAnalysis": "Robert Jewett e Douglas Moo observam que Paulo subordina a própria obediência cívica ao critério do bem comum (vv. 3-4) e do amor (vv. 8-10).",
+      "divergences": "Autores divergem sobre até que ponto a fórmula paulina limita a resistência civil diante de governos opressores.",
+      "bibliography": [
+        {
+          "sourceId": "jewett-2007",
+          "locator": "pp. 787-792"
+        },
+        {
+          "sourceId": "moo-2018",
+          "locator": "pp. 806-814"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Rom 13:1"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Rom 13:1"
+    },
+    {
+      "sourceId": "jewett-2007",
+      "locator": "pp. 780-803"
+    },
+    {
+      "sourceId": "moo-2018",
+      "locator": "pp. 804-821"
+    }
+  ]
+}

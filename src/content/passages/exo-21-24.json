@@ -1,0 +1,60 @@
+{
+  "id": "EXO/21/24",
+  "dossierSlugs": [
+    "violencia-guerra-e-retaliacao"
+  ],
+  "bookTitlePtBr": "Êxodo",
+  "referenceLabel": "Êxodo 21:24",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "עַיִן תַּחַת עַיִן שֵׁן תַּחַת שֵׁן יָד תַּחַת יָד רֶגֶל תַּחַת רָגֶל",
+  "transliterationPtBr": "ayin tachat ayin shen tachat shen yad tachat yad regel tachat ragel",
+  "directTranslation": "Olho em lugar de olho, dente em lugar de dente, mão em lugar de mão, pé em lugar de pé.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "olho por olho, dente por dente, mão por mão, pé por pé"
+  },
+  "comparisonSummary": "A expressão 'olho por olho' passou ao senso comum como sinônimo de vingança implacável, quando no direito do Antigo Oriente Próximo ('lex talionis') sua função era exatamente o oposto: impor um limite máximo proporcional à retaliação judicial.",
+  "historicalContext": "Integrando o Código da Aliança (Êxodo 21:22-25) e paralelo às leis do Código de Hamurabi (§§ 196-200), o princípio de talião protegia os mais fracos contra vinganças desmedidas de clãs poderosos. Na tradição jurídica judaica posterior (e já em Êxodo 21:26-32), a fórmula era aplicada por meio de compensação financeira equivalente ao dano.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "ayin-tachat-ayin",
+      "surfacePtBr": "Olho em lugar de olho",
+      "originalScript": "עַיִן תַּחַת עַיִן",
+      "transliteration": "ayin tachat ayin",
+      "language": "hebraico",
+      "literalMeaning": "olho em substituição/equivalência de olho",
+      "philologicalFacts": "A preposição תַּחַת (tachat, 'debaixo de / em lugar de') expressa troca ou equivalência jurídica, e não impulso de vingança privada.",
+      "scholarlyAnalysis": "William Propp destaca que a fórmula estabelece o teto da pena judicial, impedindo a escalada de violência entre famílias.",
+      "glossarySlug": "lex-talionis",
+      "bibliography": [
+        {
+          "sourceId": "propp-2006",
+          "locator": "pp. 226-229"
+        },
+        {
+          "sourceId": "halot-2000",
+          "locator": "p. 1722"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Exod 21:24"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Exod 21:24"
+    },
+    {
+      "sourceId": "propp-2006",
+      "locator": "pp. 224-232"
+    }
+  ]
+}

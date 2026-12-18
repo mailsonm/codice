@@ -1,0 +1,26 @@
+{
+  "slug": "eved",
+  "term": "Eved",
+  "originalScript": "עֶבֶד",
+  "transliteration": "eved",
+  "language": "hebraico",
+  "traditionalRendering": "servo",
+  "directSense": "escravo, trabalhador cativo por dívida ou guerra, ou vassalo subordinado",
+  "philologicalFacts": "Substantivo masculino derivado da raiz ע־ב־ד (trabalhar, servir). No Código da Aliança (Êxodo 21:2-11), designa pessoas submetidas a servidão por dívida (com alforria no sétimo ano para homens hebreus) ou escravidão perpétua.",
+  "misconceptionHistory": "A tradução sistemática por 'servo' em português amenizou a crueza jurídica da instituição escravista antiga descrita no texto legal.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "EXO/21/2-11"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "halot-2000",
+      "locator": "pp. 774-775"
+    },
+    {
+      "sourceId": "propp-2006",
+      "locator": "pp. 186-195"
+    }
+  ]
+}

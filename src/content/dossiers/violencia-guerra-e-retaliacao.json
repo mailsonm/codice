@@ -1,0 +1,13 @@
+{
+  "slug": "violencia-guerra-e-retaliacao",
+  "order": 6,
+  "title": "Violência, Guerra e Retaliação",
+  "subtitle": "Do Código da Aliança e a prática do herem aos salmos imprecatórios e à retórica profética.",
+  "summary": "Este dossiê examina quatro textos centrais sobre violência e retaliação: a função limitadora da lex talionis em Êxodo 21:24, o conceito cultual de herem em Josué 6, o lamento extremo do Salmo 137:9 e a hipérbole da espada em Mateus 10:34.",
+  "passageIds": [
+    "EXO/21/24",
+    "JOS/6/17-21",
+    "PSA/137/9",
+    "MAT/10/34"
+  ]
+}

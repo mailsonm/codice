@@ -1,0 +1,60 @@
+{
+  "id": "EXO/21/2-11",
+  "dossierSlugs": [
+    "escravidao-poder-e-submissao"
+  ],
+  "bookTitlePtBr": "Êxodo",
+  "referenceLabel": "Êxodo 21:2-11",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "כִּי תִקְנֶה עֶבֶד עִבְרִי שֵׁשׁ שָׁנִים יַעֲבֹד וּבַשְּׁבִעִת יֵצֵא לַחָפְשִׁי חִנָּם",
+  "transliterationPtBr": "ki tiqneh eved ivri shesh shanim ya'avod uvashevi'it yetse lachofshi chinnam",
+  "directTranslation": "Quando comprares um escravo hebreu, seis anos trabalhará, e no sétimo sairá livre gratuitamente.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Se comprares um servo hebreu, seis anos servirá; mas ao sétimo sairá livre, de graça."
+  },
+  "comparisonSummary": "Verter 'eved' por 'servo' ameniza a realidade jurídica de compra, venda e propriedade humana descrita no Código da Aliança, inclusive a distinção de gênero entre escravos homens (alforriados no sétimo ano) e mulheres vendidas como concubinas (vv. 7-11).",
+  "historicalContext": "Êxodo 21:2-11 abre o Código da Aliança (Êxodo 21–23) regulando a servidão por dívidas e a escravidão doméstica no Israel antigo, em diálogo com códigos legais mesopotâmicos como o de Hamurabi. Embora limite a duração da servidão de homens hebreus a seis anos, o texto mantém a legitimidade da instituição escravista e regras assimétricas para mulheres.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "eved",
+      "surfacePtBr": "escravo hebreu",
+      "originalScript": "עֶבֶד עִבְרִי",
+      "transliteration": "eved ivri",
+      "language": "hebraico",
+      "literalMeaning": "escravo/servo hebreu",
+      "philologicalFacts": "O verbo קָנָה (qanah, comprar/adquirir) combinado com עֶבֶד (eved) indica explicitamente transação comercial envolvendo pessoa em servidão.",
+      "scholarlyAnalysis": "William Propp ressalta que a tradução 'servo' mascara a condição jurídica de dependência e propriedade regulada nos versículos seguintes (inclusive a perfuração da orelha para servidão perpétua no v. 6).",
+      "glossarySlug": "eved",
+      "bibliography": [
+        {
+          "sourceId": "propp-2006",
+          "locator": "pp. 186-195"
+        },
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 774-775"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Exod 21:2"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Exod 21:2"
+    },
+    {
+      "sourceId": "propp-2006",
+      "locator": "pp. 184-201"
+    }
+  ]
+}

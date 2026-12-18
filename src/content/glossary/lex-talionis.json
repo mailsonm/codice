@@ -1,0 +1,26 @@
+{
+  "slug": "lex-talionis",
+  "term": "Lex Talionis (Olho por olho)",
+  "originalScript": "עַיִן תַּחַת עַיִן",
+  "transliteration": "ayin tachat ayin",
+  "language": "hebraico",
+  "traditionalRendering": "olho por olho",
+  "directSense": "olho em lugar de olho — princípio jurídico de proporcionalidade que limita a vingança",
+  "philologicalFacts": "Fórmula legal presente no Código da Aliança (Êxodo 21:24), em Levítico 24:20 e Deuteronômio 19:21, com paralelos diretos no Código de Hamurabi (§§ 196-200). A preposição תַּחַת (tachat, 'em lugar de') estabelece equivalência máxima na reparação.",
+  "misconceptionHistory": "Lida popularmente como incentivo à vingança pessoal ilimitada, a fórmula funcionava nos tribunais antigos como teto legal para impedir retaliações desproporcionais (como matar alguém por um ferimento ocular) e frequentemente era convertida em indenização financeira.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "EXO/21/24"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "propp-2006",
+      "locator": "pp. 226-229"
+    },
+    {
+      "sourceId": "halot-2000",
+      "locator": "p. 1722"
+    }
+  ]
+}

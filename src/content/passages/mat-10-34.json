@@ -1,0 +1,59 @@
+{
+  "id": "MAT/10/34",
+  "dossierSlugs": [
+    "violencia-guerra-e-retaliacao"
+  ],
+  "bookTitlePtBr": "Mateus",
+  "referenceLabel": "Mateus 10:34",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Μὴ νομίσητε ὅτι ἦλθον βαλεῖν εἰρήνην ἐπὶ τὴν γῆν· οὐκ ἦλθον βαλεῖν εἰρήνην ἀλλὰ μάχαιραν.",
+  "transliterationPtBr": "Mē nomisēte hoti ēlthon balein eirēnēn epi tēn gēn; ouk ēlthon balein eirēnēn alla machairan",
+  "directTranslation": "Não penseis que vim lançar paz sobre a terra; não vim lançar paz, mas uma espada.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Não cuideis que vim trazer a paz à terra; não vim trazer paz, mas espada"
+  },
+  "comparisonSummary": "Lida isoladamente fora do discurso missionário de Mateus 10, a frase 'não vim trazer paz, mas espada' foi usada para justificar guerras religiosas, quando o contexto imediato (vv. 35-37, citando Miqueias 7:6) explica a 'espada' como metáfora da ruptura familiar causada pela adesão ao evangelho.",
+  "historicalContext": "No discurso de envio dos doze (Mateus 10:16-39), Jesus adverte seus discípulos de que enfrentarão perseguição em tribunais, sinagogas e dentro das próprias casas. O paralelo exato em Lucas 12:51 substitui 'espada' (machaira) por 'divisão' (diamerismos), confirmando o sentido metafórico de conflito doméstico, e não de violência armada.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "machairan",
+      "surfacePtBr": "uma espada",
+      "originalScript": "μάχαιραν",
+      "transliteration": "machairan (acusativo de machaira)",
+      "language": "grego",
+      "literalMeaning": "espada curta, faca, instrumento de corte/separação",
+      "philologicalFacts": "Acusativo singular de μάχαιρα (machaira). O próprio Evangelho de Mateus rejeita o uso literal da espada em 26:52 ('todos os que lançam mão da espada à espada perecerão').",
+      "scholarlyAnalysis": "R. T. France mostra que os versículos 35-36 interpretam explicitamente a metáfora da espada como divisão entre pais e filhos dentro da família.",
+      "bibliography": [
+        {
+          "sourceId": "france-2007",
+          "locator": "pp. 409-411"
+        },
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 622"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Matt 10:34"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Matt 10:34"
+    },
+    {
+      "sourceId": "france-2007",
+      "locator": "pp. 408-413"
+    }
+  ]
+}

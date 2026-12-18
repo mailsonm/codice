@@ -1,0 +1,60 @@
+{
+  "id": "PHM/1/15-16",
+  "dossierSlugs": [
+    "escravidao-poder-e-submissao"
+  ],
+  "bookTitlePtBr": "Filemom",
+  "referenceLabel": "Filemom 1:15-16",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "οὐκέτι ὡς δοῦλον ἀλλʼ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν",
+  "transliterationPtBr": "ouketi hōs doulon all' hyper doulon, adelphon agapēton",
+  "directTranslation": "não mais como escravo, mas acima de escravo, irmão amado",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "não já como servo, antes, muito mais do que servo, como irmão amado"
+  },
+  "comparisonSummary": "Ao traduzir 'doulon' por 'servo', apaga-se o contraste dramático da carta: Onésimo era juridicamente um escravo fugitivo ou refugiado devolvido a seu senhor Filemom, e Paulo pede que ele seja recebido não mais como escravo, mas como irmão.",
+  "historicalContext": "Na Carta a Filemom, Paulo intercede pelo escravo Onésimo junto a seu proprietário cristão em Colossos. Pelo direito romano, escravos que fugiam ou buscavam mediação estavam sujeitos a punições severas; Paulo usa retórica persuasiva ('como irmão amado', 'recebe-o como a mim mesmo') para subverter internamente a relação senhor-escravo sem confronto direto com a lei imperial.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "doulon",
+      "surfacePtBr": "escravo",
+      "originalScript": "δοῦλον",
+      "transliteration": "doulon (acusativo de doulos)",
+      "language": "grego",
+      "literalMeaning": "escravo",
+      "philologicalFacts": "Acusativo singular de δοῦλος (doulos). Repetido duas vezes no versículo 16 para enfatizar a transformação de status ('não mais como escravo, mas acima de escravo').",
+      "scholarlyAnalysis": "Barth e Blanke mostram que Paulo apela para a fraternidade cristã a fim de esvaziar a dominação escravista e sugerir implicitamente a alforria de Onésimo.",
+      "glossarySlug": "doulos",
+      "bibliography": [
+        {
+          "sourceId": "barth-blanke-2000",
+          "locator": "pp. 406-418"
+        },
+        {
+          "sourceId": "glancy-2002",
+          "locator": "pp. 89-95"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Phlm 1:16"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Phlm 1:16"
+    },
+    {
+      "sourceId": "barth-blanke-2000",
+      "locator": "pp. 402-422"
+    }
+  ]
+}

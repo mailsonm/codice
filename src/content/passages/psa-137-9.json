@@ -1,0 +1,75 @@
+{
+  "id": "PSA/137/9",
+  "dossierSlugs": [
+    "violencia-guerra-e-retaliacao"
+  ],
+  "bookTitlePtBr": "Salmos",
+  "referenceLabel": "Salmos 137:9",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "אַשְׁרֵי שֶׁיֹּאחֵז וְנִפֵּץ אֶת־עֹלָלַיִךְ אֶל־הַסָּלַע",
+  "transliterationPtBr": "ashrei sheyyochez venippetz et-olalayikh el-hassala",
+  "directTranslation": "Bem-aventurado quem agarrar e despedaçar os teus pequeninos contra a rocha.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Feliz aquele que pegar em teus filhos e der com eles nas pedras."
+  },
+  "comparisonSummary": "O verso não é um mandamento divino nem uma promessa de bênção literal, mas o clímax de um lamento traumático de exilados israelitas que entregam a Deus o seu grito de dor e desejo de retaliação contra o império babilônico (ecoando Isaías 13:16).",
+  "historicalContext": "Composto após a destruição de Jerusalém por Nabucodonosor (586 a.C.), o Salmo 137 expressa a angústia de prisioneiros às margens dos canais da Babilônia. Na poesia dos salmos imprecatórios, a vítima impotente verbaliza sua fúria diante de Deus sem empunhar armas, transferindo a justiça para o tribunal divino — razão pela qual o texto começa com 'Lembra-te, YHWH' (v. 7).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "ashrei",
+      "surfacePtBr": "Bem-aventurado",
+      "originalScript": "אַשְׁרֵי",
+      "transliteration": "ashrei",
+      "language": "hebraico",
+      "literalMeaning": "ditoso, feliz, afortunado",
+      "philologicalFacts": "Fórmula sapiencial e poética (construção plural de אֶשֶׁר, esher), diferente de בָּרוּךְ (barukh, abençoado por Deus).",
+      "scholarlyAnalysis": "Erich Zenger explica que a fórmula exprime a perspectiva apaixonada do sobrevivente traumatizado, não uma norma ética prescritiva.",
+      "bibliography": [
+        {
+          "sourceId": "zenger-1996",
+          "locator": "pp. 48-52"
+        },
+        {
+          "sourceId": "halot-2000",
+          "locator": "p. 98"
+        }
+      ]
+    },
+    {
+      "id": "olalayikh",
+      "surfacePtBr": "teus pequeninos",
+      "originalScript": "עֹלָלַיִךְ",
+      "transliteration": "olalayikh",
+      "language": "hebraico",
+      "literalMeaning": "tuas crianças pequenas / lactentes",
+      "philologicalFacts": "Substantivo plural עוֹלָל (olal, criança pequena) com sufixo feminino singular referente à 'filha da Babilônia' (v. 8).",
+      "scholarlyAnalysis": "A imagem brutal reproduz o horror real das guerras de cerco antigas sofrido pelos próprios judeus em 586 a.C. (Lamentações 2:11-20).",
+      "bibliography": [
+        {
+          "sourceId": "zenger-1996",
+          "locator": "pp. 49-53"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Ps 137:9"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Ps 137:9"
+    },
+    {
+      "sourceId": "zenger-1996",
+      "locator": "pp. 45-56"
+    }
+  ]
+}

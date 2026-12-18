@@ -1,0 +1,79 @@
+{
+  "id": "MAL/3/10",
+  "dossierSlugs": [
+    "dinheiro-dizimo-e-prosperidade"
+  ],
+  "bookTitlePtBr": "Malaquias",
+  "referenceLabel": "Malaquias 3:10",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "הָבִיאוּ אֶת־כָּל־הַמַּעֲשֵׂר אֶל־בֵּית הָאוֹצָר וִיהִי טֶרֶף בְּבֵיתִי",
+  "transliterationPtBr": "havi'u et-kol-hamma'aser el-beit ha'otsar vihi teref beveiti",
+  "directTranslation": "Trazei todo o dízimo agrícola à casa do depósito, para que haja alimento em minha casa",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Trazei todos os dízimos à casa do tesouro, para que haja mantimento na minha casa"
+  },
+  "comparisonSummary": "Ao traduzir 'beit ha'otsar' por 'casa do tesouro' e dissociar 'maaser' de sua base agrária, leituras contemporâneas transformaram uma exortação pós-exílica sobre o sustento alimentar dos levitas do Templo em promessa monetária de prosperidade individual.",
+  "historicalContext": "Escrito na província persa de Judá (século V a.C.), o livro de Malaquias confronta sacerdotes corruptos e proprietários de terras que sonegavam a décima parte das colheitas e rebanhos (Deuteronômio 14:22-29), deixando os levitas sem alimento ('teref') e os camponeses vulneráveis após secas e pragas agrícolas (v. 11).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "maaser",
+      "surfacePtBr": "o dízimo agrícola",
+      "originalScript": "הַמַּעֲשֵׂר",
+      "transliteration": "hamma'aser",
+      "language": "hebraico",
+      "literalMeaning": "a décima parte (da produção agrária)",
+      "philologicalFacts": "Substantivo מַעֲשֵׂר (ma'aser) com artigo definido. Na Torá, o dízimo incidia exclusivamente sobre grãos, vinho, azeite e rebanhos (Levítico 27:30-32; Deuteronômio 14:22-23), jamais sobre salários em moeda.",
+      "scholarlyAnalysis": "Pieter Verhoef destaca que o depósito ('beit ha'otsar') era um celeiro e armazém anexo ao Templo de Jerusalém (Neemias 10:38-39).",
+      "bibliography": [
+        {
+          "sourceId": "verhoef-1987",
+          "locator": "pp. 305-309"
+        },
+        {
+          "sourceId": "halot-2000",
+          "locator": "p. 618"
+        }
+      ]
+    },
+    {
+      "id": "teref",
+      "surfacePtBr": "alimento",
+      "originalScript": "טֶרֶף",
+      "transliteration": "teref",
+      "language": "hebraico",
+      "literalMeaning": "provisão alimentar, sustento",
+      "philologicalFacts": "Substantivo masculino usado para alimento/provisão (como em Provérbios 31:15). Confirma que o dízimo consistia em víveres para os servidores do santuário, viúvas e órfãos.",
+      "scholarlyAnalysis": "A promessa de abrir as janelas do céu (v. 10b) refere-se à chuva fecunda sobre as lavouras (v. 11), e não a multiplicação financeira instantânea.",
+      "bibliography": [
+        {
+          "sourceId": "verhoef-1987",
+          "locator": "pp. 307-310"
+        },
+        {
+          "sourceId": "bdb-1906",
+          "locator": "p. 383"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Mal 3:10"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Mal 3:10"
+    },
+    {
+      "sourceId": "verhoef-1987",
+      "locator": "pp. 304-312"
+    }
+  ]
+}

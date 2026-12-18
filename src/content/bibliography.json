@@ -402,5 +402,105 @@
     "publisher": "Word Books",
     "type": "commentary",
     "identifier": "ISBN 978-0849902499"
+  },
+  {
+    "id": "propp-2006",
+    "authors": [
+      "William H. C. Propp"
+    ],
+    "title": "Exodus 19–40: A New Translation with Introduction and Commentary (Anchor Bible)",
+    "year": 2006,
+    "publisher": "Doubleday",
+    "type": "commentary",
+    "identifier": "ISBN 978-0385246934"
+  },
+  {
+    "id": "glancy-2002",
+    "authors": [
+      "Jennifer A. Glancy"
+    ],
+    "title": "Slavery in Early Christianity",
+    "year": 2002,
+    "publisher": "Oxford University Press",
+    "type": "book",
+    "identifier": "ISBN 978-0195136098"
+  },
+  {
+    "id": "barth-blanke-2000",
+    "authors": [
+      "Markus Barth",
+      "Helmut Blanke"
+    ],
+    "title": "The Letter to Philemon: A New Translation with Notes and Commentary (ECC)",
+    "year": 2000,
+    "publisher": "Eerdmans",
+    "type": "commentary",
+    "identifier": "ISBN 978-0802838292"
+  },
+  {
+    "id": "hoehner-2002",
+    "authors": [
+      "Harold W. Hoehner"
+    ],
+    "title": "Ephesians: An Exegetical Commentary",
+    "year": 2002,
+    "publisher": "Baker Academic",
+    "type": "commentary",
+    "identifier": "ISBN 978-0801026140"
+  },
+  {
+    "id": "nelson-1997",
+    "authors": [
+      "Richard D. Nelson"
+    ],
+    "title": "Joshua: A Commentary (Old Testament Library)",
+    "year": 1997,
+    "publisher": "Westminster John Knox Press",
+    "type": "commentary",
+    "identifier": "ISBN 978-0664226664"
+  },
+  {
+    "id": "zenger-1996",
+    "authors": [
+      "Erich Zenger"
+    ],
+    "title": "A God of Vengeance? Understanding the Psalms of Divine Wrath",
+    "year": 1996,
+    "publisher": "Westminster John Knox Press",
+    "type": "book",
+    "identifier": "ISBN 978-0664255619"
+  },
+  {
+    "id": "verhoef-1987",
+    "authors": [
+      "Pieter A. Verhoef"
+    ],
+    "title": "The Books of Haggai and Malachi (NICOT)",
+    "year": 1987,
+    "publisher": "Eerdmans",
+    "type": "commentary",
+    "identifier": "ISBN 978-0802825339"
+  },
+  {
+    "id": "keener-2003",
+    "authors": [
+      "Craig S. Keener"
+    ],
+    "title": "The Gospel of John: A Commentary",
+    "year": 2003,
+    "publisher": "Baker Academic",
+    "type": "commentary",
+    "identifier": "ISBN 978-0801046759"
+  },
+  {
+    "id": "france-2007",
+    "authors": [
+      "R. T. France"
+    ],
+    "title": "The Gospel of Matthew (NICNT)",
+    "year": 2007,
+    "publisher": "Eerdmans",
+    "type": "commentary",
+    "identifier": "ISBN 978-0802825018"
   }
 ]

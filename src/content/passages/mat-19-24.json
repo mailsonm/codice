@@ -1,0 +1,59 @@
+{
+  "id": "MAT/19/24",
+  "dossierSlugs": [
+    "dinheiro-dizimo-e-prosperidade"
+  ],
+  "bookTitlePtBr": "Mateus",
+  "referenceLabel": "Mateus 19:24",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "πάλιν δὲ λέγω ὑμῖν, εὐκοπώτερόν ἐστιν κάμηλον διὰ τρυπήματος ῥαφίδος διελθεῖν ἢ πλούσιον εἰς τὴν βασιλείαν τοῦ θεοῦ εἰσελθεῖν.",
+  "transliterationPtBr": "palin de legō hymin, eukopōteron estin kamēlon dia trypēmatos rhaphidos dielthein ē plousion eis tēn basileian tou theou eiselthein",
+  "directTranslation": "E outra vez vos digo: é mais fácil um camelo atravessar pelo fundo de uma agulha do que um rico entrar no reino de Deus.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E outra vez vos digo que é mais fácil passar um camelo pelo fundo de uma agulha do que entrar um rico no reino de Deus."
+  },
+  "comparisonSummary": "Não há evidência arqueológica ou filológica para o mito tardio de que o 'fundo da agulha' fosse um portão estreito de Jerusalém, nem para a troca de 'kamēlos' ('camelo') por 'kamilos' ('corda'): o dito usa uma hipérbole semítica de impossibilidade humana (v. 26).",
+  "historicalContext": "Após o diálogo com o jovem rico que se recusa a repartir seus bens com os pobres (Mateus 19:16-22), Jesus pronuncia uma imagem cômica e chocante de impossibilidade, paralela ao provérbio talmúdico posterior sobre um elefante passando pelo buraco de uma agulha. Os discípulos reagem espantados ('Quem poderá, então, salvar-se?', v. 25), justamente porque não suavizaram a metáfora.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "kamelon",
+      "surfacePtBr": "um camelo",
+      "originalScript": "κάμηλον",
+      "transliteration": "kamēlon",
+      "language": "grego",
+      "literalMeaning": "um camelo",
+      "philologicalFacts": "Todos os manuscritos gregos antigos e confiáveis leem κάμηλον (kamēlon, camelo); a variante κάμιλον (kamilos, corda grossa) surge apenas em manuscritos muito tardios como tentativa de atenuar a hipérbole.",
+      "scholarlyAnalysis": "R. T. France confirma que tanto a teoria da 'corda' quanto a lenda medieval do 'portão chamado Agulha' carecem de base histórica e contradizem a reação de assombro dos discípulos no v. 25.",
+      "bibliography": [
+        {
+          "sourceId": "france-2007",
+          "locator": "pp. 739-741"
+        },
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 506"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Matt 19:24"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Matt 19:24"
+    },
+    {
+      "sourceId": "france-2007",
+      "locator": "pp. 738-742"
+    }
+  ]
+}
