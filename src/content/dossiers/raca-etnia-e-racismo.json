@@ -1,0 +1,13 @@
+{
+  "slug": "raca-etnia-e-racismo",
+  "order": 2,
+  "title": "Raça, Etnia e Racismo",
+  "subtitle": "Desconstruindo mitos raciais pós-bíblicos à luz do hebraico e do grego.",
+  "summary": "Este dossiê examina quatro passagens frequentemente mobilizadas em debates sobre etnia, alteridade e hierarquias raciais — da chamada 'maldição de Canaã' e a esposa cuxita de Moisés até a tradução adversativa em Cânticos 1:5 e a igualdade étnica em Gálatas 3:28.",
+  "passageIds": [
+    "GEN/9/25",
+    "NUM/12/1-15",
+    "SNG/1/5",
+    "GAL/3/28"
+  ]
+}

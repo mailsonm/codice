@@ -1,0 +1,71 @@
+{
+  "id": "SNG/1/5",
+  "dossierSlugs": [
+    "raca-etnia-e-racismo"
+  ],
+  "bookTitlePtBr": "Cânticos",
+  "referenceLabel": "Cânticos 1:5",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "שְׁחוֹרָה אֲנִי וְנָאוָה בְּנוֹת יְרוּשָׁלִָם כְּאָהֳלֵי קֵדָר כִּירִיעוֹת שְׁלֹמֹה",
+  "transliterationPtBr": "shechorah ani venavah benot Yerushalaim ke'oholei Qedar kir'ot Shelomoh",
+  "directTranslation": "Negra sou eu e formosa, ó filhas de Jerusalém, como as tendas de Quedar, como as cortinas de Salomão.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Eu sou morena, porém formosa, ó filhas de Jerusalém, como as tendas de Quedar, como as cortinas de Salomão."
+  },
+  "comparisonSummary": "A substituição da conjunção copulativa hebraica 'waw' ('e') pela adversativa 'porém' / 'mas', somada à troca de 'negra' ('shechorah') por 'morena', cria uma oposição inexistente no original entre pele escura e beleza.",
+  "historicalContext": "Na poesia erótica do Cântico dos Cânticos, a protagonista compara sua pele às tendas negras de pelo de cabra dos nômades de Quedar e às luxuosas tapeçarias do palácio de Salomão — duas imagens paralelas de beleza, dignidade e contraste visual admirável.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [
+    {
+      "sourceEdition": "NVI",
+      "quotedFragment": "Escura estou, mas sou formosa",
+      "attribution": "Nova Versão Internacional (Biblica)",
+      "analyticalNote": "Mantém a conjunção adversativa 'mas' herdada da Vulgata ('nigra sum sed formosa'), transformando a afirmação dupla 'negra e bela' em concessão."
+    }
+  ],
+  "keyTerms": [
+    {
+      "id": "shechorah-venavah",
+      "surfacePtBr": "Negra sou eu e formosa",
+      "originalScript": "שְׁחוֹרָה אֲנִי וְנָאוָה",
+      "transliteration": "shechorah ani venavah",
+      "language": "hebraico",
+      "literalMeaning": "negra eu [sou] e formosa",
+      "philologicalFacts": "O adjetivo שְׁחוֹרָה (shechorah, feminina de shachor, negro/preto) une-se a נָאוָה (navah, bela/graciosa) pela conjunção copulativa וְ (waw, 'e').",
+      "scholarlyAnalysis": "Comentaristas como Marvin Pope e Othmar Keel destacam que o verso celebra conjuntamente as duas qualidades, sem o pedido de desculpas implícito em 'porém' ou 'mas'.",
+      "glossarySlug": "waw-negra-e-formosa",
+      "bibliography": [
+        {
+          "sourceId": "pope-1977",
+          "locator": "pp. 307-318"
+        },
+        {
+          "sourceId": "keel-1994",
+          "locator": "pp. 46-48"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Song 1:5"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Song 1:5"
+    },
+    {
+      "sourceId": "pope-1977",
+      "locator": "pp. 307-318"
+    },
+    {
+      "sourceId": "keel-1994",
+      "locator": "pp. 46-49"
+    }
+  ]
+}

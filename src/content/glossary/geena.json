@@ -1,0 +1,30 @@
+{
+  "slug": "geena",
+  "term": "Geena",
+  "originalScript": "γέεννα",
+  "transliteration": "geenna",
+  "language": "grego",
+  "traditionalRendering": "inferno",
+  "directSense": "Vale de Hinom (Ge-Hinnom), ao sul de Jerusalém, símbolo profético de juízo e destruição",
+  "philologicalFacts": "Transliteração grega do hebraico גֵּיא הִנֹּם (Ge-Hinnom, Vale dos Filhos de Hinom), um vale real nos arredores de Jerusalém associado nos profetas (Jeremias 7:31-32; 19:6) a sacrifícios idólatras e à futura ruína da cidade.",
+  "misconceptionHistory": "Vertida por 'inferno' em quase todas as Bíblias tradicionais, a palavra Geena perdeu sua referência geográfica e profética imediata, passando a funcionar exclusivamente como sinônimo do inferno medieval.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "MAT/5/22"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 191"
+    },
+    {
+      "sourceId": "davies-allison-1988",
+      "locator": "pp. 514-516"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 228-240"
+    }
+  ]
+}

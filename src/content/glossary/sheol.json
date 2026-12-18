@@ -1,0 +1,30 @@
+{
+  "slug": "sheol",
+  "term": "Sheol",
+  "originalScript": "שְׁאוֹל",
+  "transliteration": "She'ol",
+  "language": "hebraico",
+  "traditionalRendering": "inferno / sepultura",
+  "directSense": "morada subterrânea dos mortos, o reino das sombras ou a sepultura comum",
+  "philologicalFacts": "Substantivo hebraico que ocorre 66 vezes na Bíblia Hebraica, designando o destino comum de todos os seres humanos após a morte — tanto justos quanto injustos (como Jacó em Gênesis 37:35 ou Jó em Jó 14:13). Não equivale a um lugar de tormento eterno punitivo.",
+  "misconceptionHistory": "Traduções tradicionais como a Almeida 1911 verteram Sheol ora por 'sepultura', ora por 'inferno', projetando sobre o Antigo Testamento uma teologia posterior de punição eterna pós-morte.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "PSA/16/10"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "halot-2000",
+      "locator": "pp. 1368-1370"
+    },
+    {
+      "sourceId": "johnston-2002",
+      "locator": "pp. 69-85"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 139-154"
+    }
+  ]
+}

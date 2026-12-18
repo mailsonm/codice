@@ -1,0 +1,64 @@
+{
+  "id": "LUK/16/23",
+  "dossierSlugs": [
+    "inferno-julgamento-e-pos-vida"
+  ],
+  "bookTitlePtBr": "Lucas",
+  "referenceLabel": "Lucas 16:23",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "καὶ ἐν τῷ ᾅδῃ ἐπάρας τοὺς ὀφθαλμοὺς αὐτοῦ, ὑπάρχων ἐν βασάνοις, ὁρᾷ Ἀβραὰμ ἀπὸ μακρόθεν καὶ Λάζαρον ἐν τοῖς κόλποις αὐτοῦ.",
+  "transliterationPtBr": "kai en tō hadē eparas tous ophthalmous autou, hyparchōn en basanois, hora Abraam apo makrothen kai Lazaron en tois kolpois autou",
+  "directTranslation": "E no Hades, erguendo os seus olhos, estando em tormentos, vê Abraão de longe e Lázaro em seu seio.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E no inferno, erguendo os olhos, estando em tormentos, viu ao longe Abraão, e Lázaro no seu seio."
+  },
+  "comparisonSummary": "Ao traduzir 'Hades' por 'inferno', a versão tradicional funde o submundo comum dos mortos (onde tanto o rico quanto Lázaro e Abraão se encontram separados por um abismo na parábola) com a imagem posterior do inferno final.",
+  "historicalContext": "Na parábola do Rico e Lázaro (Lucas 16:19-31), Jesus adapta motivos folclóricos judaicos e egípcios/greco-romanos sobre inversão de fortunas no pós-morte para criticar a indiferença diante da pobreza (vv. 14, 29-31). No universo narrativo da parábola, o Hades abriga tanto o lado de tormento quanto o 'seio de Abraão', separados por um grande abismo (v. 26) — o que difere do juízo final.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hades",
+      "surfacePtBr": "Hades",
+      "originalScript": "ᾅδῃ",
+      "transliteration": "hadē (dativo de Hadēs)",
+      "language": "grego",
+      "literalMeaning": "o Hades, reino invisível dos mortos",
+      "philologicalFacts": "Substantivo masculino (ᾍδης) no caso dativo locativo. Na Septuaginta, traduz o hebraico Sheol mais de 60 vezes.",
+      "scholarlyAnalysis": "François Bovon ressalta que a cena pertence a uma parábola retórica sobre justiça social em vida, utilizando a topografia do Hades conhecida pelos ouvintes helenísticos.",
+      "glossarySlug": "hades",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 19"
+        },
+        {
+          "sourceId": "bovon-2013",
+          "locator": "pp. 482-486"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Luke 16:23"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Luke 16:23"
+    },
+    {
+      "sourceId": "bovon-2013",
+      "locator": "pp. 474-488"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 235-248"
+    }
+  ]
+}

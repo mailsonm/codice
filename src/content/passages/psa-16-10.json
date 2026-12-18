@@ -1,0 +1,104 @@
+{
+  "id": "PSA/16/10",
+  "dossierSlugs": [
+    "inferno-julgamento-e-pos-vida"
+  ],
+  "bookTitlePtBr": "Salmos",
+  "referenceLabel": "Salmos 16:10",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "כִּי לֹא־תַעֲזֹב נַפְשִׁי לִשְׁאוֹל לֹא־תִתֵּן חֲסִידְךָ לִרְאוֹת שָׁחַת",
+  "transliterationPtBr": "ki lo-ta'azov nafshi liShe'ol lo-titten chasidekha lir'ot shachat",
+  "directTranslation": "Pois não abandonarás a minha vida ao Sheol, nem entregarás o teu fiel para ver a cova.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Pois não deixarás a minha alma no inferno, nem permitirás que o teu Santo veja corrupção."
+  },
+  "comparisonSummary": "Ao traduzir 'nefesh' por 'alma' e 'Sheol' por 'inferno', a versão tradicional projeta um dualismo grego-medieval sobre um salmo hebraico que celebra a preservação da vida física diante da morte e da sepultura ('shachat').",
+  "historicalContext": "Nos Salmos israelitas, 'Sheol' e 'shachat' (cova/fossa) formam um paralelismo poético sinônimo para a morte e a descida ao túmulo. Quando a Septuaginta traduziu Sheol por 'Hades' e Atos 2:27 citou a Septuaginta, o termo foi posteriormente fundido com 'inferno' nas línguas modernas.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "nafshi",
+      "surfacePtBr": "minha vida",
+      "originalScript": "נַפְשִׁי",
+      "transliteration": "nafshi",
+      "language": "hebraico",
+      "literalMeaning": "minha garganta, meu alento, minha vida/pessoa",
+      "philologicalFacts": "Substantivo נֶפֶשׁ (nefesh) com sufixo possessivo de primeira pessoa. No hebraico bíblico, nefesh designa a pessoa inteira vivente, sua respiração ou apetite vital — não uma alma incorpórea separável do corpo.",
+      "scholarlyAnalysis": "O paralelismo com 'teu fiel' (chasidekha) confirma que 'nafshi' significa 'a mim mesmo / minha vida'.",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 711-713"
+        },
+        {
+          "sourceId": "johnston-2002",
+          "locator": "pp. 69-74"
+        }
+      ]
+    },
+    {
+      "id": "sheol",
+      "surfacePtBr": "Sheol",
+      "originalScript": "לִשְׁאוֹל",
+      "transliteration": "liShe'ol",
+      "language": "hebraico",
+      "literalMeaning": "para/ao Sheol (morada dos mortos)",
+      "philologicalFacts": "Preposição לְ (le-, para/a) + שְׁאוֹל (She'ol). No Antigo Testamento, Sheol é o destino comum de todos os mortos, sem fogo ou tormento eterno.",
+      "scholarlyAnalysis": "Verter Sheol por 'inferno' anacroniza a cosmologia israelita antiga.",
+      "glossarySlug": "sheol",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 1368-1370"
+        },
+        {
+          "sourceId": "johnston-2002",
+          "locator": "pp. 75-85"
+        }
+      ]
+    },
+    {
+      "id": "shachat",
+      "surfacePtBr": "a cova",
+      "originalScript": "שָׁחַת",
+      "transliteration": "shachat",
+      "language": "hebraico",
+      "literalMeaning": "fossa, cova, sepultura",
+      "philologicalFacts": "Substantivo feminino que significa cova ou fosso (usado também para armadilhas de caça e sepulturas). A Septuaginta traduziu por διαφθορά (corrupção/decomposição) ligando à raiz homônima sh-ch-t.",
+      "scholarlyAnalysis": "O paralelismo poético Sheol // shachat reforça o sentido de morte física iminente da qual o salmista confia ser poupado.",
+      "bibliography": [
+        {
+          "sourceId": "bdb-1906",
+          "locator": "p. 1001"
+        },
+        {
+          "sourceId": "bernstein-1993",
+          "locator": "pp. 142-148"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Ps 16:10"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Ps 16:10"
+    },
+    {
+      "sourceId": "johnston-2002",
+      "locator": "pp. 69-85"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 139-154"
+    }
+  ]
+}

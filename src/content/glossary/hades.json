@@ -1,0 +1,30 @@
+{
+  "slug": "hades",
+  "term": "Hades",
+  "originalScript": "ᾍδης",
+  "transliteration": "Hadēs",
+  "language": "grego",
+  "traditionalRendering": "inferno",
+  "directSense": "o reino dos mortos ou submundo na cultura greco-romana (equivalente grego da LXX para Sheol)",
+  "philologicalFacts": "Na Septuaginta (tradução grega antiga das Escrituras Hebraicas), ᾍδης traduz quase sistematicamente o hebraico Sheol. No Novo Testamento ocorre 10 vezes, designando a esfera da morte ou o estado intermediário dos mortos (Apocalipse 20:14 descreve a própria morte e o Hades sendo destruídos).",
+  "misconceptionHistory": "Ao traduzir tanto Hadēs quanto Geenna por 'inferno', traduções em português fundiram o estado temporário dos mortos com imagens apocalípticas de juízo final.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "LUK/16/23"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "bdag-2000",
+      "locator": "p. 19"
+    },
+    {
+      "sourceId": "bovon-2013",
+      "locator": "pp. 482-486"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 21-49"
+    }
+  ]
+}

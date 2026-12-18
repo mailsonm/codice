@@ -1,0 +1,64 @@
+{
+  "id": "MAT/5/22",
+  "dossierSlugs": [
+    "inferno-julgamento-e-pos-vida"
+  ],
+  "bookTitlePtBr": "Mateus",
+  "referenceLabel": "Mateus 5:22",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ἐγὼ δὲ λέγω ὑμῖν ὅτι πᾶς ὁ ὀργιζόμενος τῷ ἀδελφῷ αὐτοῦ ἔνοχος ἔσται τῇ κρίσει· ὃς δʼ ἂν εἴπῃ τῷ ἀδελφῷ αὐτοῦ Ῥακά, ἔνοχος ἔσται τῷ συνεδρίῳ· ὃς δʼ ἂν εἴπῃ Μωρέ, ἔνοχος ἔσται εἰς τὴν γέενναν τοῦ πυρός.",
+  "transliterationPtBr": "egō de legō hymin hoti pas ho orgizomenos tō adelphō autou enochos estai tē krisei; hos d' an eipē tō adelphō autou Rhaka, enochos estai tō synedriō; hos d' an eipē Mōre, enochos estai eis tēn geennan tou pyros",
+  "directTranslation": "Eu, porém, vos digo que todo aquele que se ira contra o seu irmão será passível do tribunal; e quem disser a seu irmão: Raca, será passível do Sinédrio; e quem disser: Tolo, será passível da Geena do fogo.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Eu, porém, vos digo que qualquer que, sem motivo, se encolerizar contra seu irmão, será réu de juízo; e qualquer que disser a seu irmão: Raca, será réu do sinédrio; e qualquer que lhe disser: Louco, será réu do fogo do inferno."
+  },
+  "comparisonSummary": "A tradução 'inferno' oculta a referência concreta a 'Geena' (o Vale de Hinom nos arredores de Jerusalém) e apaga a gradação retórica de três instâncias concretas do judaísmo palestino: tribunal local, Sinédrio e o vale associado ao juízo profético.",
+  "historicalContext": "No Sermão da Montanha, Jesus utiliza uma hipérbole retórica em três graus crescentes de gravidade para equiparar a hostilidade verbal ao homicídio (v. 21). O Vale de Hinom (Ge-Hinnom) era conhecido pelas denúncias proféticas de Jeremias (7:31-32; 19:6) como local de sacrifícios antigos e futuro juízo nacional, tornando-se na literatura judaica do Segundo Templo um emblema escatológico de destruição.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "geena",
+      "surfacePtBr": "Geena do fogo",
+      "originalScript": "γέενναν τοῦ πυρός",
+      "transliteration": "geennan tou pyros",
+      "language": "grego",
+      "literalMeaning": "Geena (Vale de Hinom) do fogo",
+      "philologicalFacts": "Transliteração grega do aramaico/hebraico Ge-Hinnom (גֵּיא הִנֹּם). O termo aparece 12 vezes no Novo Testamento (11 delas nos Evangelhos sinóticos e 1 em Tiago 3:6) e nunca em Paulo.",
+      "scholarlyAnalysis": "Davies e Allison destacam que preservar o topônimo 'Geena' mantém a conexão direta com a tradição profética de Jeremias e com a imagética judaica do século I.",
+      "glossarySlug": "geena",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 191"
+        },
+        {
+          "sourceId": "davies-allison-1988",
+          "locator": "pp. 514-516"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Matt 5:22"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Matt 5:22"
+    },
+    {
+      "sourceId": "davies-allison-1988",
+      "locator": "pp. 510-517"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 228-240"
+    }
+  ]
+}

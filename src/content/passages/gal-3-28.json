@@ -1,0 +1,79 @@
+{
+  "id": "GAL/3/28",
+  "dossierSlugs": [
+    "raca-etnia-e-racismo"
+  ],
+  "bookTitlePtBr": "Gálatas",
+  "referenceLabel": "Gálatas 3:28",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "οὐκ ἔνι Ἰουδαῖος οὐδὲ Ἕλλην, οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ· πάντες γὰρ ὑμεῖς εἷς ἐστε ἐν Χριστῷ Ἰησοῦ.",
+  "transliterationPtBr": "ouk eni Ioudaios oude Hellēn, ouk eni doulos oude eleutheros, ouk eni arsen kai thēly; pantes gar hymeis heis este en Christō Iēsou",
+  "directTranslation": "Não há judeu nem grego, não há escravo nem livre, não há macho e fêmea; pois todos vós sois um só em Cristo Jesus.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Nisto não há judeu nem grego; não há servo nem livre; não há macho nem fêmea; porque todos vós sois um em Cristo Jesus."
+  },
+  "comparisonSummary": "A tradução 'servo' em vez de 'escravo' para 'doulos' atenua a radicalidade social da fórmula batismal paulina, que relativiza todas as hierarquias étnicas, jurídicas e de gênero do mundo antigo.",
+  "historicalContext": "Citada por Paulo em meio à controvérsia sobre a inclusão plena de não-judeus na comunidade da Galácia, a fórmula ecoa e subverte agradecimentos antigos (gregos e rabínicos) nos quais homens livres agradeciam por não terem nascido escravos, estrangeiros ou mulheres.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "ioudaios-hellen",
+      "surfacePtBr": "judeu nem grego",
+      "originalScript": "Ἰουδαῖος οὐδὲ Ἕλλην",
+      "transliteration": "Ioudaios oude Hellēn",
+      "language": "grego",
+      "literalMeaning": "judeu nem grego/gentio",
+      "philologicalFacts": "Par antitético que resume a divisão étnico-religiosa fundamental do Mediterrâneo antigo sob o Império Romano.",
+      "scholarlyAnalysis": "A negação enfática 'ouk eni' ('não existe / não tem lugar') declara a abolição de privilégios étnicos na pertença comunitária.",
+      "bibliography": [
+        {
+          "sourceId": "martyn-1997",
+          "locator": "pp. 376-380"
+        },
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 333"
+        }
+      ]
+    },
+    {
+      "id": "doulos-eleutheros",
+      "surfacePtBr": "escravo nem livre",
+      "originalScript": "δοῦλος οὐδὲ ἐλεύθερος",
+      "transliteration": "doulos oude eleutheros",
+      "language": "grego",
+      "literalMeaning": "escravo nem pessoa livre",
+      "philologicalFacts": "O substantivo δοῦλος (doulos) designa especificamente a condição jurídica de pessoa escravizada sob propriedade alheia, em contraste direto com ἐλεύθερος (eleutheros, cidadão ou pessoa juridicamente livre).",
+      "scholarlyAnalysis": "Suavizar 'doulos' para 'servo' oculta o impacto econômico e jurídico de declarar escravos e senhores iguais em Cristo.",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 259"
+        },
+        {
+          "sourceId": "martyn-1997",
+          "locator": "pp. 378-381"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Gal 3:28"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Gal 3:28"
+    },
+    {
+      "sourceId": "martyn-1997",
+      "locator": "pp. 373-383"
+    }
+  ]
+}

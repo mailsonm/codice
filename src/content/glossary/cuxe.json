@@ -1,0 +1,30 @@
+{
+  "slug": "cuxe",
+  "term": "Cuxe / Cuxita",
+  "originalScript": "כּוּשׁ / כֻּשִׁית",
+  "transliteration": "Kush / Kushit",
+  "language": "hebraico",
+  "traditionalRendering": "Etiópia / etíope / cusita",
+  "directSense": "Cuxe (Núbia / Alto Nilo, ao sul do Egito) e seus habitantes africanos negros",
+  "philologicalFacts": "Topônimo e gentílico hebraico (כּוּשׁ, Kush) correspondente ao reino da Núbia (atual Sudão e sul do Egito), citado dezenas de vezes na Bíblia Hebraica. O gentílico feminino הַכֻּשִׁית (haKushit) designa explicitamente uma mulher originária de Cuxe.",
+  "misconceptionHistory": "Leituras racistas posteriores tentaram apagar a origem africana negra de figuras bíblicas como a esposa de Moisés (alegando tratar-se de Zípora, midianita) ou projetar sobre Cuxe a falsa 'maldição de Cam', embora em Números 12 seja Miriã — e não a mulher cuxita — quem é punida por sua oposição.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "NUM/12/1-15"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "halot-2000",
+      "locator": "p. 468"
+    },
+    {
+      "sourceId": "sadler-2005",
+      "locator": "pp. 32-45"
+    },
+    {
+      "sourceId": "goldenberg-2003",
+      "locator": "pp. 26-40"
+    }
+  ]
+}

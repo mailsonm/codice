@@ -1,0 +1,64 @@
+{
+  "id": "2PE/2/4",
+  "dossierSlugs": [
+    "inferno-julgamento-e-pos-vida"
+  ],
+  "bookTitlePtBr": "2 Pedro",
+  "referenceLabel": "2 Pedro 2:4",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Εἰ γὰρ ὁ θεὸς ἀγγέλων ἁμαρτησάντων οὐκ ἐφείσατο, ἀλλὰ σειραῖς ζόφου ταρταρώσας παρέδωκεν εἰς κρίσιν τηρουμένους",
+  "transliterationPtBr": "Ei gar ho theos angelōn hamartēsantōn ouk epheisato, alla seirais zophou tartarōsas paredōken eis krisin tēroumenous",
+  "directTranslation": "Pois se Deus não poupou anjos que pecaram, mas, lançando-os ao Tártaro em cadeias de trevas densas, os entregou sendo guardados para julgamento",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Porque, se Deus não perdoou aos anjos que pecaram, mas, havendo-os lançado no inferno, os entregou às cadeias da escuridão, ficando reservados para o juízo"
+  },
+  "comparisonSummary": "A tradução 'lançado no inferno' apaga o verbo grego único 'tartarōsas' ('lançando ao Tártaro'), termo tomado diretamente da mitologia grega e do judaísmo apocalíptico para designar uma prisão provisória de anjos rebeldes antes do juízo final.",
+  "historicalContext": "2 Pedro 2:4 dialoga com a tradição judaica de 1 Enoque (sobre os Vigilantes aprisionados sob a terra até o dia do julgamento) utilizando o vocabulário helenístico do Tártaro — o abismo profundo onde, segundo Hesíodo e Homero, Zeus aprisionou os Titãs rebeldes. Note-se que os anjos estão 'guardados para julgamento', logo o Tártaro aqui precede o juízo final.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "tartarosas",
+      "surfacePtBr": "lançando-os ao Tártaro",
+      "originalScript": "ταρταρώσας",
+      "transliteration": "tartarōsas",
+      "language": "grego",
+      "literalMeaning": "tendo lançado ao Tártaro",
+      "philologicalFacts": "Particípio aoristo ativo do verbo ταρταρόω (tartaroō), única ocorrência em todo o Novo Testamento e na Septuaginta.",
+      "scholarlyAnalysis": "Richard Bauckham mostra que o autor escolheu deliberadamente o termo grego 'Tártaro' por sua equivalência funcional à prisão subterrânea de 1 Enoque 10:4-14.",
+      "glossarySlug": "tartaro",
+      "bibliography": [
+        {
+          "sourceId": "bdag-2000",
+          "locator": "p. 991"
+        },
+        {
+          "sourceId": "bauckham-1983",
+          "locator": "pp. 248-251"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "2 Pet 2:4"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "2 Pet 2:4"
+    },
+    {
+      "sourceId": "bauckham-1983",
+      "locator": "pp. 245-252"
+    },
+    {
+      "sourceId": "bernstein-1993",
+      "locator": "pp. 23-33"
+    }
+  ]
+}

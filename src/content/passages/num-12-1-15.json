@@ -1,0 +1,64 @@
+{
+  "id": "NUM/12/1-15",
+  "dossierSlugs": [
+    "raca-etnia-e-racismo"
+  ],
+  "bookTitlePtBr": "Números",
+  "referenceLabel": "Números 12:1-15",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַתְּדַבֵּר מִרְיָם וְאַהֲרֹן בְּמֹשֶׁה עַל־אֹדוֹת הָאִשָּׁה הַכֻּשִׁית אֲשֶׁר לָקָח כִּי־אִשָּׁה כֻשִׁית לָקָח",
+  "transliterationPtBr": "vattedabber Miryam ve'Aharon beMosheh al-odot ha'ishah haKushit asher laqach ki-ishah Kushit laqach",
+  "directTranslation": "E falaram Miriã e Arão contra Moisés por causa da mulher cuxita que ele tomara; pois uma mulher cuxita ele havia tomado.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E falaram Miriã e Arão contra Moisés, por causa da mulher cusita, com quem casara; porquanto tinha casado com uma mulher cusita."
+  },
+  "comparisonSummary": "O texto hebraico destaca enfaticamente duas vezes que a esposa de Moisés era cuxita (núbia/africana negra) e relata que a crítica de Miriã contra esse casamento foi severamente reprovada por YHWH, que defendeu Moisés e puniu Miriã com uma afecção cutânea esbranquiçada ('como a neve').",
+  "historicalContext": "Na antiguidade bíblica, Cuxe correspondia à Núbia (atual Sudão e sul do Egito), célebre por sua população negra e seu poder militar. A repetição enfática 'ki-ishah Kushit laqach' ('pois uma mulher cuxita ele tomou') mostra a rejeição étnica ou de status por parte de Miriã e Arão, seguida pela intervenção divina a favor da união.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hakushit",
+      "surfacePtBr": "mulher cuxita",
+      "originalScript": "הָאִשָּׁה הַכֻּשִׁית",
+      "transliteration": "ha'ishah haKushit",
+      "language": "hebraico",
+      "literalMeaning": "a mulher de Cuxe (Núbia/África)",
+      "philologicalFacts": "Gentílico feminino de כּוּשׁ (Kush), repetido duas vezes no versículo 1. Apesar de tradições posteriores tentarem identificá-la com Zípora (que era midianita, Êxodo 2:21), o texto hebraico distingue claramente Midiã de Cuxe.",
+      "scholarlyAnalysis": "Rodney Sadler Jr. e Jacob Milgrom apontam a ironia poética do castigo de Miriã (v. 10), que rejeitou uma mulher negra e foi atingida por uma doença escamosa branca 'como a neve'.",
+      "glossarySlug": "cuxe",
+      "bibliography": [
+        {
+          "sourceId": "milgrom-1990",
+          "locator": "pp. 93-95"
+        },
+        {
+          "sourceId": "sadler-2005",
+          "locator": "pp. 32-40"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Num 12:1"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Num 12:1"
+    },
+    {
+      "sourceId": "milgrom-1990",
+      "locator": "pp. 93-98"
+    },
+    {
+      "sourceId": "sadler-2005",
+      "locator": "pp. 32-45"
+    }
+  ]
+}

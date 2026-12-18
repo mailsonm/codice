@@ -1,0 +1,30 @@
+{
+  "slug": "waw-negra-e-formosa",
+  "term": "Waw em 'Negra e formosa'",
+  "originalScript": "שְׁחוֹרָה אֲנִי וְנָאוָה",
+  "transliteration": "shechorah ani venavah",
+  "language": "hebraico",
+  "traditionalRendering": "morena, porém formosa",
+  "directSense": "negra sou eu E formosa (conjunção copulativa waw)",
+  "philologicalFacts": "A partícula hebraica וְ (waw) prefixada a נָאוָה (navah, bela/formosa) tem função primariamente copulativa ('e'). Embora o waw possa ter valor adversativo em contextos específicos de contraste lógico, não há contraste inerente entre pele escura (שְׁחוֹרָה, shechorah) e beleza na poesia semítica.",
+  "misconceptionHistory": "A tradução latina da Vulgata ('nigra sum sed formosa', 'negra, mas formosa') introduziu uma oposição racializada entre negritude e beleza que foi reproduzida por Almeida 1911 ('morena, porém formosa') e por diversas versões modernas.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "relatedPassages": [
+    "SNG/1/5"
+  ],
+  "bibliography": [
+    {
+      "sourceId": "pope-1977",
+      "locator": "pp. 307-318"
+    },
+    {
+      "sourceId": "keel-1994",
+      "locator": "pp. 46-48"
+    },
+    {
+      "sourceId": "halot-2000",
+      "locator": "p. 1460"
+    }
+  ]
+}

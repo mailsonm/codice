@@ -280,5 +280,127 @@
     "publisher": "Crossway",
     "type": "book",
     "identifier": "ISBN 978-1433549410"
+  },
+  {
+    "id": "goldenberg-2003",
+    "authors": [
+      "David M. Goldenberg"
+    ],
+    "title": "The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam",
+    "year": 2003,
+    "publisher": "Princeton University Press",
+    "type": "book",
+    "identifier": "ISBN 978-0691114651"
+  },
+  {
+    "id": "sadler-2005",
+    "authors": [
+      "Rodney S. Sadler Jr."
+    ],
+    "title": "Can a Cushite Change His Skin? An Examination of Race, Ethnicity, and Othering in the Hebrew Bible",
+    "year": 2005,
+    "publisher": "T&T Clark",
+    "type": "book",
+    "identifier": "ISBN 978-0567027658"
+  },
+  {
+    "id": "pope-1977",
+    "authors": [
+      "Marvin H. Pope"
+    ],
+    "title": "Song of Songs: A New Translation with Introduction and Commentary (Anchor Bible)",
+    "year": 1977,
+    "publisher": "Doubleday",
+    "type": "commentary",
+    "identifier": "ISBN 978-0385005692"
+  },
+  {
+    "id": "keel-1994",
+    "authors": [
+      "Othmar Keel"
+    ],
+    "title": "The Song of Songs: A Continental Commentary",
+    "year": 1994,
+    "publisher": "Fortress Press",
+    "type": "commentary",
+    "identifier": "ISBN 978-0800695071"
+  },
+  {
+    "id": "milgrom-1990",
+    "authors": [
+      "Jacob Milgrom"
+    ],
+    "title": "Numbers (The JPS Torah Commentary)",
+    "year": 1990,
+    "publisher": "Jewish Publication Society",
+    "type": "commentary",
+    "identifier": "ISBN 978-0827603295"
+  },
+  {
+    "id": "martyn-1997",
+    "authors": [
+      "J. Louis Martyn"
+    ],
+    "title": "Galatians: A New Translation with Introduction and Commentary (Anchor Bible)",
+    "year": 1997,
+    "publisher": "Doubleday",
+    "type": "commentary",
+    "identifier": "ISBN 978-0385088381"
+  },
+  {
+    "id": "bernstein-1993",
+    "authors": [
+      "Alan E. Bernstein"
+    ],
+    "title": "The Formation of Hell: Death and Retribution in the Ancient and Early Christian Worlds",
+    "year": 1993,
+    "publisher": "Cornell University Press",
+    "type": "book",
+    "identifier": "ISBN 978-0801481314"
+  },
+  {
+    "id": "johnston-2002",
+    "authors": [
+      "Philip S. Johnston"
+    ],
+    "title": "Shades of Sheol: Death and Afterlife in the Old Testament",
+    "year": 2002,
+    "publisher": "InterVarsity Press",
+    "type": "book",
+    "identifier": "ISBN 978-0830826872"
+  },
+  {
+    "id": "bovon-2013",
+    "authors": [
+      "François Bovon"
+    ],
+    "title": "Luke 2: A Commentary on the Gospel of Luke 9:51–19:27 (Hermeneia)",
+    "year": 2013,
+    "publisher": "Fortress Press",
+    "type": "commentary",
+    "identifier": "ISBN 978-0800697594"
+  },
+  {
+    "id": "davies-allison-1988",
+    "authors": [
+      "W. D. Davies",
+      "Dale C. Allison Jr."
+    ],
+    "title": "A Critical and Exegetical Commentary on the Gospel according to Saint Matthew, Vol. 1 (Matt 1–7)",
+    "year": 1988,
+    "publisher": "T&T Clark",
+    "type": "commentary",
+    "identifier": "ISBN 978-0567094810"
+  },
+  {
+    "id": "bauckham-1983",
+    "authors": [
+      "Richard J. Bauckham"
+    ],
+    "title": "Jude, 2 Peter (Word Biblical Commentary)",
+    "year": 1983,
+    "publisher": "Word Books",
+    "type": "commentary",
+    "identifier": "ISBN 978-0849902499"
   }
 ]

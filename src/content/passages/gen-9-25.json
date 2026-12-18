@@ -1,0 +1,83 @@
+{
+  "id": "GEN/9/25",
+  "dossierSlugs": [
+    "raca-etnia-e-racismo"
+  ],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 9:25",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיֹּאמֶר אָרוּר כְּנָעַן עֶבֶד עֲבָדִים יִהְיֶה לְאֶחָיו",
+  "transliterationPtBr": "vayomer arur Kena'an eved avadim yihyeh le'echav",
+  "directTranslation": "E disse: Maldito seja Canaã; escravo de escravos será para seus irmãos.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E disse: Maldito seja Canaã; servo dos servos seja aos seus irmãos."
+  },
+  "comparisonSummary": "O texto hebraico amaldiçoa explicitamente Canaã (ancestral dos povos cananeus do Levante) e não faz nenhuma menção a Cuxe, à África ou à cor da pele — desmontando a chamada 'maldição de Cam' usada para justificar a escravidão moderna.",
+  "historicalContext": "Na Tábua das Nações (Gênesis 10:6), Cam é apresentado como pai de Cuxe, Mizraim (Egito), Pute e Canaã. A maldição de Noé em Gênesis 9:25 recai exclusivamente sobre Canaã, funcionando na narrativa israelita como etiologia geopolítica da subjugação dos povos cananeus, e jamais como discurso racial. A associação da maldição à pele negra surgiu apenas séculos depois da era bíblica.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "kenaan",
+      "surfacePtBr": "Canaã",
+      "originalScript": "כְּנָעַן",
+      "transliteration": "Kena'an",
+      "language": "hebraico",
+      "literalMeaning": "Canaã (território e povo do Levante)",
+      "philologicalFacts": "Nome próprio do quarto filho de Cam e epônimo dos habitantes da faixa siro-palestina. O texto massorético repete o nome 'Canaã' três vezes nos versículos 25-27 como alvo exclusivo da maldição.",
+      "scholarlyAnalysis": "David Goldenberg demonstrou que a transformação da 'maldição de Canaã' em 'maldição de Cam' aplicada a africanos negros foi uma invenção pós-bíblica tardia para legitimar o tráfico escravista.",
+      "bibliography": [
+        {
+          "sourceId": "goldenberg-2003",
+          "locator": "pp. 141-177"
+        },
+        {
+          "sourceId": "wenham-1994",
+          "locator": "pp. 201-202"
+        }
+      ]
+    },
+    {
+      "id": "eved-avadim",
+      "surfacePtBr": "escravo de escravos",
+      "originalScript": "עֶבֶד עֲבָדִים",
+      "transliteration": "eved avadim",
+      "language": "hebraico",
+      "literalMeaning": "escravo/servo de escravos (superlativo semítico)",
+      "philologicalFacts": "Construção superlativa hebraica (como 'rei dos reis' ou 'cântico dos cânticos') com o substantivo עֶבֶד (eved, escravo/servo).",
+      "scholarlyAnalysis": "Indica sujeição política severa atribuída aos cananeus no contexto da conquista ou hegemonia israelita, sem qualquer vínculo com etnia africana.",
+      "bibliography": [
+        {
+          "sourceId": "halot-2000",
+          "locator": "pp. 774-775"
+        },
+        {
+          "sourceId": "sadler-2005",
+          "locator": "pp. 18-24"
+        }
+      ]
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "oshb-wlc",
+      "locator": "Gen 9:25"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Gen 9:25"
+    },
+    {
+      "sourceId": "goldenberg-2003",
+      "locator": "pp. 141-177"
+    },
+    {
+      "sourceId": "sadler-2005",
+      "locator": "pp. 18-26"
+    }
+  ]
+}
