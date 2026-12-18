@@ -6,10 +6,16 @@
 
 html {
   font-family: var(--font-sans);
-  background-color: var(--bg-page);
+  background-color: var(--bg-desk);
   color: var(--text-primary);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
 }
 
 body {
@@ -56,6 +62,7 @@ a:hover {
 .site-header {
   border-bottom: 1px solid var(--border-color);
   background-color: var(--bg-surface);
+  view-transition-name: site-header;
 }
 
 .header-inner {
@@ -104,7 +111,65 @@ a:hover {
 
 main {
   flex: 1;
-  padding-block: 2.5rem 4rem;
+  padding-block: 1.75rem 3rem;
+}
+
+.codex-book {
+  width: min(100% - 1.5rem, 68rem);
+  margin-inline: auto;
+}
+
+.codex-sheet {
+  position: relative;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem clamp(1.15rem, 3vw, 2.75rem) 2rem;
+  box-shadow: var(--page-stack-shadow);
+  view-transition-name: codex-sheet;
+}
+
+.codex-running-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  font-family: var(--font-serif);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.codex-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.codex-ribbon::before {
+  content: '';
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.95rem;
+  background: var(--accent-secondary);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 74%, 0 100%);
+}
+
+.codex-folio {
+  margin-top: 2.5rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
 }
 
 .site-footer {
@@ -113,6 +178,7 @@ main {
   padding-block: 2rem;
   font-size: 0.9rem;
   color: var(--text-secondary);
+  view-transition-name: site-footer;
 }
 
 .btn {
@@ -259,6 +325,32 @@ main {
   margin-block: 1.25rem;
 }
 
+@media (min-width: 56rem) {
+  .compare-grid--spread {
+    position: relative;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25rem;
+    padding: 1.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: linear-gradient(
+      90deg,
+      var(--bg-surface) 0%,
+      var(--bg-surface) 47.5%,
+      var(--spine-shadow) 50%,
+      var(--bg-surface) 52.5%,
+      var(--bg-surface) 100%
+    );
+  }
+
+  .compare-grid--spread .card {
+    border: none;
+    box-shadow: none;
+    background: transparent;
+    padding: 0.35rem 0.5rem;
+  }
+}
+
 .compare-grid[hidden] {
   display: none;
 }
@@ -317,4 +409,82 @@ dialog.researcher-dialog::backdrop {
 
 .search-controls input {
   flex: 1 1 16rem;
+}
+
+/* Page-turn View Transitions for Códice sheets */
+@keyframes codex-leaf-out-next {
+  from {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg) translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(-10deg) translateX(-4%);
+  }
+}
+
+@keyframes codex-leaf-in-next {
+  from {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(10deg) translateX(4%);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg) translateX(0);
+  }
+}
+
+@keyframes codex-leaf-out-prev {
+  from {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg) translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(10deg) translateX(4%);
+  }
+}
+
+@keyframes codex-leaf-in-prev {
+  from {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(-10deg) translateX(-4%);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1400px) rotateY(0deg) translateX(0);
+  }
+}
+
+::view-transition-group(codex-sheet) {
+  animation-duration: 300ms;
+  animation-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+::view-transition-old(codex-sheet) {
+  transform-origin: left center;
+  animation: 300ms cubic-bezier(0.22, 0.61, 0.36, 1) both codex-leaf-out-next;
+}
+
+::view-transition-new(codex-sheet) {
+  transform-origin: left center;
+  animation: 300ms cubic-bezier(0.22, 0.61, 0.36, 1) both codex-leaf-in-next;
+}
+
+html:active-view-transition-type(previous)::view-transition-old(codex-sheet) {
+  transform-origin: right center;
+  animation-name: codex-leaf-out-prev;
+}
+
+html:active-view-transition-type(previous)::view-transition-new(codex-sheet) {
+  transform-origin: right center;
+  animation-name: codex-leaf-in-prev;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
 }

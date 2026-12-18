@@ -15,6 +15,7 @@ interface Props {
   description: string;
   path?: string;
   type?: 'website' | 'article';
+  sectionLabel?: string;
 }
 
 const {
@@ -22,6 +23,7 @@ const {
   description,
   path = '/',
   type = 'website',
+  sectionLabel = 'Edição Crítica Aberta',
 } = Astro.props;
 
 const base = import.meta.env.BASE_URL;
@@ -77,12 +79,33 @@ const og = buildOpenGraphMeta({
   <body>
     <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
     <Header />
-    <main id="main-content" class="container">
-      <slot />
+    <main id="main-content" class="codex-book">
+      <div class="codex-sheet">
+        <div class="codex-running-head" aria-hidden="true">
+          <span class="codex-ribbon">Códice · Hebraico, Aramaico &amp; Grego</span>
+          <span>{sectionLabel}</span>
+        </div>
+        <slot />
+        <div class="codex-folio">
+          <span>✦ Códice · Leitura nos Originais</span>
+          <a href="#main-content">Topo da página ↑</a>
+        </div>
+      </div>
     </main>
     <Footer />
     <script>
       import '../scripts/theme';
+    </script>
+    <script is:inline>
+      if ('onpagereveal' in window) {
+        window.addEventListener('pagereveal', function (e) {
+          if (!e.viewTransition || !window.navigation || !window.navigation.activation) {
+            return;
+          }
+          var navType = window.navigation.activation.navigationType;
+          e.viewTransition.types.add(navType === 'traverse' ? 'previous' : 'next');
+        });
+      }
     </script>
     {
       import.meta.env.PROD && (

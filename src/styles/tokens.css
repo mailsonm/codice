@@ -1,4 +1,5 @@
 :root {
+  --bg-desk: #EAE2D3;
   --bg-page: #FAF7F2;
   --bg-surface: #FFFFFF;
   --bg-subtle: #F2ECE1;
@@ -8,7 +9,15 @@
   --accent-primary-hover: #173B5C;
   --accent-secondary: #A84A28;
   --accent-highlight: rgba(168, 74, 40, 0.12);
-  --border-color: #DFD8CB;
+  --border-color: #DDD4C4;
+  --spine-shadow: rgba(65, 50, 30, 0.09);
+  --page-stack-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.7) inset,
+    0 4px 0 -1px #F3ECE0,
+    0 5px 0 -1px #D7CEBE,
+    0 9px 0 -3px #ECE4D5,
+    0 10px 0 -3px #CFC5B4,
+    0 18px 36px -10px rgba(34, 28, 20, 0.16);
   --badge-broad-bg: #E6F0EA;
   --badge-broad-fg: #1A5632;
   --badge-majority-bg: #E7EFF7;
@@ -26,16 +35,25 @@
 }
 
 :root[data-theme='dark'] {
-  --bg-page: #16181D;
-  --bg-surface: #1F2229;
-  --bg-subtle: #262A33;
+  --bg-desk: #0E1015;
+  --bg-page: #181B22;
+  --bg-surface: #1F232C;
+  --bg-subtle: #252A35;
   --text-primary: #EDEAE4;
   --text-secondary: #B0B8C4;
   --accent-primary: #72ADE3;
   --accent-primary-hover: #93C2EC;
   --accent-secondary: #E38460;
   --accent-highlight: rgba(227, 132, 96, 0.18);
-  --border-color: #323744;
+  --border-color: #303644;
+  --spine-shadow: rgba(0, 0, 0, 0.42);
+  --page-stack-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.04) inset,
+    0 4px 0 -1px #14171D,
+    0 5px 0 -1px #2B303D,
+    0 9px 0 -3px #111318,
+    0 10px 0 -3px #252A35,
+    0 20px 44px -10px rgba(0, 0, 0, 0.55);
   --badge-broad-bg: #1B3326;
   --badge-broad-fg: #8AD1A6;
   --badge-majority-bg: #1D2E42;
