@@ -646,3 +646,136 @@ dialog.researcher-dialog::backdrop {
     animation: none !important;
   }
 }
+
+/* Reading Preferences driven by html[data-*] */
+:root[data-font-size='sm'] .biblical-text {
+  font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.22rem);
+  line-height: 1.65;
+}
+
+:root[data-font-size='lg'] .biblical-text {
+  font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.65rem);
+  line-height: 1.85;
+}
+
+:root[data-scripture-font='sans'] .biblical-text {
+  font-family: var(--font-sans);
+}
+
+:root[data-layout='single'] .compare-grid--spread {
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+:root[data-layout='single'] .compare-grid--spread .card {
+  border: 1px solid var(--border-color);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-card);
+  padding: 1.35rem;
+}
+
+:root[data-highlight-terms='false'] .key-term-btn {
+  background: transparent;
+  border-bottom-color: transparent;
+  padding: 0;
+}
+
+:root[data-show-translit='false'] [data-translit-block] {
+  display: none;
+}
+
+:root[data-highlight-shifts='false'] [data-traditional-shift-note] {
+  opacity: 0.72;
+  border-left-color: var(--border-color);
+}
+
+/* Settings Page (/configuracoes/) */
+.settings-spread {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 56rem) {
+  .settings-spread {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2.5rem;
+    position: relative;
+  }
+
+  .settings-spread::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 52.5%;
+    width: 1.5rem;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, transparent, var(--spine-shadow) 50%, transparent);
+    pointer-events: none;
+  }
+}
+
+.settings-group {
+  margin-bottom: 1.25rem;
+}
+
+.settings-group-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.segmented-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.toggle-list {
+  display: grid;
+  gap: 0.65rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  padding: 1rem 1.15rem;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.toggle-row input[type='checkbox'] {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+}
+
+.preview-card {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  padding: 1.35rem;
+  box-shadow: var(--shadow-card);
+}
+
+.preview-note {
+  background: var(--bg-subtle);
+  border-left: 3px solid var(--accent-secondary);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.92rem;
+}

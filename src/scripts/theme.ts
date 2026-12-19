@@ -1,15 +1,34 @@
-const STORAGE_KEY = 'codice_theme';
+import {
+  PREFERENCES_STORAGE_KEY,
+  THEME_STORAGE_KEY,
+  type ThemePaper,
+  parseReadingPreferences,
+  serializeReadingPreferences,
+} from '../domain/preferences';
 
-type ThemeMode = 'light' | 'dark';
-
-function getCurrentTheme(): ThemeMode {
-  return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+function getCurrentTheme(): ThemePaper {
+  const value = document.documentElement.dataset.theme;
+  if (value === 'dark' || value === 'sepia' || value === 'light') {
+    return value;
+  }
+  return 'light';
 }
 
-function applyTheme(theme: ThemeMode, button: HTMLButtonElement | null): void {
+export function applyTheme(
+  theme: ThemePaper,
+  button: HTMLButtonElement | null,
+): void {
   document.documentElement.dataset.theme = theme;
   try {
-    localStorage.setItem(STORAGE_KEY, theme);
+    localStorage.setItem(THEME_STORAGE_KEY, theme);
+    const prefs = parseReadingPreferences(
+      localStorage.getItem(PREFERENCES_STORAGE_KEY),
+    );
+    prefs.theme = theme;
+    localStorage.setItem(
+      PREFERENCES_STORAGE_KEY,
+      serializeReadingPreferences(prefs),
+    );
   } catch {
     // Ignore storage errors in restricted browsing contexts.
   }
@@ -27,7 +46,8 @@ export function initThemeToggle(): void {
   applyTheme(getCurrentTheme(), button);
 
   button.addEventListener('click', () => {
-    const nextTheme: ThemeMode = getCurrentTheme() === 'dark' ? 'light' : 'dark';
+    const nextTheme: ThemePaper =
+      getCurrentTheme() === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme, button);
   });
 }

@@ -68,7 +68,7 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
     >
       {passage.originalText}
     </p>
-    <p style="margin: 0;">
+    <p style="margin: 0;" data-translit-block>
       <strong>Transliteração PT-BR:</strong> <em>{passage.transliterationPtBr}</em>
     </p>
   </section>
@@ -127,7 +127,7 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
     </div>
   </section>
 
-  <section style="margin-top: 1.75rem;">
+  <section style="margin-top: 1.75rem;" data-traditional-shift-note>
     <h2>Síntese do Deslocamento de Sentido</h2>
     <p>{passage.comparisonSummary}</p>
   </section>

@@ -59,19 +59,46 @@ const og = buildOpenGraphMeta({
 
     <script is:inline>
       (function () {
+        var root = document.documentElement;
         try {
-          var saved = localStorage.getItem('codice_theme');
+          var raw = localStorage.getItem('codice_prefs');
+          var prefs = raw ? JSON.parse(raw) : null;
+          var savedTheme = localStorage.getItem('codice_theme');
           var prefersDark =
             window.matchMedia &&
             window.matchMedia('(prefers-color-scheme: dark)').matches;
-          document.documentElement.dataset.theme =
-            saved === 'dark' || saved === 'light'
-              ? saved
-              : prefersDark
-                ? 'dark'
-                : 'light';
+
+          var theme =
+            prefs && (prefs.theme === 'light' || prefs.theme === 'sepia' || prefs.theme === 'dark')
+              ? prefs.theme
+              : savedTheme === 'dark' || savedTheme === 'light' || savedTheme === 'sepia'
+                ? savedTheme
+                : prefersDark
+                  ? 'dark'
+                  : 'light';
+
+          root.dataset.theme = theme;
+          root.dataset.layout = prefs && prefs.sheetLayout === 'single' ? 'single' : 'spread';
+          root.dataset.fontSize =
+            prefs && (prefs.fontSize === 'sm' || prefs.fontSize === 'md' || prefs.fontSize === 'lg')
+              ? prefs.fontSize
+              : 'md';
+          root.dataset.scriptureFont =
+            prefs && prefs.scriptureFont === 'sans' ? 'sans' : 'serif';
+          root.dataset.highlightTerms =
+            prefs && prefs.highlightTerms === false ? 'false' : 'true';
+          root.dataset.showTranslit =
+            prefs && prefs.showTransliteration === false ? 'false' : 'true';
+          root.dataset.highlightShifts =
+            prefs && prefs.highlightTraditionalShifts === false ? 'false' : 'true';
         } catch (e) {
-          document.documentElement.dataset.theme = 'light';
+          root.dataset.theme = 'light';
+          root.dataset.layout = 'spread';
+          root.dataset.fontSize = 'md';
+          root.dataset.scriptureFont = 'serif';
+          root.dataset.highlightTerms = 'true';
+          root.dataset.showTranslit = 'true';
+          root.dataset.highlightShifts = 'true';
         }
       })();
     </script>

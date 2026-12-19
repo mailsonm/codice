@@ -18,6 +18,19 @@
 
   window.addEventListener('pageshow', resetLeaf);
 
+  window.addEventListener('codice:test-page-turn', () => {
+    if (prefersReducedMotion()) return;
+    resetLeaf();
+    turningLeaf.style.left = '';
+    turningLeaf.style.right = '0';
+    turningLeaf.hidden = false;
+    leafShadow.hidden = false;
+    void turningLeaf.offsetWidth;
+    turningLeaf.classList.add('leaf-turn-next');
+    leafShadow.classList.add('leaf-shadow-next');
+    window.setTimeout(resetLeaf, 420);
+  });
+
   let navigating = false;
 
   document.addEventListener('click', (event) => {

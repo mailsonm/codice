@@ -1,0 +1,228 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Configurações de Página — Códice"
+  description="Personalize formato do livro, tom do papel, tamanho da fonte, tipografia e recursos de leitura dos originais no Códice."
+  path="/configuracoes/"
+  sectionLabel="Configurações de Página & Leitura"
+>
+  <div class="settings-spread">
+    <section aria-labelledby="settings-heading">
+      <div
+        style="display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;"
+      >
+        <div>
+          <p
+            class="muted"
+            style="margin: 0; font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase;"
+          >
+            Personalização do Códice
+          </p>
+          <h1 id="settings-heading" style="margin-top: 0.25rem;">
+            Configurações de Página
+          </h1>
+        </div>
+        <span class="muted" style="font-size: 0.85rem;">cfg. 01v</span>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-group-label">Formato da folha no livro</span>
+        <div class="segmented-row" role="group" aria-label="Formato da folha no livro">
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="sheetLayout"
+            data-pref-value="spread"
+            aria-pressed="true"
+          >
+            Folha dupla
+          </button>
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="sheetLayout"
+            data-pref-value="single"
+            aria-pressed="false"
+          >
+            Folha única
+          </button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-group-label">Tom do papel</span>
+        <div class="segmented-row" role="group" aria-label="Tom do papel">
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="theme"
+            data-pref-value="light"
+            aria-pressed="true"
+          >
+            Linho claro
+          </button>
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="theme"
+            data-pref-value="sepia"
+            aria-pressed="false"
+          >
+            Pergaminho
+          </button>
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="theme"
+            data-pref-value="dark"
+            aria-pressed="false"
+          >
+            Noturno
+          </button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-group-label">Tamanho do texto</span>
+        <div class="segmented-row" role="group" aria-label="Tamanho do texto">
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="fontSize"
+            data-pref-value="sm"
+            aria-pressed="false"
+          >
+            Menor
+          </button>
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="fontSize"
+            data-pref-value="md"
+            aria-pressed="true"
+          >
+            Padrão
+          </button>
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="fontSize"
+            data-pref-value="lg"
+            aria-pressed="false"
+          >
+            Maior
+          </button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-group-label">Fonte da escritura</span>
+        <div class="segmented-row" role="group" aria-label="Fonte da escritura">
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="scriptureFont"
+            data-pref-value="serif"
+            aria-pressed="true"
+          >
+            Serifa clássica
+          </button>
+          <button
+            type="button"
+            class="btn"
+            data-pref-group="scriptureFont"
+            data-pref-value="sans"
+            aria-pressed="false"
+          >
+            Sem serifa
+          </button>
+        </div>
+      </div>
+
+      <div class="settings-group">
+        <span class="settings-group-label">Recursos dos originais e pesquisadores</span>
+        <div class="toggle-list">
+          <label class="toggle-row">
+            <span>Sublinhar termos-chave em ocre</span>
+            <input type="checkbox" data-pref-toggle="highlightTerms" checked />
+          </label>
+          <label class="toggle-row">
+            <span>Mostrar transliteração do hebraico/grego</span>
+            <input
+              type="checkbox"
+              data-pref-toggle="showTransliteration"
+              checked
+            />
+          </label>
+          <label class="toggle-row">
+            <span>Destacar equívocos de traduções tradicionais</span>
+            <input
+              type="checkbox"
+              data-pref-toggle="highlightTraditionalShifts"
+              checked
+            />
+          </label>
+        </div>
+      </div>
+
+      <div class="pill-row">
+        <button type="button" class="btn btn-primary" data-test-page-turn>
+          Testar virada de folha
+        </button>
+        <button type="button" class="btn" data-reset-prefs>
+          Restaurar padrão
+        </button>
+      </div>
+    </section>
+
+    <section aria-labelledby="preview-heading">
+      <div
+        style="display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; margin-bottom: 1rem;"
+      >
+        <h2 id="preview-heading" style="margin: 0;">Pré-visualização do Códice</h2>
+        <span class="pill pill--status" data-preview-layout-badge>
+          Folha dupla
+        </span>
+      </div>
+
+      <div class="preview-card">
+        <p
+          class="muted"
+          style="margin-top: 0; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase;"
+        >
+          Gênesis 2:18 · Leitura Direta (WLC/OSHB)
+        </p>
+
+        <p class="biblical-text" style="margin-block: 0.75rem 1rem;">
+          E disse YHWH Elohim: “Não é bom que o ser humano esteja só; farei para
+          ele um{' '}
+          <span class="key-term-btn" style="cursor: default;">
+            socorro à sua altura (ezer kenegdo)
+          </span>
+          .”
+        </p>
+
+        <div data-translit-block style="border-top: 1px solid var(--border-color); padding-top: 0.75rem;">
+          <p dir="rtl" lang="he" class="script-hebrew" style="margin: 0 0 0.25rem;">
+            עֵזֶר כְּנֶגְדּוֹ
+          </p>
+          <p class="muted" style="margin: 0; font-size: 0.9rem;">
+            <em>ezer kenegdo</em> · “força auxiliadora diante dele”
+          </p>
+        </div>
+
+        <div class="preview-note" data-traditional-shift-note>
+          <strong>Nota crítica:</strong> “Ezer” nunca indica subordinação no
+          hebraico; é usado majoritariamente para o próprio Deus como força
+          protetora e parceria à altura.
+        </div>
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  import '../scripts/settings';
+</script>
