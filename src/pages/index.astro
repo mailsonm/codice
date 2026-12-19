@@ -5,6 +5,8 @@ import { loadValidatedCorpus } from '../lib/content-loader';
 
 const corpus = loadValidatedCorpus();
 const base = import.meta.env.BASE_URL;
+const leftDossiers = corpus.dossiers.slice(0, 4);
+const rightDossiers = corpus.dossiers.slice(4);
 const featuredGlossary = corpus.glossary.slice(0, 4);
 ---
 
@@ -13,63 +15,89 @@ const featuredGlossary = corpus.glossary.slice(0, 4);
   description="Leitura direta de passagens bíblicas críticas direto dos manuscritos originais, com transliteração PT-BR, fatos filológicos e transparência acadêmica."
   path="/"
 >
-  <section class="measure" style="margin-bottom: 2.5rem;">
-    <h1>Bíblia direto do Hebraico, Aramaico e Grego</h1>
-    <p class="biblical-text">
-      O <strong>Códice</strong> apresenta leitura direta das fontes abertas
-      (<strong>WLC/OSHB</strong> e <strong>SR GNT</strong>) lado a lado com a
-      tradução tradicional em domínio público (<strong>Almeida Clássica 1911</strong>),
-      separando fatos filológicos verificáveis de interpretações confessionais.
-    </p>
-    <p class="pill-row">
-      <a class="btn btn-primary" href={withBase('/busca/', base)}>
-        Buscar no acervo
-      </a>
-      <a class="btn" href={withBase('/metodologia/', base)}>
-        Conhecer o método
-      </a>
-    </p>
-  </section>
+  <div class="codex-spread">
+    <div class="codex-page codex-page--left">
+      <section style="margin-bottom: 2rem;">
+        <h1>Bíblia direto do Hebraico, Aramaico e Grego</h1>
+        <p class="biblical-text">
+          O <strong>Códice</strong> apresenta leitura direta das fontes abertas
+          (<strong>WLC/OSHB</strong> e <strong>SR GNT</strong>) lado a lado com a
+          tradução tradicional em domínio público (<strong>Almeida Clássica 1911</strong>),
+          separando fatos filológicos verificáveis de interpretações confessionais.
+        </p>
+        <p class="pill-row">
+          <a class="btn btn-primary" href={withBase('/busca/', base)}>
+            Buscar no acervo
+          </a>
+          <a class="btn" href={withBase('/metodologia/', base)}>
+            Conhecer o método
+          </a>
+        </p>
+      </section>
 
-  <section style="margin-bottom: 2.75rem;">
-    <h2>Dossiês Temáticos</h2>
-    <div class="card-grid">
-      {
-        corpus.dossiers.map((dossier) => (
-          <article class="card">
-            <h3>
-              <a href={getDossierPath(dossier.slug, base)}>{dossier.title}</a>
-            </h3>
-            <p>{dossier.subtitle}</p>
-            <p class="muted" style="margin-bottom: 0;">
-              {dossier.passageIds.length}{' '}
-              {dossier.passageIds.length === 1 ? 'passagem' : 'passagens'}
-            </p>
-          </article>
-        ))
-      }
+      <section>
+        <h2>Dossiês Temáticos (I–IV)</h2>
+        <div class="card-grid">
+          {
+            leftDossiers.map((dossier) => (
+              <article class="card">
+                <h3>
+                  <a href={getDossierPath(dossier.slug, base)}>{dossier.title}</a>
+                </h3>
+                <p>{dossier.subtitle}</p>
+                <p class="muted" style="margin-bottom: 0;">
+                  {dossier.passageIds.length}{' '}
+                  {dossier.passageIds.length === 1 ? 'passagem' : 'passagens'}
+                </p>
+              </article>
+            ))
+          }
+        </div>
+      </section>
     </div>
-  </section>
 
-  <section>
-    <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem;">
-      <h2>Dicionário de Equívocos</h2>
-      <a href={withBase('/dicionario/', base)}>Ver todos os verbetes →</a>
+    <div class="codex-page codex-page--right">
+      <section style="margin-bottom: 2rem;">
+        <h2>Dossiês Temáticos (V–VII)</h2>
+        <div class="card-grid">
+          {
+            rightDossiers.map((dossier) => (
+              <article class="card">
+                <h3>
+                  <a href={getDossierPath(dossier.slug, base)}>{dossier.title}</a>
+                </h3>
+                <p>{dossier.subtitle}</p>
+                <p class="muted" style="margin-bottom: 0;">
+                  {dossier.passageIds.length}{' '}
+                  {dossier.passageIds.length === 1 ? 'passagem' : 'passagens'}
+                </p>
+              </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <section>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem;">
+          <h2>Dicionário de Equívocos</h2>
+          <a href={withBase('/dicionario/', base)}>Ver todos os verbetes →</a>
+        </div>
+        <div class="card-grid">
+          {
+            featuredGlossary.map((entry) => (
+              <article class="card">
+                <h3>
+                  <a href={getGlossaryPath(entry.slug, base)}>{entry.term}</a>
+                </h3>
+                <p class="muted" style="margin-top: 0;">
+                  <em>{entry.transliteration}</em> ({entry.language})
+                </p>
+                <p style="margin-bottom: 0;">{entry.directSense}</p>
+              </article>
+            ))
+          }
+        </div>
+      </section>
     </div>
-    <div class="card-grid">
-      {
-        featuredGlossary.map((entry) => (
-          <article class="card">
-            <h3>
-              <a href={getGlossaryPath(entry.slug, base)}>{entry.term}</a>
-            </h3>
-            <p class="muted" style="margin-top: 0;">
-              <em>{entry.transliteration}</em> ({entry.language})
-            </p>
-            <p style="margin-bottom: 0;">{entry.directSense}</p>
-          </article>
-        ))
-      }
-    </div>
-  </section>
+  </div>
 </BaseLayout>

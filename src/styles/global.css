@@ -486,7 +486,50 @@ dialog.researcher-dialog::backdrop {
   flex: 1 1 16rem;
 }
 
-/* 3D Double-Sided Turning Leaf + Cast Shadow */
+/* Open-Book 2-Page Spread (.codex-spread) */
+.codex-spread {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.codex-page {
+  min-width: 0;
+}
+
+.codex-spine {
+  display: none;
+}
+
+@media (min-width: 56rem) {
+  :root:not([data-layout='single']) .codex-spread {
+    position: relative;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  :root:not([data-layout='single']) .codex-spread::before {
+    content: '';
+    position: absolute;
+    top: -0.5rem;
+    bottom: -0.5rem;
+    left: 50%;
+    width: 2.25rem;
+    transform: translateX(-50%);
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(26, 28, 31, 0.05) 35%,
+      var(--spine-shadow) 50%,
+      rgba(26, 28, 31, 0.05) 65%,
+      transparent 100%
+    );
+    pointer-events: none;
+  }
+}
+
+/* 3D Paper Leaf + Single-Page Slide */
 .leaf-cast-shadow {
   position: absolute;
   inset: 0;
@@ -507,126 +550,100 @@ dialog.researcher-dialog::backdrop {
   z-index: 30;
 }
 
-@media (max-width: 55.99rem) {
-  .turning-leaf {
-    width: 82%;
-  }
-}
-
 .turning-leaf-face {
   position: absolute;
   inset: 0;
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
-  background: var(--bg-page);
+  background: linear-gradient(
+    90deg,
+    var(--bg-subtle) 0%,
+    var(--bg-page) 14%,
+    var(--bg-page) 100%
+  );
   border-left: 1px solid var(--border-color);
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  box-shadow: 0 12px 28px rgba(18, 22, 29, 0.18);
+  box-shadow: -8px 0 24px rgba(18, 22, 29, 0.14);
 }
 
 .turning-leaf-back {
   transform: rotateY(180deg);
-  background: var(--bg-subtle);
+  background: linear-gradient(
+    270deg,
+    var(--bg-subtle) 0%,
+    var(--bg-page) 14%,
+    var(--bg-page) 100%
+  );
   border-left: none;
   border-right: 1px solid var(--border-color);
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-serif);
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-}
-
-.turning-leaf-head {
-  display: flex;
-  justify-content: space-between;
-  border-bottom: 1px solid var(--border-color);
-  padding-bottom: 0.5rem;
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-secondary);
-}
-
-.turning-leaf-lines {
-  display: grid;
-  gap: 0.65rem;
-  opacity: 0.45;
-}
-
-.turning-leaf-lines span {
-  display: block;
-  height: 0.65rem;
-  border-radius: 999px;
-  background: var(--border-color);
-}
-
-.turning-leaf-lines span:nth-child(1) { width: 72%; }
-.turning-leaf-lines span:nth-child(2) { width: 96%; }
-.turning-leaf-lines span:nth-child(3) { width: 84%; }
-.turning-leaf-lines span:nth-child(4) { width: 64%; }
-
-.turning-leaf-rule {
-  height: 2px;
-  width: 35%;
-  background: var(--border-color);
-  border-radius: 999px;
 }
 
 .leaf-turn-next {
   transform-origin: left center;
-  animation: leafTurnNext 380ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
+  animation: leafTurnNext 320ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
 }
 
 .leaf-turn-prev {
   transform-origin: right center;
-  animation: leafTurnPrev 380ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
+  animation: leafTurnPrev 320ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
 }
 
-.leaf-shadow-next {
-  animation: leafShadowTurn 380ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
-}
-
+.leaf-shadow-next,
 .leaf-shadow-prev {
-  animation: leafShadowTurn 380ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
+  animation: leafShadowTurn 320ms cubic-bezier(0.32, 0.08, 0.24, 1) forwards;
 }
 
 @keyframes leafTurnNext {
   0% {
     transform: rotateY(0deg);
-    box-shadow: -4px 0 12px rgba(26, 28, 31, 0.08);
-  }
-  45% {
-    transform: rotateY(-95deg) skewY(-1.5deg);
-    box-shadow: -20px 8px 32px rgba(26, 28, 31, 0.22);
   }
   100% {
     transform: rotateY(-180deg);
-    box-shadow: 4px 0 10px rgba(26, 28, 31, 0.04);
   }
 }
 
 @keyframes leafTurnPrev {
   0% {
     transform: rotateY(0deg);
-    box-shadow: 4px 0 12px rgba(26, 28, 31, 0.08);
-  }
-  45% {
-    transform: rotateY(95deg) skewY(1.5deg);
-    box-shadow: 20px 8px 32px rgba(26, 28, 31, 0.22);
   }
   100% {
     transform: rotateY(180deg);
-    box-shadow: -4px 0 10px rgba(26, 28, 31, 0.04);
   }
 }
 
 @keyframes leafShadowTurn {
   0% { opacity: 0; }
-  35% { opacity: 0.22; }
+  40% { opacity: 0.12; }
   100% { opacity: 0; }
+}
+
+.sheet-slide-next {
+  animation: sheetSlideNext 210ms ease-out forwards;
+}
+
+.sheet-slide-prev {
+  animation: sheetSlidePrev 210ms ease-out forwards;
+}
+
+@keyframes sheetSlideNext {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0.2;
+    transform: translateX(-18px);
+  }
+}
+
+@keyframes sheetSlidePrev {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0.2;
+    transform: translateX(18px);
+  }
 }
 
 /* Cross-document subtle reveal fallback */
@@ -701,21 +718,28 @@ dialog.researcher-dialog::backdrop {
 }
 
 @media (min-width: 56rem) {
-  .settings-spread {
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 2.5rem;
+  :root:not([data-layout='single']) .settings-spread {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
     position: relative;
   }
 
-  .settings-spread::before {
+  :root:not([data-layout='single']) .settings-spread::before {
     content: '';
     position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 52.5%;
-    width: 1.5rem;
+    top: -0.5rem;
+    bottom: -0.5rem;
+    left: 50%;
+    width: 2.25rem;
     transform: translateX(-50%);
-    background: linear-gradient(90deg, transparent, var(--spine-shadow) 50%, transparent);
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      rgba(26, 28, 31, 0.05) 35%,
+      var(--spine-shadow) 50%,
+      rgba(26, 28, 31, 0.05) 65%,
+      transparent 100%
+    );
     pointer-events: none;
   }
 }
