@@ -11,7 +11,7 @@
   const isSpreadDesktop = () =>
     document.documentElement.dataset.layout !== 'single' &&
     window.matchMedia &&
-    window.matchMedia('(min-width: 56rem)').matches;
+    window.matchMedia('(min-width: 48rem)').matches;
 
   const resetLeaf = () => {
     turningLeaf.hidden = true;

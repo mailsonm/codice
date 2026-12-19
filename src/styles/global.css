@@ -115,7 +115,7 @@ main {
 }
 
 .codex-book {
-  width: min(100% - 1.25rem, 70rem);
+  width: min(100% - 1rem, 76rem);
   margin-inline: auto;
 }
 
@@ -184,7 +184,7 @@ main {
   display: none;
 }
 
-@media (min-width: 56rem) {
+@media (min-width: 48rem) {
   .codex-bookmark-pendant {
     display: block;
     position: absolute;
@@ -502,11 +502,11 @@ dialog.researcher-dialog::backdrop {
   display: none;
 }
 
-@media (min-width: 56rem) {
+@media (min-width: 48rem) {
   :root:not([data-layout='single']) .codex-spread {
     position: relative;
     grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    gap: 2.75rem;
   }
 
   :root:not([data-layout='single']) .codex-spread::before {
@@ -717,10 +717,10 @@ dialog.researcher-dialog::backdrop {
   align-items: start;
 }
 
-@media (min-width: 56rem) {
+@media (min-width: 48rem) {
   :root:not([data-layout='single']) .settings-spread {
     grid-template-columns: 1fr 1fr;
-    gap: 3rem;
+    gap: 2.75rem;
     position: relative;
   }
 
