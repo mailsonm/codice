@@ -1,0 +1,29 @@
+---
+import { withBase } from '../domain/url';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Página não encontrada — Códice"
+  description="O endereço solicitado não foi encontrado no Códice."
+  path="/404.html"
+  sectionLabel="Página não encontrada"
+>
+  <section class="measure">
+    <h1>Página não encontrada</h1>
+    <p class="biblical-text">
+      Este fólio não existe ou mudou de endereço. Você pode retornar ao índice de
+      dossiês ou pesquisar diretamente no acervo.
+    </p>
+    <p class="pill-row">
+      <a class="btn btn-primary" href={withBase('/', base)}>
+        Ir para o início
+      </a>
+      <a class="btn" href={withBase('/busca/', base)}>
+        Buscar no acervo
+      </a>
+    </p>
+  </section>
+</BaseLayout>
