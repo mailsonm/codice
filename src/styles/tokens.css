@@ -3,6 +3,11 @@
   --bg-page: #FAF7F2;
   --bg-surface: #FFFFFF;
   --bg-subtle: #F2ECE1;
+  --codex-cover-bg: #1E487A;
+  --codex-cover-border: #123156;
+  --codex-stripe-a: #FBF9F5;
+  --codex-stripe-b: #DDD4C4;
+  --ribbon-gold: #B57B24;
   --text-primary: #1E242B;
   --text-secondary: #4A5460;
   --accent-primary: #1F4E79;
@@ -10,14 +15,8 @@
   --accent-secondary: #A84A28;
   --accent-highlight: rgba(168, 74, 40, 0.12);
   --border-color: #DDD4C4;
-  --spine-shadow: rgba(65, 50, 30, 0.09);
-  --page-stack-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.7) inset,
-    0 4px 0 -1px #F3ECE0,
-    0 5px 0 -1px #D7CEBE,
-    0 9px 0 -3px #ECE4D5,
-    0 10px 0 -3px #CFC5B4,
-    0 18px 36px -10px rgba(34, 28, 20, 0.16);
+  --spine-shadow: rgba(26, 28, 31, 0.14);
+  --page-stack-shadow: 0 10px 28px -8px rgba(16, 24, 38, 0.25);
   --badge-broad-bg: #E6F0EA;
   --badge-broad-fg: #1A5632;
   --badge-majority-bg: #E7EFF7;
@@ -39,6 +38,11 @@
   --bg-page: #181B22;
   --bg-surface: #1F232C;
   --bg-subtle: #252A35;
+  --codex-cover-bg: #13253D;
+  --codex-cover-border: #233C5E;
+  --codex-stripe-a: #181B22;
+  --codex-stripe-b: #2E3442;
+  --ribbon-gold: #D4973A;
   --text-primary: #EDEAE4;
   --text-secondary: #B0B8C4;
   --accent-primary: #72ADE3;
@@ -46,14 +50,8 @@
   --accent-secondary: #E38460;
   --accent-highlight: rgba(227, 132, 96, 0.18);
   --border-color: #303644;
-  --spine-shadow: rgba(0, 0, 0, 0.42);
-  --page-stack-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.04) inset,
-    0 4px 0 -1px #14171D,
-    0 5px 0 -1px #2B303D,
-    0 9px 0 -3px #111318,
-    0 10px 0 -3px #252A35,
-    0 20px 44px -10px rgba(0, 0, 0, 0.55);
+  --spine-shadow: rgba(0, 0, 0, 0.45);
+  --page-stack-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.6);
   --badge-broad-bg: #1B3326;
   --badge-broad-fg: #8AD1A6;
   --badge-majority-bg: #1D2E42;
