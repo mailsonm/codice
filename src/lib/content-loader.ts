@@ -49,14 +49,27 @@ function loadJsonDirectory<T>(
   });
 }
 
+const corpusCache = new Map<string, ValidatedCorpus>();
+
+export function clearCorpusCache(): void {
+  corpusCache.clear();
+}
+
 /**
  * Loads all JSON content from `src/content/**`, validates every record against
  * Zod schemas, enforces cross-file integrity invariants, and returns sorted maps.
+ * Results are memoized per resolved `contentRoot`.
  */
 export function loadValidatedCorpus(
   contentRoot = path.resolve(process.cwd(), 'src/content'),
 ): ValidatedCorpus {
-  const bibliographyPath = path.join(contentRoot, 'bibliography.json');
+  const resolvedRoot = path.resolve(contentRoot);
+  const cached = corpusCache.get(resolvedRoot);
+  if (cached) {
+    return cached;
+  }
+
+  const bibliographyPath = path.join(resolvedRoot, 'bibliography.json');
   if (!fs.existsSync(bibliographyPath)) {
     throw new Error(`Missing required bibliography file: ${bibliographyPath}`);
   }
@@ -66,23 +79,23 @@ export function loadValidatedCorpus(
     .parse(readJsonFile(bibliographyPath));
 
   const dossiers = loadJsonDirectory(
-    path.join(contentRoot, 'dossiers'),
+    path.join(resolvedRoot, 'dossiers'),
     DossierSchema,
   ).sort((a, b) => a.order - b.order);
 
   const passages = loadJsonDirectory(
-    path.join(contentRoot, 'passages'),
+    path.join(resolvedRoot, 'passages'),
     PassageSchema,
   ).sort((a, b) => compareCanonicalIds(a.id, b.id));
 
   const glossary = loadJsonDirectory(
-    path.join(contentRoot, 'glossary'),
+    path.join(resolvedRoot, 'glossary'),
     GlossaryEntrySchema,
   ).sort((a, b) => a.term.localeCompare(b.term, 'pt-BR'));
 
   validateCorpusIntegrity({ bibliography, dossiers, passages, glossary });
 
-  return {
+  const corpus: ValidatedCorpus = {
     bibliography,
     dossiers,
     passages,
@@ -92,4 +105,7 @@ export function loadValidatedCorpus(
     passageMap: new Map(passages.map((p) => [p.id, p])),
     glossaryMap: new Map(glossary.map((g) => [g.slug, g])),
   };
+
+  corpusCache.set(resolvedRoot, corpus);
+  return corpus;
 }

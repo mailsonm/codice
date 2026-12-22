@@ -37,7 +37,7 @@ const SAMPLE_CORPUS = {
       term: 'Sheol',
       originalScript: 'שְׁאוֹל',
       transliteration: 'sheol',
-      language: 'hebraico',
+      language: 'hebraico' as const,
       traditionalRendering: 'inferno / sepultura',
       directSense: 'morada dos mortos',
     },
@@ -90,6 +90,41 @@ describe('SEAM-05: search domain', () => {
     it('returns an empty array for unmatched or empty queries', () => {
       expect(querySearchIndex(index, 'inexistente-xyz-999')).toEqual([]);
       expect(querySearchIndex(index, '   ')).toEqual([]);
+    });
+
+    it('filters by language, consensusLevel, and dossierSlug (with or without query)', () => {
+      const richIndex = buildSearchIndex({
+        dossiers: SAMPLE_CORPUS.dossiers,
+        passages: [
+          {
+            ...SAMPLE_CORPUS.passages[0]!,
+            language: 'grego' as const,
+            consensusLevel: 'debate-ativo' as const,
+            dossierSlugs: ['sexualidade-e-relacoes-homoafetivas'],
+          },
+        ],
+        glossary: [
+          {
+            ...SAMPLE_CORPUS.glossary[0]!,
+            language: 'hebraico' as const,
+            consensusLevel: 'consenso-amplo' as const,
+          },
+        ],
+      });
+
+      expect(querySearchIndex(richIndex, '', { language: 'grego' })).toHaveLength(1);
+      expect(
+        querySearchIndex(richIndex, '', { consensusLevel: 'debate-ativo' }),
+      ).toHaveLength(1);
+      expect(
+        querySearchIndex(richIndex, '', {
+          dossierSlug: 'sexualidade-e-relacoes-homoafetivas',
+          kind: 'passage',
+        }),
+      ).toHaveLength(1);
+      expect(
+        querySearchIndex(richIndex, 'sheol', { language: 'grego' }),
+      ).toEqual([]);
     });
   });
 });

@@ -1,6 +1,7 @@
 ---
 import type { BibliographySource, KeyTerm } from '../domain/schemas';
 import { getGlossaryPath } from '../domain/url';
+import { formatBibliographyRef, getLanguageMeta } from '../lib/presentation';
 
 interface Props {
   term: KeyTerm;
@@ -9,13 +10,7 @@ interface Props {
 
 const { term, sourceMap } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const isRtl = term.language === 'hebraico' || term.language === 'aramaico';
-const langCode =
-  term.language === 'hebraico'
-    ? 'he'
-    : term.language === 'aramaico'
-      ? 'arc'
-      : 'el';
+const { isRtl, langCode, scriptClass } = getLanguageMeta(term.language);
 ---
 
 <dialog
@@ -44,7 +39,7 @@ const langCode =
     <p
       dir={isRtl ? 'rtl' : 'ltr'}
       lang={langCode}
-      class={isRtl ? 'script-hebrew' : 'script-greek'}
+      class={scriptClass}
       style="margin: 0 0 0.35rem;"
     >
       {term.originalScript}
@@ -88,17 +83,9 @@ const langCode =
     <h3>Fontes Bibliográficas</h3>
     <ul>
       {
-        term.bibliography.map((ref) => {
-          const source = sourceMap.get(ref.sourceId);
-          return (
-            <li>
-              {source
-                ? `${source.authors.join(', ')} (${source.year}). ${source.title}.`
-                : ref.sourceId}
-              {ref.locator ? ` (${ref.locator})` : ''}
-            </li>
-          );
-        })
+        term.bibliography.map((ref) => (
+          <li>{formatBibliographyRef(ref, sourceMap)}</li>
+        ))
       }
     </ul>
   </section>

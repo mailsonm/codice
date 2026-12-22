@@ -158,6 +158,15 @@ function validatePassage(
       );
     }
   }
+
+  if (
+    passage.editorialStatus === 'scholar-reviewed' &&
+    passage.reviewers.length === 0
+  ) {
+    errors.push(
+      `Passage "${passage.id}" has editorialStatus "scholar-reviewed" but lists no reviewers.`,
+    );
+  }
 }
 
 /**
@@ -211,6 +220,14 @@ export function validateCorpusIntegrity(corpus: CorpusInput): void {
           `Glossary "${entry.slug}" relatedPassages references missing passage "${ref}".`,
         );
       }
+    }
+    if (
+      entry.editorialStatus === 'scholar-reviewed' &&
+      entry.reviewers.length === 0
+    ) {
+      errors.push(
+        `Glossary "${entry.slug}" has editorialStatus "scholar-reviewed" but lists no reviewers.`,
+      );
     }
   }
 

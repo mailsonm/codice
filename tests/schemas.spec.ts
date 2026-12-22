@@ -170,4 +170,25 @@ describe('SEAM-02: Zod schemas', () => {
       }),
     ).toThrow();
   });
+
+  it('requires at least one reviewer when editorialStatus is scholar-reviewed', () => {
+    const missingReviewer = makeValidPassage();
+    // @ts-expect-error testing runtime rejection of missing reviewers
+    missingReviewer.editorialStatus = 'scholar-reviewed';
+    expect(() => PassageSchema.parse(missingReviewer)).toThrow();
+
+    const withReviewer = {
+      ...makeValidPassage(),
+      editorialStatus: 'scholar-reviewed' as const,
+      reviewers: [
+        {
+          name: 'Dra. Helena Costa',
+          affiliation: 'Universidade de São Paulo',
+          credentials: 'Doutora em Filologia Clássica',
+          reviewedAt: '2026-12-21',
+        },
+      ],
+    };
+    expect(PassageSchema.parse(withReviewer).reviewers).toHaveLength(1);
+  });
 });

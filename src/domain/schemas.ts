@@ -101,6 +101,15 @@ export const KeyTermSchema = z.object({
   bibliography: z.array(BibliographyRefSchema).min(1),
 });
 
+export const ReviewerSchema = z.object({
+  name: safePlainText(2),
+  affiliation: safePlainText(2),
+  credentials: safePlainText(2),
+  reviewedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, {
+    message: 'Reviewer reviewedAt must use YYYY-MM-DD format.',
+  }),
+});
+
 export const PassageSchema = z
   .object({
     id: CanonicalIdSchema,
@@ -121,6 +130,7 @@ export const PassageSchema = z
     consensusLevel: ConsensusLevelSchema,
     divergences: safePlainText(1).optional(),
     editorialStatus: EditorialStatusSchema,
+    reviewers: z.array(ReviewerSchema).default([]),
     companionRefs: z.array(CanonicalIdSchema).default([]),
     criticalCitations: z.array(CriticalCitationSchema).default([]),
     keyTerms: z.array(KeyTermSchema).min(1),
@@ -144,6 +154,17 @@ export const PassageSchema = z
         message: 'Hebrew/Aramaic passages must use sourceEdition "WLC/OSHB".',
       });
     }
+    if (
+      passage.editorialStatus === 'scholar-reviewed' &&
+      passage.reviewers.length === 0
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['reviewers'],
+        message:
+          'Passages marked "scholar-reviewed" must list at least one reviewer.',
+      });
+    }
   });
 
 export const DossierSchema = z.object({
@@ -155,26 +176,44 @@ export const DossierSchema = z.object({
   passageIds: z.array(CanonicalIdSchema).min(1),
 });
 
-export const GlossaryEntrySchema = z.object({
-  slug: SlugSchema,
-  term: safePlainText(1),
-  originalScript: safePlainText(1),
-  transliteration: safePlainText(1),
-  language: LanguageSchema,
-  traditionalRendering: safePlainText(1),
-  directSense: safePlainText(2),
-  philologicalFacts: safePlainText(10),
-  misconceptionHistory: safePlainText(10),
-  consensusLevel: ConsensusLevelSchema,
-  editorialStatus: EditorialStatusSchema,
-  relatedPassages: z.array(CanonicalIdSchema).min(1),
-  bibliography: z.array(BibliographyRefSchema).min(1),
-});
+export const GlossaryEntrySchema = z
+  .object({
+    slug: SlugSchema,
+    term: safePlainText(1),
+    originalScript: safePlainText(1),
+    transliteration: safePlainText(1),
+    language: LanguageSchema,
+    traditionalRendering: safePlainText(1),
+    directSense: safePlainText(2),
+    philologicalFacts: safePlainText(10),
+    misconceptionHistory: safePlainText(10),
+    consensusLevel: ConsensusLevelSchema,
+    editorialStatus: EditorialStatusSchema,
+    reviewers: z.array(ReviewerSchema).default([]),
+    relatedPassages: z.array(CanonicalIdSchema).min(1),
+    bibliography: z.array(BibliographyRefSchema).min(1),
+  })
+  .superRefine((entry, ctx) => {
+    if (
+      entry.editorialStatus === 'scholar-reviewed' &&
+      entry.reviewers.length === 0
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['reviewers'],
+        message:
+          'Glossary entries marked "scholar-reviewed" must list at least one reviewer.',
+      });
+    }
+  });
 
 export type BibliographySource = z.infer<typeof BibliographySourceSchema>;
 export type BibliographyRef = z.infer<typeof BibliographyRefSchema>;
 export type CriticalCitation = z.infer<typeof CriticalCitationSchema>;
 export type KeyTerm = z.infer<typeof KeyTermSchema>;
+export type Reviewer = z.infer<typeof ReviewerSchema>;
+export type Language = z.infer<typeof LanguageSchema>;
+export type ConsensusLevel = z.infer<typeof ConsensusLevelSchema>;
 export type Passage = z.infer<typeof PassageSchema>;
 export type Dossier = z.infer<typeof DossierSchema>;
 export type GlossaryEntry = z.infer<typeof GlossaryEntrySchema>;

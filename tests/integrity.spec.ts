@@ -52,6 +52,7 @@ function makeValidCorpus(): {
         historicalContext: 'No Antigo Oriente Próximo, a proteção ao hóspede era sagrada.',
         consensusLevel: 'consenso-amplo',
         editorialStatus: 'curated-bibliography',
+        reviewers: [],
         companionRefs: ['EZK/16/49'],
         criticalCitations: [],
         keyTerms: [
@@ -88,6 +89,7 @@ function makeValidCorpus(): {
         historicalContext: 'Profecia do exílio babilônico reinterpretando a tradição de Sodoma.',
         consensusLevel: 'consenso-amplo',
         editorialStatus: 'curated-bibliography',
+        reviewers: [],
         companionRefs: ['GEN/19/1-11'],
         criticalCitations: [],
         keyTerms: [
@@ -119,6 +121,7 @@ function makeValidCorpus(): {
         misconceptionHistory: 'Leitura isolada apagou o paralelo explícito de Ezequiel 16:49.',
         consensusLevel: 'consenso-amplo',
         editorialStatus: 'curated-bibliography',
+        reviewers: [],
         relatedPassages: ['GEN/19/1-11'],
         bibliography: [{ sourceId: 'bdb-1906' }],
       },

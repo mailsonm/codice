@@ -1,6 +1,8 @@
+import type { ConsensusLevel, Language } from '../domain/schemas.js';
 import {
   querySearchIndex,
   type SearchDocumentKind,
+  type SearchFilter,
   type SearchIndexEntry,
 } from '../domain/search.js';
 
@@ -8,12 +10,13 @@ const KIND_LABELS: Record<SearchDocumentKind, string> = {
   dossier: 'Dossiê',
   passage: 'Passagem',
   glossary: 'Dicionário',
+  chapter: 'Leitura contínua',
 };
 
 function renderResults(
   container: HTMLElement,
   results: SearchIndexEntry[],
-  hasQuery: boolean,
+  hasQueryOrFilter: boolean,
   emptyState: HTMLElement | null,
   countEl: HTMLElement | null,
 ): void {
@@ -27,7 +30,7 @@ function renderResults(
   }
 
   if (emptyState) {
-    emptyState.hidden = !hasQuery || results.length > 0;
+    emptyState.hidden = !hasQueryOrFilter || results.length > 0;
   }
 
   for (const entry of results) {
@@ -60,6 +63,8 @@ export async function initSearchClient(): Promise<void> {
   const indexUrl = root.getAttribute('data-index-url');
   const input = root.querySelector<HTMLInputElement>('[data-search-input]');
   const kindSelect = root.querySelector<HTMLSelectElement>('[data-search-kind]');
+  const languageSelect = root.querySelector<HTMLSelectElement>('[data-search-language]');
+  const consensusSelect = root.querySelector<HTMLSelectElement>('[data-search-consensus]');
   const resultsEl = root.querySelector<HTMLElement>('[data-search-results]');
   const countEl = root.querySelector<HTMLElement>('[data-search-count]');
   const emptyState = root.querySelector<HTMLElement>('[data-search-empty]');
@@ -80,39 +85,92 @@ export async function initSearchClient(): Promise<void> {
   }
 
   const params = new URLSearchParams(window.location.search);
-  const initialQuery = params.get('q') ?? '';
+  input.value = params.get('q') ?? '';
   const initialKind = params.get('tipo') ?? '';
-  input.value = initialQuery;
-  if (initialKind === 'dossier' || initialKind === 'passage' || initialKind === 'glossary') {
+  if (
+    initialKind === 'dossier' ||
+    initialKind === 'passage' ||
+    initialKind === 'glossary' ||
+    initialKind === 'chapter'
+  ) {
     kindSelect.value = initialKind;
   }
+  const initialLanguage = params.get('idioma') ?? '';
+  if (
+    languageSelect &&
+    (initialLanguage === 'hebraico' ||
+      initialLanguage === 'aramaico' ||
+      initialLanguage === 'grego')
+  ) {
+    languageSelect.value = initialLanguage;
+  }
+  const initialConsensus = params.get('consenso') ?? '';
+  if (
+    consensusSelect &&
+    (initialConsensus === 'consenso-amplo' ||
+      initialConsensus === 'leitura-majoritaria' ||
+      initialConsensus === 'debate-ativo')
+  ) {
+    consensusSelect.value = initialConsensus;
+  }
+  const dossierSlug = params.get('dossie') ?? '';
 
   const update = () => {
     const query = input.value;
-    const rawKind = kindSelect.value;
-    const filter =
-      rawKind === 'dossier' || rawKind === 'passage' || rawKind === 'glossary'
-        ? { kind: rawKind as SearchDocumentKind }
-        : undefined;
+    const filter: SearchFilter = {};
+    if (
+      kindSelect.value === 'dossier' ||
+      kindSelect.value === 'passage' ||
+      kindSelect.value === 'glossary' ||
+      kindSelect.value === 'chapter'
+    ) {
+      filter.kind = kindSelect.value as SearchDocumentKind;
+    }
+    if (
+      languageSelect &&
+      (languageSelect.value === 'hebraico' ||
+        languageSelect.value === 'aramaico' ||
+        languageSelect.value === 'grego')
+    ) {
+      filter.language = languageSelect.value as Language;
+    }
+    if (
+      consensusSelect &&
+      (consensusSelect.value === 'consenso-amplo' ||
+        consensusSelect.value === 'leitura-majoritaria' ||
+        consensusSelect.value === 'debate-ativo')
+    ) {
+      filter.consensusLevel = consensusSelect.value as ConsensusLevel;
+    }
+    if (dossierSlug) {
+      filter.dossierSlug = dossierSlug;
+    }
 
     const nextParams = new URLSearchParams();
     if (query.trim()) nextParams.set('q', query.trim());
-    if (filter?.kind) nextParams.set('tipo', filter.kind);
+    if (filter.kind) nextParams.set('tipo', filter.kind);
+    if (filter.language) nextParams.set('idioma', filter.language);
+    if (filter.consensusLevel) nextParams.set('consenso', filter.consensusLevel);
+    if (filter.dossierSlug) nextParams.set('dossie', filter.dossierSlug);
     const qs = nextParams.toString();
     const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
     window.history.replaceState(null, '', nextUrl);
 
-    const results = query.trim()
-      ? querySearchIndex(entries, query, filter)
-      : filter?.kind
-        ? entries.filter((e) => e.kind === filter.kind)
-        : entries;
+    const hasFilter = Boolean(
+      filter.kind || filter.language || filter.consensusLevel || filter.dossierSlug,
+    );
+    const hasQueryOrFilter = query.trim().length > 0 || hasFilter;
+    const results = hasQueryOrFilter
+      ? querySearchIndex(entries, query, hasFilter ? filter : undefined)
+      : entries;
 
-    renderResults(resultsEl, results, query.trim().length > 0, emptyState, countEl);
+    renderResults(resultsEl, results, hasQueryOrFilter, emptyState, countEl);
   };
 
   input.addEventListener('input', update);
   kindSelect.addEventListener('change', update);
+  languageSelect?.addEventListener('change', update);
+  consensusSelect?.addEventListener('change', update);
   update();
 }
 

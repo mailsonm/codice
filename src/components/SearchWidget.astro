@@ -24,6 +24,19 @@ const { feedbackUrl = withBase('/metodologia/#feedback', base) } = Astro.props;
       <option value="dossier">Dossiês</option>
       <option value="passage">Passagens</option>
       <option value="glossary">Dicionário</option>
+      <option value="chapter">Leitura contínua</option>
+    </select>
+    <select aria-label="Filtrar por idioma" data-search-language>
+      <option value="">Todos os idiomas</option>
+      <option value="hebraico">Hebraico</option>
+      <option value="aramaico">Aramaico</option>
+      <option value="grego">Grego</option>
+    </select>
+    <select aria-label="Filtrar por nível de consenso" data-search-consensus>
+      <option value="">Qualquer consenso</option>
+      <option value="consenso-amplo">Consenso amplo</option>
+      <option value="leitura-majoritaria">Leitura majoritária</option>
+      <option value="debate-ativo">Debate ativo</option>
     </select>
   </div>
 

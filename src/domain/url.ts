@@ -58,6 +58,13 @@ export function getDossierPath(slug: string, base?: string): string {
 }
 
 /**
+ * Returns the route path for a continuous chapter reading page.
+ */
+export function getChapterPath(slug: string, base?: string): string {
+  return withBase(`/leitura/${slug}/`, base);
+}
+
+/**
  * Returns the route path for a glossary entry.
  */
 export function getGlossaryPath(slug: string, base?: string): string {

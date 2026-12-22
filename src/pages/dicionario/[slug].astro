@@ -4,6 +4,7 @@ import { formatCanonicalPtBr } from '../../domain/canonical';
 import { getPassagePath, withBase } from '../../domain/url';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { loadValidatedCorpus } from '../../lib/content-loader';
+import { formatBibliographyRef, getLanguageMeta } from '../../lib/presentation';
 
 export function getStaticPaths() {
   const corpus = loadValidatedCorpus();
@@ -16,14 +17,7 @@ export function getStaticPaths() {
 const { entry } = Astro.props;
 const corpus = loadValidatedCorpus();
 const base = import.meta.env.BASE_URL;
-
-const isRtl = entry.language === 'hebraico' || entry.language === 'aramaico';
-const langCode =
-  entry.language === 'hebraico'
-    ? 'he'
-    : entry.language === 'aramaico'
-      ? 'arc'
-      : 'el';
+const { isRtl, langCode, scriptClass } = getLanguageMeta(entry.language);
 ---
 
 <BaseLayout
@@ -67,7 +61,7 @@ const langCode =
         <p
           dir={isRtl ? 'rtl' : 'ltr'}
           lang={langCode}
-          class={isRtl ? 'script-hebrew' : 'script-greek'}
+          class={scriptClass}
           style="margin: 0 0 0.4rem;"
         >
           {entry.originalScript}
@@ -98,21 +92,28 @@ const langCode =
         </ul>
       </section>
 
+      {
+        entry.reviewers && entry.reviewers.length > 0 && (
+          <section>
+            <h2>Revisão Especializada</h2>
+            <ul>
+              {entry.reviewers.map((rev) => (
+                <li>
+                  <strong>{rev.name}</strong> — {rev.credentials} ({rev.affiliation}, {rev.reviewedAt})
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
       <section>
         <h2>Bibliografia</h2>
         <ul>
           {
-            entry.bibliography.map((ref) => {
-              const source = corpus.sourceMap.get(ref.sourceId);
-              return (
-                <li>
-                  {source
-                    ? `${source.authors.join(', ')} (${source.year}). ${source.title}.`
-                    : ref.sourceId}
-                  {ref.locator ? ` (${ref.locator})` : ''}
-                </li>
-              );
-            })
+            entry.bibliography.map((ref) => (
+              <li>{formatBibliographyRef(ref, corpus.sourceMap)}</li>
+            ))
           }
         </ul>
       </section>

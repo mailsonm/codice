@@ -25,15 +25,11 @@
 
   const playTurn = (direction: 'next' | 'prev', onComplete?: () => void) => {
     resetLeaf();
+    const useSpread = isSpreadDesktop();
 
-    if (isSpreadDesktop()) {
-      if (direction === 'prev') {
-        turningLeaf.style.left = '0';
-        turningLeaf.style.right = '';
-      } else {
-        turningLeaf.style.left = '50%';
-        turningLeaf.style.right = '';
-      }
+    if (useSpread) {
+      turningLeaf.style.left = direction === 'prev' ? '0' : '50%';
+      turningLeaf.style.right = '';
       turningLeaf.hidden = false;
       leafShadow.hidden = false;
       void turningLeaf.offsetWidth;
@@ -43,26 +39,20 @@
       leafShadow.classList.add(
         direction === 'prev' ? 'leaf-shadow-prev' : 'leaf-shadow-next',
       );
-
-      window.setTimeout(() => {
-        if (onComplete) {
-          onComplete();
-        } else {
-          resetLeaf();
-        }
-      }, 320);
     } else {
       sheet.classList.add(
         direction === 'prev' ? 'sheet-slide-prev' : 'sheet-slide-next',
       );
-      window.setTimeout(() => {
-        if (onComplete) {
-          onComplete();
-        } else {
-          resetLeaf();
-        }
-      }, 210);
     }
+
+    const duration = useSpread ? 320 : 210;
+    window.setTimeout(() => {
+      if (onComplete) {
+        onComplete();
+      } else {
+        resetLeaf();
+      }
+    }, duration);
   };
 
   window.addEventListener('pageshow', resetLeaf);

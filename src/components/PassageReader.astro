@@ -6,6 +6,7 @@ import {
 } from '../domain/comparison';
 import type { BibliographySource, Dossier, Passage } from '../domain/schemas';
 import { getDossierPath, getPassagePath } from '../domain/url';
+import { formatBibliographyRef, getLanguageMeta } from '../lib/presentation';
 import ConsensusBadge from './ConsensusBadge.astro';
 import ResearcherDrawer from './ResearcherDrawer.astro';
 
@@ -18,15 +19,7 @@ interface Props {
 
 const { passage, canonicalUrl, dossierMap, sourceMap } = Astro.props;
 const base = import.meta.env.BASE_URL;
-
-const isRtl =
-  passage.language === 'hebraico' || passage.language === 'aramaico';
-const langCode =
-  passage.language === 'hebraico'
-    ? 'he'
-    : passage.language === 'aramaico'
-      ? 'arc'
-      : 'el';
+const { isRtl, langCode, scriptClass } = getLanguageMeta(passage.language);
 
 const segments = buildHighlightedSegments(
   passage.directTranslation,
@@ -111,6 +104,13 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
       </div>
     </section>
 
+    <noscript>
+      <section class="card" style="margin-top: 1rem;">
+        <h3>{passage.traditionalBaseline.edition}</h3>
+        <p class="biblical-text">{passage.traditionalBaseline.text}</p>
+      </section>
+    </noscript>
+
     {
       passage.companionRefs.length > 0 && (
         <section style="margin-top: 1.5rem;">
@@ -135,7 +135,7 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
       <p
         dir={isRtl ? 'rtl' : 'ltr'}
         lang={langCode}
-        class={isRtl ? 'script-hebrew' : 'script-greek'}
+        class={scriptClass}
         style="margin: 0 0 0.5rem;"
       >
         {passage.originalText}
@@ -187,21 +187,28 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
       )
     }
 
+    {
+      passage.reviewers && passage.reviewers.length > 0 && (
+        <section>
+          <h2>Revisão Especializada</h2>
+          <ul>
+            {passage.reviewers.map((rev) => (
+              <li>
+                <strong>{rev.name}</strong> — {rev.credentials} ({rev.affiliation}, {rev.reviewedAt})
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
+
     <section>
       <h2>Bibliografia da Passagem</h2>
       <ul>
         {
-          passage.bibliography.map((ref) => {
-            const source = sourceMap.get(ref.sourceId);
-            return (
-              <li>
-                {source
-                  ? `${source.authors.join(', ')} (${source.year}). ${source.title}.`
-                  : ref.sourceId}
-                {ref.locator ? ` (${ref.locator})` : ''}
-              </li>
-            );
-          })
+          passage.bibliography.map((ref) => (
+            <li>{formatBibliographyRef(ref, sourceMap)}</li>
+          ))
         }
       </ul>
     </section>

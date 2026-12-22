@@ -1,6 +1,12 @@
-import { getDossierPath, getGlossaryPath, getPassagePath } from './url';
+import type { ConsensusLevel, Language } from './schemas.js';
+import {
+  getChapterPath,
+  getDossierPath,
+  getGlossaryPath,
+  getPassagePath,
+} from './url.js';
 
-export type SearchDocumentKind = 'dossier' | 'passage' | 'glossary';
+export type SearchDocumentKind = 'dossier' | 'passage' | 'glossary' | 'chapter';
 
 export interface SearchCorpusDossier {
   slug: string;
@@ -19,6 +25,9 @@ export interface SearchCorpusPassage {
   id: string;
   referenceLabel: string;
   bookTitlePtBr: string;
+  language?: Language;
+  consensusLevel?: ConsensusLevel;
+  dossierSlugs?: readonly string[];
   directTranslation: string;
   transliterationPtBr: string;
   comparisonSummary: string;
@@ -30,15 +39,25 @@ export interface SearchCorpusGlossaryEntry {
   term: string;
   originalScript: string;
   transliteration: string;
-  language: string;
+  language: Language;
+  consensusLevel?: ConsensusLevel;
   traditionalRendering: string;
   directSense: string;
+}
+
+export interface SearchCorpusChapter {
+  slug: string;
+  bookTitlePtBr: string;
+  title: string;
+  language: Language;
+  intro: string;
 }
 
 export interface SearchCorpusInput {
   dossiers: readonly SearchCorpusDossier[];
   passages: readonly SearchCorpusPassage[];
   glossary: readonly SearchCorpusGlossaryEntry[];
+  chapters?: readonly SearchCorpusChapter[];
 }
 
 export interface SearchIndexEntry {
@@ -47,14 +66,18 @@ export interface SearchIndexEntry {
   title: string;
   subtitle: string;
   urlPath: string;
+  language?: Language;
+  consensusLevel?: ConsensusLevel;
+  dossierSlugs?: string[];
   searchText: string;
 }
 
-export type SearchFilter =
-  | SearchDocumentKind
-  | {
-      kind?: SearchDocumentKind;
-    };
+export interface SearchFilter {
+  kind?: SearchDocumentKind;
+  language?: Language;
+  consensusLevel?: ConsensusLevel;
+  dossierSlug?: string;
+}
 
 /**
  * Normalizes text for accent- and punctuation-insensitive search using NFD
@@ -85,6 +108,7 @@ export function buildSearchIndex(
       title: dossier.title,
       subtitle: dossier.subtitle,
       urlPath: getDossierPath(dossier.slug),
+      dossierSlugs: [dossier.slug],
       searchText: normalizeSearchText(
         [dossier.slug, dossier.title, dossier.subtitle, dossier.summary].join(
           ' ',
@@ -106,6 +130,9 @@ export function buildSearchIndex(
       title: passage.referenceLabel,
       subtitle: passage.comparisonSummary,
       urlPath: getPassagePath(passage.id),
+      language: passage.language,
+      consensusLevel: passage.consensusLevel,
+      dossierSlugs: passage.dossierSlugs ? [...passage.dossierSlugs] : undefined,
       searchText: normalizeSearchText(
         [
           passage.id,
@@ -127,6 +154,8 @@ export function buildSearchIndex(
       title: glossaryEntry.term,
       subtitle: `${glossaryEntry.language} — ${glossaryEntry.directSense}`,
       urlPath: getGlossaryPath(glossaryEntry.slug),
+      language: glossaryEntry.language,
+      consensusLevel: glossaryEntry.consensusLevel,
       searchText: normalizeSearchText(
         [
           glossaryEntry.slug,
@@ -137,6 +166,22 @@ export function buildSearchIndex(
           glossaryEntry.traditionalRendering,
           glossaryEntry.directSense,
         ].join(' '),
+      ),
+    });
+  }
+
+  for (const chapter of corpus.chapters ?? []) {
+    entries.push({
+      kind: 'chapter',
+      id: chapter.slug,
+      title: chapter.title,
+      subtitle: `Leitura contínua (${chapter.language}) — ${chapter.bookTitlePtBr}`,
+      urlPath: getChapterPath(chapter.slug),
+      language: chapter.language,
+      searchText: normalizeSearchText(
+        [chapter.slug, chapter.title, chapter.bookTitlePtBr, chapter.intro, chapter.language].join(
+          ' ',
+        ),
       ),
     });
   }
@@ -181,8 +226,22 @@ function scoreEntry(
   return 0;
 }
 
+function matchesFilter(entry: SearchIndexEntry, filter?: SearchFilter): boolean {
+  if (!filter) return true;
+  if (filter.kind && entry.kind !== filter.kind) return false;
+  if (filter.language && entry.language !== filter.language) return false;
+  if (filter.consensusLevel && entry.consensusLevel !== filter.consensusLevel) return false;
+  if (
+    filter.dossierSlug &&
+    (!entry.dossierSlugs || !entry.dossierSlugs.includes(filter.dossierSlug))
+  ) {
+    return false;
+  }
+  return true;
+}
+
 /**
- * Queries the static search index with optional `kind` filtering and relevance ranking.
+ * Queries the static search index with optional combined filters and relevance ranking.
  */
 export function querySearchIndex(
   index: readonly SearchIndexEntry[],
@@ -190,17 +249,19 @@ export function querySearchIndex(
   filter?: SearchFilter,
 ): SearchIndexEntry[] {
   const normalizedQuery = normalizeSearchText(query);
+  const hasActiveFilter = Boolean(
+    filter?.kind || filter?.language || filter?.consensusLevel || filter?.dossierSlug,
+  );
+
   if (normalizedQuery.length === 0) {
-    return [];
+    return hasActiveFilter ? index.filter((entry) => matchesFilter(entry, filter)) : [];
   }
 
-  const kindFilter = typeof filter === 'string' ? filter : filter?.kind;
   const queryTokens = normalizedQuery.split(' ').filter(Boolean);
-
   const scored: Array<{ entry: SearchIndexEntry; score: number }> = [];
 
   for (const entry of index) {
-    if (kindFilter !== undefined && entry.kind !== kindFilter) {
+    if (!matchesFilter(entry, filter)) {
       continue;
     }
     const score = scoreEntry(entry, normalizedQuery, queryTokens);

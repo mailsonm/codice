@@ -1,10 +1,9 @@
 import {
   PREFERENCES_STORAGE_KEY,
-  THEME_STORAGE_KEY,
   type ThemePaper,
   parseReadingPreferences,
-  serializeReadingPreferences,
-} from '../domain/preferences';
+} from '../domain/preferences.js';
+import { savePreferences, syncHeaderThemeButton } from './preferences-dom.js';
 
 function getCurrentTheme(): ThemePaper {
   const value = document.documentElement.dataset.theme;
@@ -14,41 +13,27 @@ function getCurrentTheme(): ThemePaper {
   return 'light';
 }
 
-export function applyTheme(
-  theme: ThemePaper,
-  button: HTMLButtonElement | null,
-): void {
-  document.documentElement.dataset.theme = theme;
-  try {
-    localStorage.setItem(THEME_STORAGE_KEY, theme);
-    const prefs = parseReadingPreferences(
-      localStorage.getItem(PREFERENCES_STORAGE_KEY),
-    );
-    prefs.theme = theme;
-    localStorage.setItem(
-      PREFERENCES_STORAGE_KEY,
-      serializeReadingPreferences(prefs),
-    );
-  } catch {
-    // Ignore storage errors in restricted browsing contexts.
-  }
-  if (button) {
-    const isDark = theme === 'dark';
-    button.setAttribute('aria-pressed', String(isDark));
-    button.textContent = isDark ? 'Tema claro' : 'Tema escuro';
-  }
-}
-
 export function initThemeToggle(): void {
   const button = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
   if (!button) return;
 
-  applyTheme(getCurrentTheme(), button);
+  syncHeaderThemeButton(getCurrentTheme());
 
   button.addEventListener('click', () => {
     const nextTheme: ThemePaper =
       getCurrentTheme() === 'dark' ? 'light' : 'dark';
-    applyTheme(nextTheme, button);
+    document.documentElement.dataset.theme = nextTheme;
+    let prefs = parseReadingPreferences(null);
+    try {
+      prefs = parseReadingPreferences(
+        localStorage.getItem(PREFERENCES_STORAGE_KEY),
+      );
+    } catch {
+      // Ignore storage read errors.
+    }
+    prefs.theme = nextTheme;
+    savePreferences(prefs);
+    syncHeaderThemeButton(nextTheme);
   });
 }
 

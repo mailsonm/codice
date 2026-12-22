@@ -1,4 +1,9 @@
-const CACHE_VERSION = 'codice-v1';
+import type { APIRoute } from 'astro';
+
+const BUILD_VERSION = `codice-${new Date().toISOString().replace(/[:.]/g, '-')}`;
+
+export const GET: APIRoute = () => {
+  const source = `const CACHE_VERSION = ${JSON.stringify(BUILD_VERSION)};
 
 self.addEventListener('install', (event) => {
   event.waitUntil(self.skipWaiting());
@@ -73,3 +78,12 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(networkFirst(request));
   }
 });
+`;
+
+  return new Response(source, {
+    headers: {
+      'Content-Type': 'application/javascript; charset=utf-8',
+      'Cache-Control': 'no-cache',
+    },
+  });
+};
