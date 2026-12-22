@@ -1,0 +1,43 @@
+{
+  "id": "JOS/10/12-13",
+  "dossierSlugs": ["ciencia-criacao-e-cosmologia-antiga"],
+  "bookTitlePtBr": "Josué",
+  "referenceLabel": "Josué 10:12-13",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "שֶׁמֶשׁ בְּגִבְעוֹן דּוֹם וְיָרֵחַ בְּעֵמֶק אַיָּלוֹן",
+  "transliterationPtBr": "shemesh beGiv'on dom veyareach be'emek Ayalon",
+  "directTranslation": "Sol, em Gibeom permanece em silêncio; e lua, no vale de Aijalom",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Sol, detém-te em Gibeão, e tu, lua, no vale de Aijalom."
+  },
+  "comparisonSummary": "O texto cita explicitamente um poema épico perdido (o Livro de Jasar) com o verbo 'dom' (ficar em silêncio / cessar o presságio), frequentemente lido como tratado astronômico geocêntrico.",
+  "historicalContext": "No Antigo Oriente Próximo, eclipses e sinais solares eram interpretados como presságios de guerra. O próprio versículo 13 sinaliza que os versos pertencem ao gênero poético do 'Livro dos Justos' (Sefer ha-Yashar).",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["PSA/93/1"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "dom-sol",
+      "surfacePtBr": "permanece em silêncio",
+      "originalScript": "דּוֹם",
+      "transliteration": "dom",
+      "language": "hebraico",
+      "literalMeaning": "cala-te, fica quieto, cessa",
+      "philologicalFacts": "Imperativo de דָּמַם (damam), verbo normalmente usado para silêncio humano ou cessação de atividade em BDB/HALOT.",
+      "scholarlyAnalysis": "Em contexto poético-militar, estudiosos discutem tanto a imagem hiperbólica de vitória quanto a leitura como pedido de cessação de um presságio solar.",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "דמם" },
+        { "sourceId": "nelson-1997", "locator": "Josh 10:12-13" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Josh 10:12-13" },
+    { "sourceId": "almeida-1911", "locator": "Js 10:12-13" },
+    { "sourceId": "nelson-1997", "locator": "pp. 142-145" }
+  ]
+}

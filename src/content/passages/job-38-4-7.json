@@ -1,0 +1,44 @@
+{
+  "id": "JOB/38/4-7",
+  "dossierSlugs": ["ciencia-criacao-e-cosmologia-antiga"],
+  "bookTitlePtBr": "Jó",
+  "referenceLabel": "Jó 38:4-7",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "אֵיפֹה הָיִיתָ בְּיָסְדִי־אָרֶץ... וְרָקִיעַ עַל־מַיִם",
+  "transliterationPtBr": "eifoh hayita beyasdi-aretz... veraqia al-mayim",
+  "directTranslation": "Onde estavas tu quando lancei os alicerces da terra, estendendo a abóbada celeste sobre as águas?",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Onde estavas tu, quando eu fundava a terra? Faze-mo saber, se tens inteligência."
+  },
+  "comparisonSummary": "O discurso poético de Jó emprega arquitetura de templo antigo (cordel de medir, pilares e pedra angular) e a cosmologia antiga de cúpula/abóbada ('raqia') separando águas superiores.",
+  "historicalContext": "Na Bíblia Hebraica, a imagem do cosmos usa metáforas arquitetônicas familiares aos ouvintes israelitas do século VI–IV a.C., em contraste com o literalismo científico moderno.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/1/1-2"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "raqia",
+      "surfacePtBr": "abóbada celeste",
+      "originalScript": "רָקִיעַ",
+      "transliteration": "raqia",
+      "language": "hebraico",
+      "literalMeaning": "superfície batida, lâmina estendida",
+      "philologicalFacts": "Derivado da raiz רקע (bater metal em lâmina fina, cf. Êx 39:3). A Septuaginta verteu por 'stereōma' (estrutura sólida) e a Vulgata por 'firmamentum'.",
+      "scholarlyAnalysis": "Representa a cúpula celeste da cosmologia antiga; sua função literária em Jó e Gênesis é teológica, não um modelo de astronomia física.",
+      "glossarySlug": "raqia",
+      "bibliography": [
+        { "sourceId": "seow-2013", "locator": "Job 38:4-7" },
+        { "sourceId": "halot-2000", "locator": "רָקִיעַ" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Job 38:4-7" },
+    { "sourceId": "almeida-1911", "locator": "Jó 38:4-7" },
+    { "sourceId": "seow-2013", "locator": "Job 38:4-7" }
+  ]
+}

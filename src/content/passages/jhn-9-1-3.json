@@ -1,0 +1,43 @@
+{
+  "id": "JHN/9/1-3",
+  "dossierSlugs": ["saude-mental-demonios-e-doencas"],
+  "bookTitlePtBr": "João",
+  "referenceLabel": "João 9:1-3",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "οὔτε οὗτος ἥμαρτεν οὔτε οἱ γονεῖς αὐτοῦ",
+  "transliterationPtBr": "oute houtos hēmarten oute hoi goneis autou",
+  "directTranslation": "Nem este pecou nem os seus pais",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Jesus respondeu: Nem ele pecou nem seus pais; mas foi assim para que se manifestem nele as obras de Deus."
+  },
+  "comparisonSummary": "O texto confronta diretamente a teologia retributiva que culpava pessoas com deficiência ou doença (ou suas famílias) por supostos pecados individuais.",
+  "historicalContext": "No judaísmo do Segundo Templo e no mundo antigo, havia debate se doenças congênitas decorriam de pecado parental (cf. Êx 20:5). O Evangelho de João rejeita explicitamente essa culpabilização.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["2CO/12/7"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hemarten",
+      "surfacePtBr": "pecou",
+      "originalScript": "ἥμαρτεν",
+      "transliteration": "hēmarten (aoristo de hamartanō)",
+      "language": "grego",
+      "literalMeaning": "errou o alvo, falhou moralmente",
+      "philologicalFacts": "Verbo usado para rejeitar a causalidade direta entre culpa moral e cegueira congênita.",
+      "scholarlyAnalysis": "Keener observa que a passagem desmonta a ideia popular de sofrimento como punição automática.",
+      "bibliography": [
+        { "sourceId": "keener-2003", "locator": "John 9:1-3" },
+        { "sourceId": "avalos-1999", "locator": "pp. 75-86" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "John 9:1-3" },
+    { "sourceId": "almeida-1911", "locator": "Jo 9:1-3" },
+    { "sourceId": "keener-2003", "locator": "John 9:1-3" }
+  ]
+}

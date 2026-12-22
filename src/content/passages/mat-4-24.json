@@ -1,0 +1,45 @@
+{
+  "id": "MAT/4/24",
+  "dossierSlugs": ["saude-mental-demonios-e-doencas"],
+  "bookTitlePtBr": "Mateus",
+  "referenceLabel": "Mateus 4:24",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "καὶ δαιμονιζομένους καὶ σεληνιαζομένους καὶ παραλυτικούς",
+  "transliterationPtBr": "kai daimonizomenous kai selēniazomenous kai paralytikous",
+  "directTranslation": "e pessoas consideradas possessas, pessoas afetadas por crises epilépticas (lit. 'alunadas') e paralíticos",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E traziam-lhe todos os que padeciam, acometidos de várias enfermidades e tormentos, os endemoninhados, os lunáticos, e os paralíticos, e ele os curava."
+  },
+  "comparisonSummary": "O termo grego 'selēniazomenous' (de 'selēnē', lua) designava condições hoje identificadas como epilepsia (crises atribuídas aos ciclos lunares na medicina antiga), não necessariamente possessão demoníaca.",
+  "historicalContext": "Na antiguidade mediterrânea, não havia separação clínica entre epilepsia, transtornos psiquiátricos e influências espirituais. Avalos destaca que o próprio autor de Mateus distingue as categorias médicas populares da época.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MRK/5/1-15"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "seleniazomenous",
+      "surfacePtBr": "crises epilépticas (lit. 'alunadas')",
+      "originalScript": "σεληνιαζομένους",
+      "transliteration": "selēniazomenous",
+      "language": "grego",
+      "literalMeaning": "afetados pela lua",
+      "philologicalFacts": "Particípio presente de σεληνιάζομαι, derivado de σελήνη (lua). Usado em Mateus 4:24 e 17:15 para descrever convulsões e quedas.",
+      "scholarlyAnalysis": "Léxicos como BDAG registram explicitamente 'epiléptico', demonstrando que traduções antigas ('lunáticos') preservam etiologia pré-científica.",
+      "glossarySlug": "seleniazomenous",
+      "bibliography": [
+        { "sourceId": "bdag-2000", "locator": "p. 919" },
+        { "sourceId": "avalos-1999", "locator": "pp. 61-74" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Matt 4:24" },
+    { "sourceId": "almeida-1911", "locator": "Mt 4:24" },
+    { "sourceId": "davies-allison-1988", "locator": "Matt 4:24" },
+    { "sourceId": "avalos-1999", "locator": "pp. 61-74" }
+  ]
+}

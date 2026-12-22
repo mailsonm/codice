@@ -1,18 +1,21 @@
 import { describe, expect, it } from 'vitest';
 import { buildSearchIndex } from '../src/domain/search.js';
-import { loadValidatedCorpus } from '../src/lib/content-loader.js';
+import { clearCorpusCache, loadValidatedCorpus } from '../src/lib/content-loader.js';
 
 describe('SEAM-08: real corpus validation gate', () => {
-  it('loads and validates the entire real corpus with Phase 1 Beta exact counts', () => {
+  it('loads and validates the entire real corpus with Phase 2 exact counts', () => {
+    clearCorpusCache();
     const corpus = loadValidatedCorpus();
 
-    expect(corpus.bibliography.length).toBeGreaterThanOrEqual(1);
-    expect(corpus.dossiers).toHaveLength(7);
-    expect(corpus.passages).toHaveLength(29);
-    expect(corpus.glossary).toHaveLength(20);
+    expect(corpus.dossiers).toHaveLength(9);
+    expect(corpus.passages).toHaveLength(37);
+    expect(corpus.glossary).toHaveLength(26);
+    expect(corpus.chapters).toHaveLength(1);
+    expect(corpus.chapters[0]?.verses).toHaveLength(25);
+    expect(corpus.bibliography.length).toBeGreaterThanOrEqual(51);
   });
 
-  it('builds a non-empty search index covering all dossiers, passages, and glossary entries', () => {
+  it('builds a search index covering all dossiers, passages, glossary entries, and chapters', () => {
     const corpus = loadValidatedCorpus();
     const index = buildSearchIndex(corpus);
 

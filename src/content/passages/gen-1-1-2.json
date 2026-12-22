@@ -1,0 +1,46 @@
+{
+  "id": "GEN/1/1-2",
+  "dossierSlugs": ["ciencia-criacao-e-cosmologia-antiga"],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 1:1-2",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ׃ וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ",
+  "transliterationPtBr": "bereshit bara Elohim et hashamayim ve'et ha'aretz; veha'aretz hayetah tohu wavohu",
+  "directTranslation": "Quando Deus começou a criar os céus e a terra — e a terra era desolação vazia e inóspita",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "No princípio criou Deus os céus e a terra. E a terra era sem forma e vazia."
+  },
+  "comparisonSummary": "A tradução clássica favorece a leitura filosófica posterior de criação a partir do nada (creatio ex nihilo), enquanto a sintaxe hebraica admite oração temporal inicial ('quando Deus começou a criar') sobre um estado caótico pré-ordenado ('tohu wavohu').",
+  "historicalContext": "Na cosmologia do Antigo Oriente Próximo (ex.: Enuma Elish), criar significa primordialmente organizar funções, separar águas e estabelecer um santuário cósmico habitável, não descrever física ou astrofísica moderna.",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Hebraístas dividem-se entre ler 'bereshit' como oração temporal dependente (Rashi, Alter, NJPS) ou como declaração absoluta inicial (interpretação tradicional).",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["JOB/38/4-7"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "tohu-wabohu",
+      "surfacePtBr": "desolação vazia e inóspita",
+      "originalScript": "תֹהוּ וָבֹהוּ",
+      "transliteration": "tohu wavohu",
+      "language": "hebraico",
+      "literalMeaning": "deserto caótico, improdutivo e inóspito",
+      "philologicalFacts": "O par rimado aparece também em Jeremias 4:23 descrevendo uma terra devastada e sem ordem habitável.",
+      "scholarlyAnalysis": "Walton e Alter mostram que o termo não descreve 'vácuo material' ou matéria amorfa grega, mas ausência de ordem funcional e vida humana.",
+      "glossarySlug": "tohu-wabohu",
+      "bibliography": [
+        { "sourceId": "walton-2009", "locator": "pp. 47-53" },
+        { "sourceId": "alter-1996", "locator": "Gen 1:1-2" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 1:1-2" },
+    { "sourceId": "almeida-1911", "locator": "Gn 1:1-2" },
+    { "sourceId": "smith-2010", "locator": "pp. 41-68" },
+    { "sourceId": "walton-2009", "locator": "pp. 44-60" }
+  ]
+}

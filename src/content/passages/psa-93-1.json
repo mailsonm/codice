@@ -1,0 +1,44 @@
+{
+  "id": "PSA/93/1",
+  "dossierSlugs": ["ciencia-criacao-e-cosmologia-antiga"],
+  "bookTitlePtBr": "Salmos",
+  "referenceLabel": "Salmos 93:1",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "אַף־תִּכּוֹן תֵּבֵל בַּל־תִּמּוֹט",
+  "transliterationPtBr": "af-tikkon tevel bal-timmot",
+  "directTranslation": "Sim, está firme o mundo habitado; ele não será abalado",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "O mundo também está firmado, e não poderá vacilar."
+  },
+  "comparisonSummary": "Usado no século XVII contra Galileu como prova de imobilidade física da Terra, o hino litúrgico usa 'tevel' (mundo habitável/ordem moral) e metáfora de estabilidade cósmica contra o caos.",
+  "historicalContext": "O Salmo 93 é um salmo de entronização real que celebra a estabilidade do governo divino frente às águas caóticas, ecoando poesia cananeia sem qualquer pretensão de mecânica celeste.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["JOS/10/12-13"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "tevel",
+      "surfacePtBr": "mundo habitado",
+      "originalScript": "תֵּבֵל",
+      "transliteration": "tevel",
+      "language": "hebraico",
+      "literalMeaning": "terra habitada, ordem mundial",
+      "philologicalFacts": "Substantivo poético feminino usado 36 vezes na Bíblia Hebraica, frequentemente em paralelo com 'eretz' (terra).",
+      "scholarlyAnalysis": "O verbo 'bal-timmot' (não vacilará) é igualmente aplicado a justos (Sl 15:5) e a Sião (Sl 46:5), provando sentido metafórico de firmeza moral e política.",
+      "glossarySlug": "tevel",
+      "bibliography": [
+        { "sourceId": "bdb-1906", "locator": "p. 385" },
+        { "sourceId": "walton-2009", "locator": "pp. 76-82" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ps 93:1" },
+    { "sourceId": "almeida-1911", "locator": "Sl 93:1" },
+    { "sourceId": "walton-2009", "locator": "pp. 76-82" }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "skolops",
+  "term": "Skolops",
+  "originalScript": "σκόλοψ",
+  "transliteration": "skolops",
+  "language": "grego",
+  "traditionalRendering": "espinho na carne",
+  "directSense": "estaca ou farpa afiada simbolizando aflição crônica persistente",
+  "philologicalFacts": "Hápax legomenon no Novo Testamento (2 Coríntios 12:7).",
+  "misconceptionHistory": "Frequentemente reduzido a 'tentações morais' ou culpabilização por 'falta de fé', apesar de Paulo usar o termo para afirmar fragilidade humana real.",
+  "consensusLevel": "debate-ativo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["2CO/12/7"],
+  "bibliography": [
+    { "sourceId": "thrall-2000", "locator": "pp. 809-818" },
+    { "sourceId": "bdag-2000", "locator": "p. 930" }
+  ]
+}

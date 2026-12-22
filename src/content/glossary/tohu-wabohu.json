@@ -1,0 +1,19 @@
+{
+  "slug": "tohu-wabohu",
+  "term": "Tohu wabohu",
+  "originalScript": "תֹהוּ וָבֹהוּ",
+  "transliteration": "tohu wavohu",
+  "language": "hebraico",
+  "traditionalRendering": "sem forma e vazia",
+  "directSense": "desolação caótica e improdutiva antes da ordenação divina",
+  "philologicalFacts": "Expressão aliterativa atestada em Gênesis 1:2 e Jeremias 4:23.",
+  "misconceptionHistory": "Leituras posteriores projetaram filosofia grega de matéria amorfa sobre um idioma que descrevia um ambiente inabitável e desordenado.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["GEN/1/1-2"],
+  "bibliography": [
+    { "sourceId": "walton-2009", "locator": "pp. 47-53" },
+    { "sourceId": "alter-1996", "locator": "Gen 1:2" }
+  ]
+}

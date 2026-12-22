@@ -1,0 +1,19 @@
+{
+  "slug": "tevel",
+  "term": "Tevel",
+  "originalScript": "תֵּבֵל",
+  "transliteration": "tevel",
+  "language": "hebraico",
+  "traditionalRendering": "mundo (imóvel)",
+  "directSense": "mundo habitado ou ordem humana/cósmica estável",
+  "philologicalFacts": "Termo poético frequente nos Salmos (ex.: Sl 93:1) paralelo a 'eretz'.",
+  "misconceptionHistory": "No julgamento de Galileu e em leituras geocêntricas, a metáfora litúrgica de firmeza foi lida como lei astronômica literal.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["PSA/93/1"],
+  "bibliography": [
+    { "sourceId": "bdb-1906", "locator": "p. 385" },
+    { "sourceId": "walton-2009", "locator": "pp. 76-82" }
+  ]
+}

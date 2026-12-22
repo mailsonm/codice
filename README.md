@@ -20,10 +20,8 @@ O **Códice** (*Bíblia direto do Hebraico, Aramaico e Grego*) é uma plataforma
 
 ---
 
-## Escopo Editorial da Fase 1
-Entrega incremental a partir de uma fatia vertical inicial (1–2 dossiês) até completar a grade do Beta Público:
-
-- **7 Dossiês Temáticos (29 Passagens Críticas indexadas canonicamente em USFM 3.0 `livro/capítulo/versículo`):**
+## Escopo Editorial Atual (Fase 1 + Fase 2)
+- **9 Dossiês Temáticos (37 Passagens Críticas indexadas canonicamente em USFM 3.0 `livro/capítulo/versículo`):**
   1. Sexualidade e Relações Homoafetivas (`1CO/6/9`, `GEN/19/1-11`, `EZK/16/49`, `LEV/18/22`, `ROM/1/26-27`)
   2. Raça, Etnia e Racismo (`GEN/9/25`, `NUM/12/1-15`, `SNG/1/5`, `GAL/3/28`)
   3. Gênero e Papel da Mulher (`GEN/2/18`, `ROM/16/7`, `ROM/16/1`, `1TI/2/11-12`)
@@ -31,7 +29,11 @@ Entrega incremental a partir de uma fatia vertical inicial (1–2 dossiês) até
   5. Escravidão, Poder e Submissão (`EXO/21/2-11`, `PHM/1/15-16`, `EPH/6/5-9`, `ROM/13/1-7`)
   6. Violência, Guerra e Retaliação (`EXO/21/24`, `JOS/6/17-21`, `PSA/137/9`, `MAT/10/34`)
   7. Dinheiro, Dízimo e Prosperidade (`MAL/3/10`, `1TI/6/10`, `MAT/19/24`, `JHN/10/10`)
-- **20 Verbetes no Dicionário de Equívocos**, indexados por slug lexical e interligados às passagens críticas.
+  8. Ciência, Criação e Cosmologia Antiga (`GEN/1/1-2`, `JOS/10/12-13`, `PSA/93/1`, `JOB/38/4-7`)
+  9. Saúde Mental, Demônios e Doenças (`MAT/4/24`, `MRK/5/1-15`, `JHN/9/1-3`, `2CO/12/7`)
+- **26 Verbetes no Dicionário de Equívocos**, indexados por slug lexical e interligados às passagens críticas.
+- **Leitura Contínua (`/leitura/`):** estreia com a **Carta a Filemom completa (`PHM 1:1–25`)** ligada ao estudo crítico `PHM/1/15-16`.
+- **Busca Avançada & Governança:** filtros por tipo, idioma e nível de consenso em `/busca/`, `CONTRIBUTING.md`, templates de Issues/PRs e schema `reviewers` obrigatório para o selo `scholar-reviewed`.
 
 ---
 

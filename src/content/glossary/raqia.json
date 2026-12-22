@@ -1,0 +1,19 @@
+{
+  "slug": "raqia",
+  "term": "Raqia",
+  "originalScript": "רָקִיעַ",
+  "transliteration": "raqia",
+  "language": "hebraico",
+  "traditionalRendering": "firmamento / expansão",
+  "directSense": "abóbada ou superfície estendida segundo a cosmologia antiga",
+  "philologicalFacts": "Relacionado ao verbo רקע (bater/estender metal), traduzido por stereōma na Septuaginta e firmamentum na Vulgata.",
+  "misconceptionHistory": "Tentativas concordistas modernas suavizam 'firmamento' para 'atmosfera' para encaixar o texto antigo na física contemporânea.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["JOB/38/4-7"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "רָקִיעַ" },
+    { "sourceId": "walton-2009", "locator": "pp. 76-82" }
+  ]
+}

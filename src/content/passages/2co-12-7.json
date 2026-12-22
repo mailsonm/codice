@@ -1,0 +1,45 @@
+{
+  "id": "2CO/12/7",
+  "dossierSlugs": ["saude-mental-demonios-e-doencas"],
+  "bookTitlePtBr": "2 Coríntios",
+  "referenceLabel": "2 Coríntios 12:7",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ἐδόθη μοι σκόλοψ τῇ σαρκί, ἄγγελος σατανᾶ",
+  "transliterationPtBr": "edothē moi skolops tē sarki, angelos satana",
+  "directTranslation": "foi-me dada uma farpa na carne, um mensageiro adversário",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E, para que não me exaltasse pela excelência das revelações, foi-me dado um espinho na carne, a saber, um mensageiro de Satanás."
+  },
+  "comparisonSummary": "O termo 'skolops' (estaca/farpa afiada) aponta para uma condição crônica dolorosa (doença física, ocular ou neurológica) ou oposição persistente — nunca para 'falta de fé' ou culpa moral.",
+  "historicalContext": "Em 2 Coríntios, Paulo responde a rivais que exaltavam força e retórica triunfalista, assumindo abertamente sua própria fragilidade física e psicológica sem promessa de cura imediata.",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Comentaristas debatem se o 'espinho/farpa' era uma doença crônica (oftalmia, epilepsia, malária ou dor neurológica) ou um adversário humano persistente.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["JHN/9/1-3"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "skolops",
+      "surfacePtBr": "farpa na carne",
+      "originalScript": "σκόλοψ τῇ σαρκί",
+      "transliteration": "skolops tē sarki",
+      "language": "grego",
+      "literalMeaning": "estaca pontiaguda ou farpa na carne",
+      "philologicalFacts": "Hápax no Novo Testamento; na Septuaginta aparece para espinhos e estacas (Nm 33:55; Ez 28:24).",
+      "scholarlyAnalysis": "Thrall revisa as principais hipóteses médicas e retóricas, destacando que o ponto teológico de Paulo é a aceitação da limitação humana.",
+      "glossarySlug": "skolops",
+      "bibliography": [
+        { "sourceId": "thrall-2000", "locator": "pp. 809-818" },
+        { "sourceId": "bdag-2000", "locator": "p. 930" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "2 Cor 12:7" },
+    { "sourceId": "almeida-1911", "locator": "2Co 12:7" },
+    { "sourceId": "thrall-2000", "locator": "pp. 809-818" }
+  ]
+}
