@@ -1,0 +1,208 @@
+{
+  "slug": "phm-1",
+  "book": "PHM",
+  "chapter": 1,
+  "bookTitlePtBr": "Filemom",
+  "title": "Carta a Filemom (Completa)",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "intro": "Primeira leitura contínua completa do Códice (25 versículos). Na carta a Filemom, Paulo intercede por Onésimo — um escravo — usando retórica de parentesco e reciprocidade para subverter a relação senhor-escravo dentro da comunidade cristã.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "Παῦλος δέσμιος Χριστοῦ Ἰησοῦ καὶ Τιμόθεος ὁ ἀδελφὸς Φιλήμονι τῷ ἀγαπητῷ καὶ συνεργῷ ἡμῶν",
+      "transliterationPtBr": "Paulos desmios Christou Iēsou kai Timotheos ho adelphos Philēmoni tō agapētō kai synergō hēmōn",
+      "directTranslation": "Paulo, prisioneiro de Cristo Jesus, e Timóteo, o irmão, a Filemom, nosso amado e colaborador,",
+      "traditionalText": "Paulo, prisioneiro de Jesus Cristo, e o irmão Timóteo, ao amado Filemom, nosso cooperador,"
+    },
+    {
+      "number": 2,
+      "originalText": "καὶ Ἀπφίᾳ τῇ ἀδελφῇ καὶ Ἀρχίππῳ τῷ συστρατιώτῃ ἡμῶν καὶ τῇ κατʼ οἶκόν σου ἐκκλησίᾳ·",
+      "transliterationPtBr": "kai Apphia tē adelphē kai Archippō tō systratiōtē hēmōn kai tē kat' oikon sou ekklēsia;",
+      "directTranslation": "e a Áfia, a irmã, e a Arquipo, nosso companheiro de luta, e à assembleia que se reúne na tua casa:",
+      "traditionalText": "E à nossa amada Áfia, e a Arquipo, nosso camarada, e à igreja que está em tua casa:"
+    },
+    {
+      "number": 3,
+      "originalText": "χάρις ὑμῖν καὶ εἰρήνη ἀπὸ θεοῦ πατρὸς ἡμῶν καὶ κυρίου Ἰησοῦ Χριστοῦ.",
+      "transliterationPtBr": "charis hymin kai eirēnē apo theou patros hēmōn kai kyriou Iēsou Christou.",
+      "directTranslation": "graça e paz a vocês da parte de Deus, nosso Pai, e do Senhor Jesus Cristo.",
+      "traditionalText": "Graça a vós e paz da parte de Deus nosso Pai, e do Senhor Jesus Cristo."
+    },
+    {
+      "number": 4,
+      "originalText": "Εὐχαριστῶ τῷ θεῷ μου πάντοτε μνείαν σου ποιούμενος ἐπὶ τῶν προσευχῶν μου,",
+      "transliterationPtBr": "Eucharistō tō theō mou pantote mneian sou poioumenos epi tōn proseuchōn mou,",
+      "directTranslation": "Agradeço sempre ao meu Deus ao fazer menção de ti em minhas orações,",
+      "traditionalText": "Graças dou ao meu Deus, lembrando-me sempre de ti nas minhas orações,"
+    },
+    {
+      "number": 5,
+      "originalText": "ἀκούων σου τὴν ἀγάπην καὶ τὴν πίστιν ἣν ἔχεις πρὸς τὸν κύριον Ἰησοῦν καὶ εἰς πάντας τοὺς ἁγίους,",
+      "transliterationPtBr": "akouōn sou tēn agapēn kai tēn pistin hēn echeis pros ton kyrion Iēsoun kai eis pantas tous hagious,",
+      "directTranslation": "ao ouvir falar do teu amor e da fidelidade que tens para com o Senhor Jesus e para com todos os santos,",
+      "traditionalText": "Ouvindo do teu amor e da fé que tens para com o Senhor Jesus Cristo, e para com todos os santos;"
+    },
+    {
+      "number": 6,
+      "originalText": "ὅπως ἡ κοινωνία τῆς πίστεώς σου ἐνεργὴς γένηται ἐν ἐπιγνώσει παντὸς ἀγαθοῦ τοῦ ἐν ἡμῖν εἰς Χριστόν.",
+      "transliterationPtBr": "hopōs hē koinōnia tēs pisteōs sou energēs genētai en epignōsei pantos agathou tou en hēmin eis Christon.",
+      "directTranslation": "para que a comunhão da tua fé se torne atuante no pleno reconhecimento de todo o bem que há entre nós em direção a Cristo.",
+      "traditionalText": "Para que a comunicação da tua fé seja eficaz no conhecimento de todo o bem que em vós há por Cristo Jesus."
+    },
+    {
+      "number": 7,
+      "originalText": "χαρὰν γὰρ πολλὴν ἔσχον καὶ παράκλησιν ἐπὶ τῇ ἀγάπῃ σου, ὅτι τὰ σπλάγχνα τῶν ἁγίων ἀναπέπαυται διὰ σοῦ, ἀδελφέ.",
+      "transliterationPtBr": "charan gar pollēn eschon kai paraklēsin epi tē agapē sou, hoti ta splanchna tōn hagion anapepautai dia sou, adelphe.",
+      "directTranslation": "Pois tive grande alegria e consolo com o teu amor, porque as entranhas dos santos foram aliviadas por meio de ti, irmão.",
+      "traditionalText": "Tive grande gozo e consolação do teu amor, porque por ti, ó irmão, as entranhas dos santos foram recreadas."
+    },
+    {
+      "number": 8,
+      "originalText": "Διὸ πολλὴν ἐν Χριστῷ παρρησίαν ἔχων ἐπιτάσσειν σοι τὸ ἀνῆκον,",
+      "transliterationPtBr": "Dio pollēn en Christō parrhēsian echōn epitassein soi to anēkon,",
+      "directTranslation": "Por isso, embora eu tenha muita franqueza em Cristo para te ordenar o que convém,",
+      "traditionalText": "Pelo que, ainda que tenha em Cristo grande confiança para te mandar o que te convém,"
+    },
+    {
+      "number": 9,
+      "originalText": "διὰ τὴν ἀγάπην μᾶλλον παρακαλῶ, τοιοῦτος ὢν ὡς Παῦλος πρεσβύτης νυνὶ δὲ καὶ δέσμιος Χριστοῦ Ἰησοῦ·",
+      "transliterationPtBr": "dia tēn agapēn mallon parakalō, toioutos ōn hōs Paulos presbytēs nyni de kai desmios Christou Iēsou;",
+      "directTranslation": "pelo amor prefiro apelar — sendo eu quem sou, Paulo, um ancião e agora também prisioneiro de Cristo Jesus.",
+      "traditionalText": "Todavia peço-te antes por caridade, sendo eu tal como sou, Paulo o velho, e também agora prisioneiro de Jesus Cristo."
+    },
+    {
+      "number": 10,
+      "originalText": "παρακαλῶ σε περὶ τοῦ ἐμοῦ τέκνου, ὃν ἐγέννησα ἐν τοῖς δεσμοῖς, Ὀνήσιμον,",
+      "transliterationPtBr": "parakalō se peri tou emou teknou, hon egennēsa en tois desmois, Onēsimon,",
+      "directTranslation": "Apelo a ti em favor do meu filho, que gerei nas correntes, Onésimo,",
+      "traditionalText": "Peço-te por meu filho Onésimo, que gerei nas minhas prisões;"
+    },
+    {
+      "number": 11,
+      "originalText": "τόν ποτέ σοι ἄχρηστον νυνὶ δὲ καὶ σοὶ καὶ ἐμοὶ εὔχρηστον,",
+      "transliterationPtBr": "ton pote soi achrēston nyni de kai soi kai emoi euchrēston,",
+      "directTranslation": "que outrora te foi inútil, mas agora é realmente útil para ti e para mim.",
+      "traditionalText": "O qual noutro tempo te foi inútil, mas agora a ti e a mim muito útil; eu to tornei a enviar."
+    },
+    {
+      "number": 12,
+      "originalText": "ὃν ἀνέπεμψά σοι, αὐτόν, τοῦτʼ ἔστιν τὰ ἐμὰ σπλάγχνα·",
+      "transliterationPtBr": "hon anepempsa soi, auton, tout' estin ta ema splanchna;",
+      "directTranslation": "Eu o envio de volta a ti — ele mesmo, isto é, as minhas próprias entranhas.",
+      "traditionalText": "E tu torna a recebê-lo como às minhas próprias entranhas."
+    },
+    {
+      "number": 13,
+      "originalText": "ὃν ἐγὼ ἐβουλόμην πρὸς ἐμαυτὸν κατέχειν, ἵνα ὑπὲρ σοῦ μοι διακονῇ ἐν τοῖς δεσμοῖς τοῦ εὐαγγελίου,",
+      "transliterationPtBr": "hon egō eboulomēn pros emauton katechein, hina hyper sou moi diakonē en tois desmois tou euangeliou,",
+      "directTranslation": "Eu bem desejava mantê-lo comigo, para que em teu lugar me servisse nas correntes do evangelho,",
+      "traditionalText": "Eu bem o quisera conservar comigo, para que por ti me servisse nas prisões do evangelho;"
+    },
+    {
+      "number": 14,
+      "originalText": "χωρὶς δὲ τῆς σῆς γνώμης οὐδὲν ἠθέλησα ποιῆσαι, ἵνα μὴ ὡς κατὰ ἀνάγκην τὸ ἀγαθόν σου ᾖ ἀλλὰ κατὰ ἑκούσιον.",
+      "transliterationPtBr": "chōris de tēs sēs gnōmēs ouden ēthelēsa poiēsai, hina mē hōs kata anankēn to agathon sou ē alla kata hekousion.",
+      "directTranslation": "mas sem o teu consentimento nada quis fazer, para que o teu bem não seja por obrigação, mas de livre vontade.",
+      "traditionalText": "Mas nada quis fazer sem o teu parecer, para que o teu benefício não fosse como por força, mas voluntário."
+    },
+    {
+      "number": 15,
+      "originalText": "τάχα γὰρ διὰ τοῦτο ἐχωρίσθη πρὸς ὥραν ἵνα αἰώνιον αὐτὸν ἀπέχῃς,",
+      "transliterationPtBr": "tacha gar dia touto echōristhē pros hōran hina aiōnion auton apechēs,",
+      "directTranslation": "Pois talvez por isso ele se separou por um tempo, para que o recebas de volta definitivamente,",
+      "traditionalText": "Porque bem pode ser que ele se tenha apartado de ti por algum tempo, para que o retivesses para sempre,",
+      "criticalStudyId": "PHM/1/15-16"
+    },
+    {
+      "number": 16,
+      "originalText": "οὐκέτι ὡς δοῦλον ἀλλʼ ὑπὲρ δοῦλον, ἀδελφὸν ἀγαπητόν, μάλιστα ἐμοί, πόσῳ δὲ μᾶλλον σοὶ καὶ ἐν σαρκὶ καὶ ἐν κυρίῳ.",
+      "transliterationPtBr": "ouketi hōs doulon all' hyper doulon, adelphon agapēton, malista emoi, posō de mallon soi kai en sarki kai en kyriō.",
+      "directTranslation": "não mais como escravo, mas acima de escravo, irmão amado — sobretudo para mim, e muito mais para ti, tanto na carne quanto no Senhor.",
+      "traditionalText": "Não já como servo, antes, muito mais do que servo, como irmão amado, particularmente de mim, e quanto mais de ti, assim na carne como no Senhor.",
+      "criticalStudyId": "PHM/1/15-16"
+    },
+    {
+      "number": 17,
+      "originalText": "εἰ οὖν με ἔχεις κοινωνόν, προσλαβοῦ αὐτὸν ὡς ἐμέ.",
+      "transliterationPtBr": "ei oun me echeis koinōnon, proslabou auton hōs eme.",
+      "directTranslation": "Portanto, se me consideras companheiro, acolhe-o como a mim mesmo.",
+      "traditionalText": "Assim pois, se me tens por companheiro, recebe-o como a mim mesmo."
+    },
+    {
+      "number": 18,
+      "originalText": "εἰ δέ τι ἠδίκησέν σε ἢ ὀφείλει, τοῦτο ἐμοὶ ἐλλόγα.",
+      "transliterationPtBr": "ei de ti ēdikēsen se ē opheilei, touto emoi elloga.",
+      "directTranslation": "E se ele te prejudicou em algo ou te deve alguma coisa, lança isso na minha conta.",
+      "traditionalText": "E, se te fez algum dano, ou te deve alguma coisa, põe isso na minha conta."
+    },
+    {
+      "number": 19,
+      "originalText": "ἐγὼ Παῦλος ἔγραψα τῇ ἐμῇ χειρί, ἐγὼ ἀποτίσω· ἵνα μὴ λέγω σοι ὅτι καὶ σεαυτόν μοι προσοφείλεις.",
+      "transliterationPtBr": "egō Paulos egrapsa tē emē cheiri, egō apotisō; hina mē legō soi hoti kai seauton moi prosopheileis.",
+      "directTranslation": "Eu, Paulo, escrevi com a minha própria mão: eu pagarei — para não te dizer que tu me deves até a ti mesmo.",
+      "traditionalText": "Eu, Paulo, de minha própria mão o escrevi; eu o pagarei; para te não dizer que ainda mesmo a ti próprio a mim te deves."
+    },
+    {
+      "number": 20,
+      "originalText": "ναί, ἀδελφέ, ἐγώ σου ὀναίμην ἐν κυρίῳ· ἀνάπαυσόν μου τὰ σπλάγχνα ἐν Χριστῷ.",
+      "transliterationPtBr": "nai, adelphe, egō sou onaimēn en kyriō; anapauson mou ta splanchna en Christō.",
+      "directTranslation": "Sim, irmão, que eu tenha proveito de ti no Senhor; alivia as minhas entranhas em Cristo.",
+      "traditionalText": "Sim, irmão, eu me regozijarei de ti no Senhor; recreia as minhas entranhas no Senhor."
+    },
+    {
+      "number": 21,
+      "originalText": "Πεποιθὼς τῇ ὑπακοῇ σου ἔγραψά σοι, εἰδὼς ὅτι καὶ ὑπὲρ ἃ λέγω ποιήσεις.",
+      "transliterationPtBr": "Pepoithōs tē hypakoē sou egrapsa soi, eidōs hoti kai hyper ha legō poiēseis.",
+      "directTranslation": "Confiando na tua disposição em ouvir, escrevi-te, sabendo que farás ainda mais do que eu digo.",
+      "traditionalText": "Escrevi-te confiado na tua obediência, sabendo que ainda farás mais do que digo."
+    },
+    {
+      "number": 22,
+      "originalText": "ἅμα δὲ καὶ ἑτοίμαζέ μοι ξενίαν, ἐλπίζω γὰρ ὅτι διὰ τῶν προσευχῶν ὑμῶν χαρισθήσομαι ὑμῖν.",
+      "transliterationPtBr": "hama de kai hetoimaze moi xenian, elpizō gar hoti dia tōn proseuchōn hymōn charisthēsomai hymin.",
+      "directTranslation": "Ao mesmo tempo, prepara-me hospedagem, pois espero que, pelas orações de vocês, eu lhes seja restituído.",
+      "traditionalText": "E juntamente prepara-me também pousada, porque espero que pelas vossas orações vos hei de ser concedido."
+    },
+    {
+      "number": 23,
+      "originalText": "Ἀσπάζεταί σε Ἐπαφρᾶς ὁ συναιχμάλωτός μου ἐν Χριστῷ Ἰησοῦ,",
+      "transliterationPtBr": "Aspazetai se Epaphras ho synaichmalōtos mou en Christō Iēsou,",
+      "directTranslation": "Saúda-te Epafras, meu companheiro de cativeiro em Cristo Jesus,",
+      "traditionalText": "Saúdam-te Epafras, meu companheiro de prisão em Cristo Jesus,"
+    },
+    {
+      "number": 24,
+      "originalText": "Μᾶρκος, Ἀρίσταρχος, Δημᾶς, Λουκᾶς, οἱ συνεργοί μου.",
+      "transliterationPtBr": "Markos, Aristarchos, Dēmas, Loukas, hoi synergoi mou.",
+      "directTranslation": "Marcos, Aristarco, Demas e Lucas, meus colaboradores.",
+      "traditionalText": "Marcos, Aristarco, Demas e Lucas, meus cooperadores."
+    },
+    {
+      "number": 25,
+      "originalText": "Ἡ χάρις τοῦ κυρίου Ἰησοῦ Χριστοῦ μετὰ τοῦ πνεύματος ὑμῶν.",
+      "transliterationPtBr": "Hē charis tou kyriou Iēsou Christou meta tou pneumatos hymōn.",
+      "directTranslation": "A graça do Senhor Jesus Cristo esteja com o espírito de vocês.",
+      "traditionalText": "A graça de nosso Senhor Jesus Cristo seja com o vosso espírito. Amém."
+    }
+  ],
+  "bibliography": [
+    {
+      "sourceId": "sr-gnt-2023",
+      "locator": "Phlm 1:1-25"
+    },
+    {
+      "sourceId": "almeida-1911",
+      "locator": "Phlm 1:1-25"
+    },
+    {
+      "sourceId": "barth-blanke-2000",
+      "locator": "Philemon 1:1-25"
+    },
+    {
+      "sourceId": "glancy-2002",
+      "locator": "pp. 89-95"
+    }
+  ]
+}

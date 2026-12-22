@@ -1,0 +1,75 @@
+import { describe, expect, it } from 'vitest';
+import { validateCorpusIntegrity } from '../src/domain/integrity.js';
+import { ChapterSchema } from '../src/domain/schemas.js';
+
+function makeValidChapter() {
+  return {
+    slug: 'phm-1',
+    book: 'PHM',
+    chapter: 1,
+    bookTitlePtBr: 'Filemom',
+    title: 'Carta a Filemom (Completa)',
+    language: 'grego' as const,
+    sourceEdition: 'SR GNT' as const,
+    intro: 'Carta breve em que Paulo intercede pelo escravo Onésimo junto a Filemom.',
+    traditionalEdition: 'Almeida Clássica (1911)' as const,
+    verses: [
+      {
+        number: 1,
+        originalText: 'Παῦλος δέσμιος Χριστοῦ Ἰησοῦ',
+        transliterationPtBr: 'Paulos desmios Christou Iēsou',
+        directTranslation: 'Paulo, prisioneiro de Cristo Jesus.',
+        traditionalText: 'Paulo, prisioneiro de Jesus Cristo.',
+      },
+      {
+        number: 2,
+        originalText: 'καὶ Ἀπφίᾳ τῇ ἀδελφῇ',
+        transliterationPtBr: 'kai Apphia tē adelphē',
+        directTranslation: 'e a Áfia, a irmã.',
+        traditionalText: 'e à nossa amada Áfia.',
+        criticalStudyId: 'PHM/1/15-16',
+      },
+    ],
+    bibliography: [{ sourceId: 'sr-gnt-2023', locator: 'Phlm 1:1-2' }],
+  };
+}
+
+describe('ChapterSchema & continuous reading integrity', () => {
+  it('accepts a valid sequential chapter', () => {
+    expect(ChapterSchema.parse(makeValidChapter()).verses).toHaveLength(2);
+  });
+
+  it('rejects non-sequential verse numbering', () => {
+    const gap = makeValidChapter();
+    gap.verses[1]!.number = 3;
+    expect(() => ChapterSchema.parse(gap)).toThrow(/sequential verse/i);
+  });
+
+  it('rejects incompatible language and sourceEdition pairing', () => {
+    const bad = makeValidChapter();
+    // @ts-expect-error testing runtime rejection
+    bad.sourceEdition = 'WLC/OSHB';
+    expect(() => ChapterSchema.parse(bad)).toThrow(/SR GNT/);
+  });
+
+  it('rejects unknown criticalStudyId in validateCorpusIntegrity', () => {
+    const chapter = ChapterSchema.parse(makeValidChapter());
+    expect(() =>
+      validateCorpusIntegrity({
+        bibliography: [
+          {
+            id: 'sr-gnt-2023',
+            authors: ['Alan Bunning'],
+            title: 'Statistical Restoration GNT',
+            year: 2023,
+            type: 'primary-edition',
+          },
+        ],
+        dossiers: [],
+        passages: [],
+        glossary: [],
+        chapters: [chapter],
+      }),
+    ).toThrow(/unknown criticalStudyId/);
+  });
+});

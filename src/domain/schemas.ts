@@ -207,6 +207,58 @@ export const GlossaryEntrySchema = z
     }
   });
 
+export const ChapterVerseSchema = z.object({
+  number: z.number().int().min(1),
+  originalText: safePlainText(1),
+  transliterationPtBr: safePlainText(1),
+  directTranslation: safePlainText(1),
+  traditionalText: safePlainText(1),
+  criticalStudyId: CanonicalIdSchema.optional(),
+});
+
+export const ChapterSchema = z
+  .object({
+    slug: SlugSchema,
+    book: z.string().regex(/^[1-3]?[A-Z]{2,3}$/),
+    chapter: z.number().int().min(1),
+    bookTitlePtBr: safePlainText(1),
+    title: safePlainText(2),
+    language: LanguageSchema,
+    sourceEdition: z.enum(['WLC/OSHB', 'SR GNT']),
+    intro: safePlainText(10),
+    traditionalEdition: z.literal('Almeida Clássica (1911)'),
+    verses: z.array(ChapterVerseSchema).min(1),
+    bibliography: z.array(BibliographyRefSchema).min(1),
+  })
+  .superRefine((chapter, ctx) => {
+    if (chapter.language === 'grego' && chapter.sourceEdition !== 'SR GNT') {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['sourceEdition'],
+        message: 'Greek chapters must use sourceEdition "SR GNT".',
+      });
+    }
+    if (
+      (chapter.language === 'hebraico' || chapter.language === 'aramaico') &&
+      chapter.sourceEdition !== 'WLC/OSHB'
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ['sourceEdition'],
+        message: 'Hebrew/Aramaic chapters must use sourceEdition "WLC/OSHB".',
+      });
+    }
+    chapter.verses.forEach((verse, idx) => {
+      if (verse.number !== idx + 1) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: ['verses', idx, 'number'],
+          message: `Expected sequential verse number ${idx + 1}, got ${verse.number}.`,
+        });
+      }
+    });
+  });
+
 export type BibliographySource = z.infer<typeof BibliographySourceSchema>;
 export type BibliographyRef = z.infer<typeof BibliographyRefSchema>;
 export type CriticalCitation = z.infer<typeof CriticalCitationSchema>;
@@ -217,3 +269,5 @@ export type ConsensusLevel = z.infer<typeof ConsensusLevelSchema>;
 export type Passage = z.infer<typeof PassageSchema>;
 export type Dossier = z.infer<typeof DossierSchema>;
 export type GlossaryEntry = z.infer<typeof GlossaryEntrySchema>;
+export type ChapterVerse = z.infer<typeof ChapterVerseSchema>;
+export type Chapter = z.infer<typeof ChapterSchema>;

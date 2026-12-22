@@ -17,7 +17,10 @@ describe('SEAM-08: real corpus validation gate', () => {
     const index = buildSearchIndex(corpus);
 
     const expectedCount =
-      corpus.dossiers.length + corpus.passages.length + corpus.glossary.length;
+      corpus.dossiers.length +
+      corpus.passages.length +
+      corpus.glossary.length +
+      corpus.chapters.length;
     expect(index).toHaveLength(expectedCount);
   });
 });

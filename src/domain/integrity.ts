@@ -1,6 +1,7 @@
 import type {
   BibliographyRef,
   BibliographySource,
+  Chapter,
   Dossier,
   GlossaryEntry,
   Passage,
@@ -11,6 +12,7 @@ export interface CorpusInput {
   dossiers: Dossier[];
   passages: Passage[];
   glossary: GlossaryEntry[];
+  chapters?: Chapter[];
 }
 
 function indexUnique<T>(
@@ -228,6 +230,30 @@ export function validateCorpusIntegrity(corpus: CorpusInput): void {
       errors.push(
         `Glossary "${entry.slug}" has editorialStatus "scholar-reviewed" but lists no reviewers.`,
       );
+    }
+  }
+
+  if (corpus.chapters) {
+    indexUnique(corpus.chapters, (c) => c.slug, 'chapter', errors);
+    for (const chapter of corpus.chapters) {
+      checkBibliographyRefs(
+        chapter.bibliography,
+        sourceMap,
+        `Chapter "${chapter.slug}"`,
+        errors,
+      );
+      chapter.verses.forEach((verse, idx) => {
+        if (verse.number !== idx + 1) {
+          errors.push(
+            `Chapter "${chapter.slug}" expected sequential verse ${idx + 1}, got ${verse.number}.`,
+          );
+        }
+        if (verse.criticalStudyId && !passageMap.has(verse.criticalStudyId)) {
+          errors.push(
+            `Chapter "${chapter.slug}" verse ${verse.number} references unknown criticalStudyId "${verse.criticalStudyId}".`,
+          );
+        }
+      });
     }
   }
 

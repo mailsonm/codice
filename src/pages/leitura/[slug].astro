@@ -1,0 +1,116 @@
+---
+import { getPassagePath, withBase } from '../../domain/url';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { loadValidatedCorpus } from '../../lib/content-loader';
+import { formatBibliographyRef, getLanguageMeta } from '../../lib/presentation';
+
+export function getStaticPaths() {
+  const corpus = loadValidatedCorpus();
+  return corpus.chapters.map((chapter) => ({
+    params: { slug: chapter.slug },
+    props: { chapter },
+  }));
+}
+
+const { chapter } = Astro.props;
+const corpus = loadValidatedCorpus();
+const base = import.meta.env.BASE_URL;
+const { isRtl, langCode, scriptClass } = getLanguageMeta(chapter.language);
+---
+
+<BaseLayout
+  title={`${chapter.title} — Leitura Contínua — Códice`}
+  description={chapter.intro}
+  path={`/leitura/${chapter.slug}/`}
+  type="article"
+  sectionLabel={`${chapter.bookTitlePtBr} ${chapter.chapter}`}
+>
+  <article class="codex-spread">
+    <div class="codex-page codex-page--left">
+      <header style="margin-bottom: 1.5rem;">
+        <p>
+          <a href={withBase('/leitura/', base)} data-nav-dir="prev">
+            ← Voltar à Leitura Contínua
+          </a>
+        </p>
+        <h1>{chapter.title}</h1>
+        <p class="muted">{chapter.intro}</p>
+      </header>
+
+      <section aria-label="Tradução Direta PT-BR">
+        <h2>Leitura Direta ({chapter.bookTitlePtBr} {chapter.chapter})</h2>
+        {
+          chapter.verses.map((verse) => (
+            <p class="biblical-text" id={`v-${verse.number}`} style="margin-block: 0.75rem;">
+              <sup class="muted" style="font-family: var(--font-sans); font-size: 0.72rem; margin-right: 0.35rem;">
+                {verse.number}
+              </sup>
+              {verse.directTranslation}
+              {verse.criticalStudyId && (
+                <>
+                  {' '}
+                  <a
+                    class="pill pill--majority"
+                    style="text-decoration: none; font-family: var(--font-sans); font-size: 0.72rem;"
+                    href={getPassagePath(verse.criticalStudyId, base)}
+                  >
+                    Ver estudo crítico →
+                  </a>
+                </>
+              )}
+            </p>
+          ))
+        }
+      </section>
+
+      <section style="margin-top: 2rem;" data-traditional-shift-note>
+        <h2>Paralelo Tradicional ({chapter.traditionalEdition})</h2>
+        {
+          chapter.verses.map((verse) => (
+            <p style="margin-block: 0.5rem;">
+              <sup class="muted" style="margin-right: 0.3rem;">{verse.number}</sup>
+              {verse.traditionalText}
+            </p>
+          ))
+        }
+      </section>
+    </div>
+
+    <div class="codex-page codex-page--right">
+      <section aria-label="Texto Original e Transliteração">
+        <h2 style="margin-top: 0;">Texto Original ({chapter.sourceEdition})</h2>
+        {
+          chapter.verses.map((verse) => (
+            <div class="original-block" style="margin-block: 0.85rem; padding: 0.85rem 1rem;">
+              <p
+                dir={isRtl ? 'rtl' : 'ltr'}
+                lang={langCode}
+                class={scriptClass}
+                style="margin: 0 0 0.3rem;"
+              >
+                <sup class="muted" style="font-family: var(--font-sans); font-size: 0.72rem; margin-inline-end: 0.35rem;">
+                  {verse.number}
+                </sup>
+                {verse.originalText}
+              </p>
+              <p class="muted" style="margin: 0; font-size: 0.88rem;" data-translit-block>
+                <em>{verse.transliterationPtBr}</em>
+              </p>
+            </div>
+          ))
+        }
+      </section>
+
+      <section style="margin-top: 1.75rem;">
+        <h2>Bibliografia</h2>
+        <ul>
+          {
+            chapter.bibliography.map((ref) => (
+              <li>{formatBibliographyRef(ref, corpus.sourceMap)}</li>
+            ))
+          }
+        </ul>
+      </section>
+    </div>
+  </article>
+</BaseLayout>

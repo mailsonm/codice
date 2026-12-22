@@ -5,10 +5,12 @@ import { compareCanonicalIds } from '../domain/canonical.js';
 import { validateCorpusIntegrity } from '../domain/integrity.js';
 import {
   BibliographySourceSchema,
+  ChapterSchema,
   DossierSchema,
   GlossaryEntrySchema,
   PassageSchema,
   type BibliographySource,
+  type Chapter,
   type Dossier,
   type GlossaryEntry,
   type Passage,
@@ -19,10 +21,12 @@ export interface ValidatedCorpus {
   dossiers: Dossier[];
   passages: Passage[];
   glossary: GlossaryEntry[];
+  chapters: Chapter[];
   sourceMap: Map<string, BibliographySource>;
   dossierMap: Map<string, Dossier>;
   passageMap: Map<string, Passage>;
   glossaryMap: Map<string, GlossaryEntry>;
+  chapterMap: Map<string, Chapter>;
 }
 
 function readJsonFile(filePath: string): unknown {
@@ -93,17 +97,24 @@ export function loadValidatedCorpus(
     GlossaryEntrySchema,
   ).sort((a, b) => a.term.localeCompare(b.term, 'pt-BR'));
 
-  validateCorpusIntegrity({ bibliography, dossiers, passages, glossary });
+  const chapters = loadJsonDirectory(
+    path.join(resolvedRoot, 'chapters'),
+    ChapterSchema,
+  ).sort((a, b) => compareCanonicalIds(`${a.book}/${a.chapter}/1`, `${b.book}/${b.chapter}/1`));
+
+  validateCorpusIntegrity({ bibliography, dossiers, passages, glossary, chapters });
 
   const corpus: ValidatedCorpus = {
     bibliography,
     dossiers,
     passages,
     glossary,
+    chapters,
     sourceMap: new Map(bibliography.map((s) => [s.id, s])),
     dossierMap: new Map(dossiers.map((d) => [d.slug, d])),
     passageMap: new Map(passages.map((p) => [p.id, p])),
     glossaryMap: new Map(glossary.map((g) => [g.slug, g])),
+    chapterMap: new Map(chapters.map((c) => [c.slug, c])),
   };
 
   corpusCache.set(resolvedRoot, corpus);
