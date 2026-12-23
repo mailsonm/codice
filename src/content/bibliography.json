@@ -562,5 +562,55 @@
     "year": 2000,
     "publisher": "T&T Clark",
     "type": "commentary"
+  },
+  {
+    "id": "sanders-1977",
+    "authors": [
+      "E. P. Sanders"
+    ],
+    "title": "Paul and Palestinian Judaism: A Comparison of Patterns of Religion",
+    "year": 1977,
+    "publisher": "Fortress Press",
+    "type": "book"
+  },
+  {
+    "id": "dunn-1988",
+    "authors": [
+      "James D. G. Dunn"
+    ],
+    "title": "Romans 1–8 (Word Biblical Commentary 38A)",
+    "year": 1988,
+    "publisher": "Word Books",
+    "type": "commentary"
+  },
+  {
+    "id": "allison-2013",
+    "authors": [
+      "Dale C. Allison Jr."
+    ],
+    "title": "A Critical and Exegetical Commentary on the Epistle of James (ICC)",
+    "year": 2013,
+    "publisher": "Bloomsbury T&T Clark",
+    "type": "commentary"
+  },
+  {
+    "id": "barclay-2015",
+    "authors": [
+      "John M. G. Barclay"
+    ],
+    "title": "Paul and the Gift",
+    "year": 2015,
+    "publisher": "Eerdmans",
+    "type": "book"
+  },
+  {
+    "id": "morgan-2015",
+    "authors": [
+      "Teresa Morgan"
+    ],
+    "title": "Roman Faith and Christian Faith: Pistis and Fides in the Early Roman Empire and Early Churches",
+    "year": 2015,
+    "publisher": "Oxford University Press",
+    "type": "book"
   }
 ]

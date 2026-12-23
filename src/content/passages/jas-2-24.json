@@ -1,0 +1,46 @@
+{
+  "id": "JAS/2/24",
+  "dossierSlugs": ["fe-graca-arrependimento-e-salvacao"],
+  "bookTitlePtBr": "Tiago",
+  "referenceLabel": "Tiago 2:24",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ὁρᾶτε ὅτι ἐξ ἔργων δικαιοῦται ἄνθρωπος καὶ οὐκ ἐκ πίστεως μόνον.",
+  "transliterationPtBr": "horate hoti ex ergōn dikaioutai anthrōpos kai ouk ek pisteōs monon.",
+  "directTranslation": "Vede que é a partir de ações concretas que o ser humano é mostrado justo, e não apenas a partir de uma convicção declarada.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Vedes então que o homem é justificado pelas obras, e não somente pela fé."
+  },
+  "comparisonSummary": "Ao ser lido de forma isolada contra Romanos 3:28, Tiago 2:24 parece contradizer Paulo. No entanto, os dois autores usam 'pistis' e 'erga' em registros distintos: Tiago critica uma 'fé' meramente intelectual e inerte diante do pobre (Tg 2:14-16), enquanto exige ações solidárias concretas.",
+  "historicalContext": "A carta de Tiago insere-se na tradição sapiencial judaica (como Sirácida e Provérbios). Para seu autor, declarar crença monoteísta sem alimentar quem tem fome é uma contradição prática — 'até os demônios acreditam' (Tg 2:19).",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Alguns críticos consideram que Tiago reage diretamente a distorções populares da pregação paulina; outros veem um diálogo independente dentro da diversidade teológica do cristianismo primitivo.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["ROM/3/28"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "ek-pisteos-monon",
+      "surfacePtBr": "apenas a partir de uma convicção declarada",
+      "originalScript": "ἐκ πίστεως μόνον",
+      "transliteration": "ek pisteōs monon",
+      "language": "grego",
+      "literalMeaning": "somente a partir de fé/crença sem prática",
+      "philologicalFacts": "Única ocorrência no Novo Testamento em que pistis é acompanhada pelo advérbio monon ('somente').",
+      "scholarlyAnalysis": "Dale Allison destaca que, enquanto Paulo critica 'obras da Lei' como fronteira étnica, Tiago defende que a verdadeira pistis jamais se reduz a assentimento verbal separado da justiça social.",
+      "glossarySlug": "pistis",
+      "bibliography": [
+        { "sourceId": "allison-2013", "locator": "Jas 2:24" },
+        { "sourceId": "morgan-2015", "locator": "pp. 345-360" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Jas 2:24" },
+    { "sourceId": "almeida-1911", "locator": "Tg 2:24" },
+    { "sourceId": "allison-2013", "locator": "Jas 2:14-26" },
+    { "sourceId": "morgan-2015", "locator": "pp. 345-360" }
+  ]
+}

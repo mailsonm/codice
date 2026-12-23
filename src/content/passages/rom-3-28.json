@@ -1,0 +1,63 @@
+{
+  "id": "ROM/3/28",
+  "dossierSlugs": ["fe-graca-arrependimento-e-salvacao"],
+  "bookTitlePtBr": "Romanos",
+  "referenceLabel": "Romanos 3:28",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "λογιζόμεθα γὰρ δικαιοῦσθαι πίστει ἄνθρωπον χωρὶς ἔργων νόμου.",
+  "transliterationPtBr": "logizometha gar dikaiousthai pistei anthrōpon chōris ergōn nomou.",
+  "directTranslation": "Pois consideramos que o ser humano é declarado justo por meio da fidelidade e confiança, à parte das obras da Lei.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Concluímos, pois, que o homem é justificado pela fé sem as obras da lei."
+  },
+  "comparisonSummary": "Leituras pós-Reforma frequentemente interpretam 'obras da lei' como boas ações morais em geral e 'fé' como crença abstrata. Pesquisadores da Nova Perspectiva sobre Paulo mostram que 'erga nomou' refere-se sobretudo aos marcadores rituais de fronteira étnica da Torá (circuncisão, leis alimentares, sábado) que separavam judeus e gentios.",
+  "historicalContext": "Em Roma, comunidades judaicas e gentias disputavam como os não judeus deveriam pertencer à aliança. Paulo argumenta que a dádiva gratuita de Deus (charis) integra todos os povos pela fidelidade (pistis), sem exigir que gentios se tornem etnicamente judeus.",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Expositores tradicionais (reformas clássicas) enfatizam a oposição entre graça e esforço humano meritório; estudiosos da Nova Perspectiva (Sanders, Dunn) destacam o debate sociológico sobre a inclusão dos gentios na aliança.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["JAS/2/24"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "pistei",
+      "surfacePtBr": "por meio da fidelidade e confiança",
+      "originalScript": "πίστει",
+      "transliteration": "pistei",
+      "language": "grego",
+      "literalMeaning": "confiança relacional, fidelidade, lealdade",
+      "philologicalFacts": "Dativo instrumental de pistis. Em Paulo, o termo oscila entre a confiança do ser humano em Deus e a própria fidelidade de Deus/Cristo às promessas.",
+      "scholarlyAnalysis": "James Dunn e Teresa Morgan demonstram que reduzir pistis a 'crença cognitiva' empobrece o argumento paulino sobre lealdade pactual e inclusão comunitária.",
+      "glossarySlug": "pistis",
+      "bibliography": [
+        { "sourceId": "dunn-1988", "locator": "Rom 3:28" },
+        { "sourceId": "morgan-2015", "locator": "pp. 262-306" }
+      ]
+    },
+    {
+      "id": "choris-ergon-nomou",
+      "surfacePtBr": "à parte das obras da Lei",
+      "originalScript": "χωρὶς ἔργων νόμου",
+      "transliteration": "chōris ergōn nomou",
+      "language": "grego",
+      "literalMeaning": "sem exigir os marcadores práticos da Torá",
+      "philologicalFacts": "A expressão erga nomou tem paralelo direto no hebraico ma'asei ha-torah dos Manuscritos do Mar Morto (4QMMT), onde designa práticas haláquicas distintivas da comunidade.",
+      "scholarlyAnalysis": "E. P. Sanders e John Barclay ressaltam que o judaísmo do século I já valorizava a graça (charis) como iniciativa divina; a polêmica de Paulo não era contra 'fazer o bem', mas contra impor fronteiras étnico-rituais como condição de pertencimento.",
+      "glossarySlug": "charis",
+      "bibliography": [
+        { "sourceId": "sanders-1977", "locator": "pp. 419-428" },
+        { "sourceId": "barclay-2015", "locator": "pp. 351-387" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Rom 3:28" },
+    { "sourceId": "almeida-1911", "locator": "Rm 3:28" },
+    { "sourceId": "sanders-1977", "locator": "pp. 419-428" },
+    { "sourceId": "dunn-1988", "locator": "Rom 3:28" },
+    { "sourceId": "jewett-2007", "locator": "Rom 3:28" },
+    { "sourceId": "barclay-2015", "locator": "pp. 351-387" }
+  ]
+}

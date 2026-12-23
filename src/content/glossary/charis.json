@@ -1,0 +1,19 @@
+{
+  "slug": "charis",
+  "term": "Charis",
+  "originalScript": "χάρις",
+  "transliteration": "charis",
+  "language": "grego",
+  "traditionalRendering": "graça",
+  "directSense": "dádiva gratuita, favor generoso e vínculo de reciprocidade",
+  "philologicalFacts": "Termo central do sistema greco-romano de reciprocidade e patrocínio. Designa tanto o dom concedido livremente quanto a gratidão e resposta ética gerada por esse dom.",
+  "misconceptionHistory": "Polêmicas posteriores reduziram charis a uma abstração teológica estática, desconectando-a da generosidade relacional e da expectativa de transformação comunitária descrita nas cartas do século I.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["ROM/3/28", "JHN/3/16"],
+  "bibliography": [
+    { "sourceId": "bdag-2000", "locator": "χάρις" },
+    { "sourceId": "barclay-2015", "locator": "pp. 63-78; 351-387" }
+  ]
+}

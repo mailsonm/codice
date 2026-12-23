@@ -1,0 +1,20 @@
+{
+  "slug": "pistis",
+  "term": "Pistis",
+  "originalScript": "πίστις",
+  "transliteration": "pistis",
+  "language": "grego",
+  "traditionalRendering": "fé (como crença mental)",
+  "directSense": "confiança relacional, fidelidade e lealdade praticada",
+  "philologicalFacts": "No grego koiné e no paralelo latino fides, pistis abrange tanto 'confiar em alguém' quanto 'ser digno de confiança / fiel'.",
+  "misconceptionHistory": "No imaginário moderno, 'fé' passou a significar aceitação intelectual de dogmas sem evidência. Nos textos do século I, designava um compromisso prático e comunitário contínuo.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["ROM/3/28", "JAS/2/24", "JHN/3/16"],
+  "bibliography": [
+    { "sourceId": "bdag-2000", "locator": "πίστις" },
+    { "sourceId": "morgan-2015", "locator": "pp. 1-35; 262-306" },
+    { "sourceId": "dunn-1988", "locator": "Rom 3:28" }
+  ]
+}

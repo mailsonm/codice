@@ -1,0 +1,62 @@
+{
+  "id": "JHN/3/16",
+  "dossierSlugs": ["fe-graca-arrependimento-e-salvacao"],
+  "bookTitlePtBr": "João",
+  "referenceLabel": "João 3:16",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον, ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται ἀλλʼ ἔχῃ ζωὴν αἰώνιον.",
+  "transliterationPtBr": "Houtōs gar ēgapēsen ho theos ton kosmon, hōste ton huion ton monogenē edōken, hina pas ho pisteuōn eis auton mē apolētai all' echē zōēn aiōnion.",
+  "directTranslation": "Pois foi deste modo que Deus amou o mundo: a ponto de dar o Filho único em seu gênero, para que todo aquele que confia nele não pereça, mas tenha a vida da era vindoura.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna."
+  },
+  "comparisonSummary": "Traduções tradicionais leem 'houtōs' como intensidade ('de tal maneira') e 'pisteuōn' como crença mental pontual ('crê'). No grego, 'houtōs' enfatiza o modo ('deste modo'), 'monogenēs' indica singularidade ('único no gênero', não necessariamente geração biológica), 'pisteuōn' é particípio presente de confiança/fidelidade contínua e 'zōē aiōnios' designa a qualidade de vida da nova era.",
+  "historicalContext": "No diálogo noturno com Nicodemos, o autor de João ecoa a tradição bíblica de Abraão e Isaque (Gn 22, onde a LXX usa agapētos para o filho único) e apresenta a dádiva gratuita de Deus (charis) como resposta de fidelidade relacional no contexto imperial romano.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Há debate entre traduzir 'houtōs' como 'deste modo' (modal, preferido por Keener e BDAG) ou 'tanto' (intensivo, popularizado pela Vulgata e por versões clássicas).",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["ROM/3/28"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "pisteuon",
+      "surfacePtBr": "todo aquele que confia nele",
+      "originalScript": "πᾶς ὁ πιστεύων",
+      "transliteration": "pas ho pisteuōn",
+      "language": "grego",
+      "literalMeaning": "todo o que confia, deposita fidelidade contínua",
+      "philologicalFacts": "Particípio presente ativo de pisteuō, cognato de pistis. No século I, denota vínculo prático de confiança e lealdade mútua, não assentimento intelectual isolado.",
+      "scholarlyAnalysis": "Teresa Morgan demonstra que pistis/fides no Império Romano e nas primeiras comunidades cristãs descrevia uma relação de confiança vivida, sustentada por fidelidade mútua ao longo do tempo.",
+      "glossarySlug": "pistis",
+      "bibliography": [
+        { "sourceId": "bdag-2000", "locator": "πιστεύω" },
+        { "sourceId": "morgan-2015", "locator": "pp. 394-443" }
+      ]
+    },
+    {
+      "id": "edoken-charis",
+      "surfacePtBr": "a ponto de dar",
+      "originalScript": "ἔδωκεν",
+      "transliteration": "edōken",
+      "language": "grego",
+      "literalMeaning": "entregou como dádiva gratuita",
+      "philologicalFacts": "Aoristo indicativo de didōmi ('dar/conceder'). No prólogo joanino (Jo 1:16-17), a mesma lógica de dom é expressa pelo vocabulário de charis ('graça/favor').",
+      "scholarlyAnalysis": "John Barclay analisa a teologia do dom no Novo Testamento mostrando que a iniciativa divina é radicalmente gratuita e inesperada, mas busca gerar reciprocidade e transformação ética.",
+      "glossarySlug": "charis",
+      "bibliography": [
+        { "sourceId": "keener-2003", "locator": "John 3:16" },
+        { "sourceId": "barclay-2015", "locator": "pp. 63-78" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "John 3:16" },
+    { "sourceId": "almeida-1911", "locator": "Jo 3:16" },
+    { "sourceId": "bdag-2000", "locator": "μονογενής; οὕτως; πιστεύω" },
+    { "sourceId": "keener-2003", "locator": "John 3:16" },
+    { "sourceId": "morgan-2015", "locator": "pp. 394-443" }
+  ]
+}

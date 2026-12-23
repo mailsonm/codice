@@ -1,0 +1,13 @@
+{
+  "slug": "fe-graca-arrependimento-e-salvacao",
+  "order": 10,
+  "title": "Fé, Graça, Arrependimento e Salvação",
+  "subtitle": "Do latim penitencial e dos debates modernos de volta ao grego do século I",
+  "summary": "Termos centrais como metanoia, pistis e charis foram moldados por séculos de traduções latinas (paenitentia, fides) e disputas confessionais europeias. Este dossiê examina quatro passagens-chave diretamente no grego koiné para recuperar seus sentidos relacionais, comunitários e éticos originais.",
+  "passageIds": [
+    "MAT/4/17",
+    "JHN/3/16",
+    "ROM/3/28",
+    "JAS/2/24"
+  ]
+}

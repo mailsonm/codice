@@ -1,0 +1,45 @@
+{
+  "id": "MAT/4/17",
+  "dossierSlugs": ["fe-graca-arrependimento-e-salvacao"],
+  "bookTitlePtBr": "Mateus",
+  "referenceLabel": "Mateus 4:17",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "Ἀπὸ τότε ἤρξατο ὁ Ἰησοῦς κηρύσσειν καὶ λέγειν· Μετανοεῖτε· ἤγγικεν γὰρ ἡ βασιλεία τῶν οὐρανῶν.",
+  "transliterationPtBr": "Apo tote ērxato ho Iēsous kēryssein kai legein: Metanoeite; ēngiken gar hē basileia tōn ouranōn.",
+  "directTranslation": "Desde então começou Jesus a proclamar e dizer: \"Mudai a mente e a orientação de vida, pois o reinado dos céus chegou perto.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Desde então começou Jesus a pregar, e a dizer: Arrependei-vos, porque é chegado o reino dos céus."
+  },
+  "comparisonSummary": "O português 'arrependei-vos' herdou o peso emocional e penitencial do latim 'paenitentiam agite' (Vulgata). No grego, o imperativo presente 'metanoeite' (de meta + nous) aponta para uma mudança contínua de mentalidade e direção de vida, equivalente ao hebraico shuv ('retornar').",
+  "historicalContext": "No judaísmo do Segundo Templo, o chamado profético ao retorno (teshuvá) envolvia realinhar lealdades comunitárias, econômicas e religiosas diante da irrupção do governo de Deus — não apenas sentir remorso interior.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": [],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "metanoeite",
+      "surfacePtBr": "Mudai a mente e a orientação de vida",
+      "originalScript": "Μετανοεῖτε",
+      "transliteration": "metanoeite",
+      "language": "grego",
+      "literalMeaning": "mude a mente, transforme a percepção, reoriente a direção",
+      "philologicalFacts": "Imperativo presente ativo de metanoeō (meta, 'mudança/além' + noeō, 'perceber/pensar'). Na Septuaginta (LXX), frequentemente traduz o hebraico shuv ('voltar-se').",
+      "scholarlyAnalysis": "Davies e Allison destacam que, em Mateus, metanoia não é simples tristeza emocional pelo pecado (para isso o grego usa metamelomai, como em Mt 27:3), mas uma guinada integral de mente e conduta.",
+      "glossarySlug": "metanoia",
+      "bibliography": [
+        { "sourceId": "bdag-2000", "locator": "μετανοέω" },
+        { "sourceId": "davies-allison-1988", "locator": "Matt 3:2; 4:17" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Matt 4:17" },
+    { "sourceId": "almeida-1911", "locator": "Mt 4:17" },
+    { "sourceId": "bdag-2000", "locator": "μετανοέω" },
+    { "sourceId": "davies-allison-1988", "locator": "Matt 4:17" }
+  ]
+}
