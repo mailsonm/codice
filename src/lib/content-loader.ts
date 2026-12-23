@@ -36,7 +36,7 @@ function readJsonFile(filePath: string): unknown {
 
 function loadJsonDirectory<T>(
   dirPath: string,
-  schema: z.ZodType<T, z.ZodTypeDef, unknown>,
+  schema: z.ZodType<T>,
 ): T[] {
   if (!fs.existsSync(dirPath)) {
     return [];

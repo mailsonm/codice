@@ -8,10 +8,10 @@ function safePlainText(minLength = 1) {
     .min(minLength)
     .superRefine((value, ctx) => {
       try {
-        assertSafePlainText(value, ctx.path.join('.') || 'text');
+        assertSafePlainText(value, 'text');
       } catch (error) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           message:
             error instanceof Error ? error.message : 'Unsafe plain-text value.',
         });
@@ -31,7 +31,7 @@ export const CanonicalIdSchema = z.string().superRefine((value, ctx) => {
     parseCanonicalId(value);
   } catch (error) {
     ctx.addIssue({
-      code: z.ZodIssueCode.custom,
+      code: 'custom',
       message:
         error instanceof Error ? error.message : `Invalid canonical ID "${value}".`,
     });
@@ -139,7 +139,7 @@ export const PassageSchema = z
   .superRefine((passage, ctx) => {
     if (passage.language === 'grego' && passage.sourceEdition !== 'SR GNT') {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         path: ['sourceEdition'],
         message: 'Greek passages must use sourceEdition "SR GNT".',
       });
@@ -149,7 +149,7 @@ export const PassageSchema = z
       passage.sourceEdition !== 'WLC/OSHB'
     ) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         path: ['sourceEdition'],
         message: 'Hebrew/Aramaic passages must use sourceEdition "WLC/OSHB".',
       });
@@ -159,7 +159,7 @@ export const PassageSchema = z
       passage.reviewers.length === 0
     ) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         path: ['reviewers'],
         message:
           'Passages marked "scholar-reviewed" must list at least one reviewer.',
@@ -199,7 +199,7 @@ export const GlossaryEntrySchema = z
       entry.reviewers.length === 0
     ) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         path: ['reviewers'],
         message:
           'Glossary entries marked "scholar-reviewed" must list at least one reviewer.',
@@ -233,7 +233,7 @@ export const ChapterSchema = z
   .superRefine((chapter, ctx) => {
     if (chapter.language === 'grego' && chapter.sourceEdition !== 'SR GNT') {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         path: ['sourceEdition'],
         message: 'Greek chapters must use sourceEdition "SR GNT".',
       });
@@ -243,7 +243,7 @@ export const ChapterSchema = z
       chapter.sourceEdition !== 'WLC/OSHB'
     ) {
       ctx.addIssue({
-        code: z.ZodIssueCode.custom,
+        code: 'custom',
         path: ['sourceEdition'],
         message: 'Hebrew/Aramaic chapters must use sourceEdition "WLC/OSHB".',
       });
@@ -251,7 +251,7 @@ export const ChapterSchema = z
     chapter.verses.forEach((verse, idx) => {
       if (verse.number !== idx + 1) {
         ctx.addIssue({
-          code: z.ZodIssueCode.custom,
+          code: 'custom',
           path: ['verses', idx, 'number'],
           message: `Expected sequential verse number ${idx + 1}, got ${verse.number}.`,
         });
