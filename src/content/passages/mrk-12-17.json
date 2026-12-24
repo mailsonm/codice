@@ -1,0 +1,46 @@
+{
+  "id": "MRK/12/17",
+  "dossierSlugs": ["imperio-politica-e-poder"],
+  "bookTitlePtBr": "Marcos",
+  "referenceLabel": "Marcos 12:17",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ὁ δὲ Ἰησοῦς εἶπεν αὐτοῖς· Τὰ Καίσαρος ἀπόδοτε Καίσαρι καὶ τὰ τοῦ θεοῦ τῷ θεῷ. καὶ ἐξεθαύμαζον ἐπʼ αὐτῷ.",
+  "transliterationPtBr": "ho de Iēsous eipen autois: Ta Kaisaros apodote Kaisari kai ta tou theou tō theō. kai exethaumazon ep' autō.",
+  "directTranslation": "E Jesus lhes disse: \"Devolvei a César o que pertence a César, e a Deus o que pertence a Deus.\" E eles ficaram assombrados com ele.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E Jesus, respondendo, disse-lhes: Dai pois a César o que é de César, e a Deus o que é de Deus. E maravilharam-se dele."
+  },
+  "comparisonSummary": "A frase costuma ser lida como uma divisão simplista entre 'política' e 'religião'. No grego, porém, o verbo 'apodote' significa 'devolver o que pertence a alguém' (não simplesmente 'dar'). Para um público judeu sob ocupação romana, quase tudo pertence a Deus — o que relativiza radicalmente a pretensão absoluta de César.",
+  "historicalContext": "O denário romano trazia a imagem do imperador Tibério e uma inscrição que o proclamava divino ('filho do divino Augusto'), infringindo a tradição judaica contra imagens. Jesus não tinha a moeda consigo; quem a carregava no pátio do templo eram seus próprios interlocutores.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Alguns intérpretes leem a resposta como defesa pragmática do pagamento de tributos civis; outros (Horsley, Marcus) destacam a ironia subversiva que desmascara a cumplicidade dos adversários com a economia imperial.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["ROM/13/1-7", "ACT/5/29"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "apodote-kaisari",
+      "surfacePtBr": "Devolvei a César",
+      "originalScript": "ἀπόδοτε Καίσαρι",
+      "transliteration": "apodote Kaisari",
+      "language": "grego",
+      "literalMeaning": "restituí/devolvei a César o que é devido",
+      "philologicalFacts": "Imperativo aoristo ativo de apodidōmi ('devolver, pagar de volta, restituir'). No contexto do anúncio do reinado de Deus (basileia tou theou), o contraste subordina qualquer soberania humana.",
+      "scholarlyAnalysis": "Horsley e Marcus ressaltam que a reação de assombro (exethaumazon) faz sentido justamente porque Jesus evitou tanto a armadilha da sedição explícita quanto a legitimação teológica do imposto imperial.",
+      "glossarySlug": "basileia",
+      "bibliography": [
+        { "sourceId": "horsley-2001", "locator": "pp. 121-130" },
+        { "sourceId": "marcus-2009", "locator": "Mark 12:13-17" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Mark 12:17" },
+    { "sourceId": "almeida-1911", "locator": "Mc 12:17" },
+    { "sourceId": "horsley-2001", "locator": "pp. 121-130" },
+    { "sourceId": "marcus-2009", "locator": "Mark 12:17" }
+  ]
+}

@@ -612,5 +612,55 @@
     "year": 2015,
     "publisher": "Oxford University Press",
     "type": "book"
+  },
+  {
+    "id": "mccarter-1980",
+    "authors": [
+      "P. Kyle McCarter Jr."
+    ],
+    "title": "I Samuel: A New Translation with Introduction, Notes and Commentary (Anchor Bible 8)",
+    "year": 1980,
+    "publisher": "Doubleday",
+    "type": "commentary"
+  },
+  {
+    "id": "brueggemann-1990",
+    "authors": [
+      "Walter Brueggemann"
+    ],
+    "title": "First and Second Samuel (Interpretation)",
+    "year": 1990,
+    "publisher": "John Knox Press",
+    "type": "commentary"
+  },
+  {
+    "id": "marcus-2009",
+    "authors": [
+      "Joel Marcus"
+    ],
+    "title": "Mark 8–16: A New Translation with Introduction and Commentary (Anchor Yale Bible 27A)",
+    "year": 2009,
+    "publisher": "Yale University Press",
+    "type": "commentary"
+  },
+  {
+    "id": "pervo-2009",
+    "authors": [
+      "Richard I. Pervo"
+    ],
+    "title": "Acts: A Commentary (Hermeneia)",
+    "year": 2009,
+    "publisher": "Fortress Press",
+    "type": "commentary"
+  },
+  {
+    "id": "koester-2014",
+    "authors": [
+      "Craig R. Koester"
+    ],
+    "title": "Revelation: A New Translation with Introduction and Commentary (Anchor Yale Bible 38A)",
+    "year": 2014,
+    "publisher": "Yale University Press",
+    "type": "commentary"
   }
 ]

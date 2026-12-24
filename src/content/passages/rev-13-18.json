@@ -1,0 +1,46 @@
+{
+  "id": "REV/13/18",
+  "dossierSlugs": ["imperio-politica-e-poder"],
+  "bookTitlePtBr": "Apocalipse",
+  "referenceLabel": "Apocalipse 13:18",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ὧδε ἡ σοφία ἐστίν· ὁ ἔχων νοῦν ψηφισάτω τὸν ἀριθμὸν τοῦ θηρίου, ἀριθμὸς γὰρ ἀνθρώπου ἐστίν, καὶ ὁ ἀριθμὸς αὐτοῦ ἑξακόσιοι ἑξήκοντα ἕξ.",
+  "transliterationPtBr": "hōde hē sophia estin; ho echōn noun psēphisatō ton arithmon tou thēriou, arithmos gar anthrōpou estin, kai ho arithmos autou hexakosioi hexēkonta hex.",
+  "directTranslation": "Aqui está a sabedoria: quem tem discernimento calcule o número da fera, pois é o número de um ser humano, e o seu número é seiscentos e sessenta e seis.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Aqui há sabedoria. Aquele que tem entendimento, calcule o número da besta; porque é o número de um homem, e o seu número é seiscentos e sessenta e seis."
+  },
+  "comparisonSummary": "No imaginário popular moderno, '666' virou código místico sobre chips, vacinas ou governos futuristas. Na prática antiga de gematria (valor numérico das letras), a transliteração hebraica de 'Neron Qesar' (Imperador Nero) soma exatamente 666 — e a variante latina em manuscritos antigos como o Papiro 115 registra 616.",
+  "historicalContext": "Escrito no final do século I d.C. sob a expansão do culto imperial romano na Ásia Menor, o Apocalipse usa literatura apocalíptica cifrada para criticar um império real que exigia adoração econômica e política (comprar e vender em nome de Roma).",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Embora 'Neron Qesar' seja a identificação mais aceita na crítica histórica (confirmada pela variante 616), alguns estudiosos leem 666 também como símbolo geral da imperfeição humana repetida três vezes diante do número sete.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MRK/12/17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "arithmos-tou-theriou",
+      "surfacePtBr": "seiscentos e sessenta e seis",
+      "originalScript": "ἑξακόσιοι ἑξήκοντα ἕξ",
+      "transliteration": "hexakosioi hexēkonta hex",
+      "language": "grego",
+      "literalMeaning": "seiscentos e sessenta e seis (valor gemátrico)",
+      "philologicalFacts": "O verbo ψηφισάτω (psēphisatō) significa literalmente 'calcule com pedrinhas (psēphoi)'. Em hebraico, נרון קסר (nrwn qsr = Neron Qesar) soma 50+200+6+50+100+60+200 = 666.",
+      "scholarlyAnalysis": "Craig Koester destaca que a existência da variante textual 616 (forma latina Nero sem o 'n' final: 50+200+6+100+60+200 = 616) confirma que os primeiros leitores entenderam o enigma como referência direta ao imperador Nero.",
+      "glossarySlug": "arithmos-666",
+      "bibliography": [
+        { "sourceId": "koester-2014", "locator": "Rev 13:18" },
+        { "sourceId": "bdag-2000", "locator": "ψηφίζω" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Rev 13:18" },
+    { "sourceId": "almeida-1911", "locator": "Ap 13:18" },
+    { "sourceId": "bdag-2000", "locator": "ψηφίζω" },
+    { "sourceId": "koester-2014", "locator": "pp. 597-606" }
+  ]
+}

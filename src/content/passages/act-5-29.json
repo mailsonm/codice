@@ -1,0 +1,45 @@
+{
+  "id": "ACT/5/29",
+  "dossierSlugs": ["imperio-politica-e-poder"],
+  "bookTitlePtBr": "Atos",
+  "referenceLabel": "Atos 5:29",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ἀποκριθεὶς δὲ Πέτρος καὶ οἱ ἀπόστολοι εἶπαν· Πειθαρχεῖν δεῖ θεῷ μᾶλλον ἢ ἀνθρώποις.",
+  "transliterationPtBr": "apokritheis de Petros kai hoi apostoloi eipan: Peitharchein dei theō mallon ē anthrōpois.",
+  "directTranslation": "Respondendo, Pedro e os apóstolos disseram: \"É necessário obedecer à autoridade de Deus mais do que à de seres humanos.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Porém, respondendo Pedro e os apóstolos, disseram: Mais importa obedecer a Deus do que aos homens."
+  },
+  "comparisonSummary": "O verbo 'peitharchein' não indica uma obediência vaga, mas o termo técnico grego para submissão formal a governantes, magistrados ou comandantes. Ao aplicá-lo a Deus diante de um tribunal, o texto estabelece o princípio da objeção de consciência quando a autoridade humana viola a justiça divina.",
+  "historicalContext": "Lido em conjunto com Romanos 13:1-7, Atos 5:29 demonstra que o Novo Testamento não defende obediência incondicional ao Estado. O autor de Atos ecoa a defesa socrática (Platão, Apologia 29d) adaptada ao contexto judaico-cristão.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["ROM/13/1-7", "MRK/12/17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "peitharchein",
+      "surfacePtBr": "obedecer à autoridade",
+      "originalScript": "Πειθαρχεῖν",
+      "transliteration": "peitharchein",
+      "language": "grego",
+      "literalMeaning": "submeter-se a um governante ou autoridade constituída",
+      "philologicalFacts": "Infinitivo presente de peitharcheō (composto de peithō, 'persuadir/obedecer' + archē, 'governo/autoridade').",
+      "scholarlyAnalysis": "Richard Pervo aponta que Lucas usa o vocabulário cívico de obediência política (peitharchein) para legitimar a resistência pacífica quando autoridades exigem silêncio diante de injustiças.",
+      "glossarySlug": "peitharchein",
+      "bibliography": [
+        { "sourceId": "bdag-2000", "locator": "πειθαρχέω" },
+        { "sourceId": "pervo-2009", "locator": "Acts 5:29" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Acts 5:29" },
+    { "sourceId": "almeida-1911", "locator": "At 5:29" },
+    { "sourceId": "bdag-2000", "locator": "πειθαρχέω" },
+    { "sourceId": "pervo-2009", "locator": "Acts 5:29" }
+  ]
+}

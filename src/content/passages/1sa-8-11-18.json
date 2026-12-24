@@ -1,0 +1,44 @@
+{
+  "id": "1SA/8/11-18",
+  "dossierSlugs": ["imperio-politica-e-poder"],
+  "bookTitlePtBr": "1 Samuel",
+  "referenceLabel": "1 Samuel 8:11-18",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיֹּאמֶר זֶה יִהְיֶה מִשְׁפַּט הַמֶּלֶךְ אֲשֶׁר יִמְלֹךְ עֲלֵיכֶם אֶת־בְּנֵיכֶם יִקָּח",
+  "transliterationPtBr": "vayomer zeh yihyeh mishpat hamelech asher yimloch aleichem et-beneichem yiqach",
+  "directTranslation": "E ele disse: \"Este será o regime prático do rei que reinará sobre vós: ele tomará os vossos filhos...\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E disse: Este será o costume do rei que houver de reinar sobre vós; ele tomará os vossos filhos..."
+  },
+  "comparisonSummary": "Enquanto 'costume' (Almeida 1911) soa neutro ou descritivo, a expressão hebraica 'mishpat hamelech' e a repetição insistente do verbo 'laqach' ('tomar/confiscar') denunciam um sistema estrutural de recrutamento militar, trabalho forçado e tributação extrativista.",
+  "historicalContext": "No debate sobre a transição das tribos de Israel para a monarquia centralizada (séculos XI-X a.C.), a narrativa preserva uma tradição fortemente crítica à concentração de poder inspirada nas cortes do Antigo Oriente Próximo.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MRK/12/17", "ACT/5/29"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "mishpat-hamelech",
+      "surfacePtBr": "o regime prático do rei",
+      "originalScript": "מִשְׁפַּט הַמֶּלֶךְ",
+      "transliteration": "mishpat hamelech",
+      "language": "hebraico",
+      "literalMeaning": "a prática jurídica ou maneira de governar do rei",
+      "philologicalFacts": "Embora mishpat frequentemente signifique 'justiça', aqui funciona de modo irônico para designar o 'modo de operação' arbitrário da coroa, repetindo seis vezes o verbo יִקַּח (yiqach, 'ele tomará').",
+      "scholarlyAnalysis": "McCarter e Brueggemann observam que Samuel não descreve um ideal divino de monarquia, mas adverte que o Estado real inevitavelmente concentra terras, filhos e recursos, culminando em servidão (1Sm 8:17).",
+      "bibliography": [
+        { "sourceId": "mccarter-1980", "locator": "1 Sam 8:11-18" },
+        { "sourceId": "brueggemann-1990", "locator": "1 Sam 8" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "1 Sam 8:11-18" },
+    { "sourceId": "almeida-1911", "locator": "1 Sm 8:11-18" },
+    { "sourceId": "mccarter-1980", "locator": "1 Sam 8:11-18" },
+    { "sourceId": "brueggemann-1990", "locator": "pp. 61-68" }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "gen-2",
+  "book": "GEN",
+  "chapter": 2,
+  "bookTitlePtBr": "Gênesis",
+  "title": "Gênesis 2 — O Jardim, o Humano e a Parceria",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Gênesis 2 (25 versículos). Após o encerramento do sétimo dia (vv. 1-3), inicia-se a segunda narrativa da criação (v. 4b em diante), na qual YHWH Elohim modela o ser humano (ha'adam) a partir do solo (adamah) e busca um socorro correspondente (ezer kenegdo). O versículo 18 conecta-se diretamente ao estudo crítico de GEN/2/18.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וַיְכֻלּוּ הַשָּׁמַיִם וְהָאָרֶץ וְכָל־צְבָאָם׃",
+      "transliterationPtBr": "vayechulu hashamayim veha'aretz vechol-tzeva'am",
+      "directTranslation": "Assim foram concluídos os céus e a terra, e todo o seu exército.",
+      "traditionalText": "Assim os céus, a terra e todo o seu exército foram acabados."
+    },
+    {
+      "number": 2,
+      "originalText": "וַיְכַל אֱלֹהִים בַּיּוֹם הַשְּׁבִיעִי מְלַאכְתּוֹ אֲשֶׁר עָשָׂה וַיִּשְׁבֹּת בַּיּוֹם הַשְּׁבִיעִי מִכָּל־מְלַאכְתּוֹ אֲשֶׁר עָשָׂה׃",
+      "transliterationPtBr": "vayechal Elohim bayom hashevi'i melachto asher asah vayishbot bayom hashevi'i mikol-melachto asher asah",
+      "directTranslation": "E Deus concluiu no sétimo dia o trabalho que fizera, e cessou no sétimo dia de todo o trabalho que fizera.",
+      "traditionalText": "E havendo Deus acabado no dia sétimo a obra que fizera, descansou no sétimo dia de toda a sua obra, que tinha feito."
+    },
+    {
+      "number": 3,
+      "originalText": "וַיְבָרֶךְ אֱלֹהִים אֶת־יוֹם הַשְּׁבִיעִי וַיְקַדֵּשׁ אֹתוֹ כִּי בוֹ שָׁבַת מִכָּל־מְלַאכְתּוֹ אֲשֶׁר־בָּרָא אֱלֹהִים לַעֲשׂוֹת׃",
+      "transliterationPtBr": "vayvarech Elohim et-yom hashevi'i vayeqadesh oto ki vo shavat mikol-melachto asher-bara Elohim la'asot",
+      "directTranslation": "E Deus abençoou o sétimo dia e o consagrou, porque nele cessou de todo o trabalho que Deus criara para fazer.",
+      "traditionalText": "E abençoou Deus o dia sétimo, e o santificou; porque nele descansou de toda a sua obra que Deus criara e fizera."
+    },
+    {
+      "number": 4,
+      "originalText": "אֵלֶּה תוֹלְדוֹת הַשָּׁמַיִם וְהָאָרֶץ בְּהִבָּרְאָם בְּיוֹם עֲשׂוֹת יְהוָה אֱלֹהִים אֶרֶץ וְשָׁמָיִם׃",
+      "transliterationPtBr": "eleh toldot hashamayim veha'aretz behibare'am beyom asot YHWH Elohim eretz veshamayim",
+      "directTranslation": "Estas são as gerações dos céus e da terra ao serem criados, no dia em que YHWH Elohim fez terra e céus.",
+      "traditionalText": "Estas são as origens dos céus e da terra, quando foram criados; no dia em que o Senhor Deus fez a terra e os céus,"
+    },
+    {
+      "number": 5,
+      "originalText": "וְכֹל שִׂיחַ הַשָּׂדֶה טֶרֶם יִהְיֶה בָאָרֶץ וְכָל־עֵשֶׂב הַשָּׂדֶה טֶרֶם יִצְמָח כִּי לֹא הִמְטִיר יְהוָה אֱלֹהִים עַל־הָאָרֶץ וְאָדָם אַיִן לַעֲבֹד אֶת־הָאֲדָמָה׃",
+      "transliterationPtBr": "vechol siach hasadeh terem yihyeh va'aretz vechol-esev hasadeh terem yitzmach ki lo himtir YHWH Elohim al-ha'aretz ve'adam ayin la'avod et-ha'adamah",
+      "directTranslation": "Ainda não havia arbusto algum do campo na terra, nem brotara erva alguma do campo, pois YHWH Elohim não fizera chover sobre a terra, e não havia ser humano para cultivar o solo.",
+      "traditionalText": "E toda a planta do campo que ainda não estava na terra, e toda a erva do campo que ainda não brotava; porque ainda o Senhor Deus não tinha feito chover sobre a terra, e não havia homem para lavrar a terra."
+    },
+    {
+      "number": 6,
+      "originalText": "וְאֵד יַעֲלֶה מִן־הָאָרֶץ וְהִשְׁקָה אֶת־כָּל־פְּנֵי הָאֲדָמָה׃",
+      "transliterationPtBr": "ve'ed ya'aleh min-ha'aretz vehishqah et-kol-penei ha'adamah",
+      "directTranslation": "Mas um manancial subia da terra e regava toda a face do solo.",
+      "traditionalText": "Um vapor, porém, subia da terra, e regava toda a face da terra."
+    },
+    {
+      "number": 7,
+      "originalText": "וַיִּיצֶר יְהוָה אֱלֹהִים אֶת־הָאָדָם עָפָר מִן־הָאֲדָמָה וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה׃",
+      "transliterationPtBr": "vayitzer YHWH Elohim et-ha'adam afar min-ha'adamah vayipach be'apav nishmat chayim vayehi ha'adam lenefesh chayah",
+      "directTranslation": "Então YHWH Elohim moldou o ser humano, pó do solo, e soprou em suas narinas o sopro de vida; e o ser humano tornou-se um ser vivente.",
+      "traditionalText": "E formou o Senhor Deus o homem do pó da terra, e soprou em suas narinas o fôlego da vida; e o homem foi feito alma vivente."
+    },
+    {
+      "number": 8,
+      "originalText": "וַיִּטַּע יְהוָה אֱלֹהִים גַּן־בְּעֵדֶן מִקֶּדֶם וַיָּשֶׂם שָׁם אֶת־הָאָדָם אֲשֶׁר יָצָר׃",
+      "transliterationPtBr": "vayita YHWH Elohim gan-be'eden miqedem vayasem sham et-ha'adam asher yatzar",
+      "directTranslation": "E YHWH Elohim plantou um jardim em Éden, a leste, e ali colocou o ser humano que moldara.",
+      "traditionalText": "E plantou o Senhor Deus um jardim no Éden, da banda do oriente; e pôs ali o homem que tinha formado."
+    },
+    {
+      "number": 9,
+      "originalText": "וַיַּצְמַח יְהוָה אֱלֹהִים מִן־הָאֲדָמָה כָּל־עֵץ נֶחְמָד לְמַרְאֶה וְטוֹב לְמַאֲכָל וְעֵץ הַחַיִּים בְּתוֹךְ הַגָּן וְעֵץ הַדַּעַת טוֹב וָרָע׃",
+      "transliterationPtBr": "vayatzmach YHWH Elohim min-ha'adamah kol-etz nechmad lemar'eh vetov lema'achal ve'etz hachayim betoch hagan ve'etz hada'at tov vara",
+      "directTranslation": "E YHWH Elohim fez brotar do solo toda árvore agradável à vista e boa para alimento, e a árvore da vida no meio do jardim, e a árvore do conhecimento do bem e do mal.",
+      "traditionalText": "E o Senhor Deus fez brotar da terra toda a árvore agradável à vista, e boa para comida; e a árvore da vida no meio do jardim, e a árvore do conhecimento do bem e do mal."
+    },
+    {
+      "number": 10,
+      "originalText": "וְנָהָר יֹצֵא מֵעֵדֶן לְהַשְׁקוֹת אֶת־הַגָּן וּמִשָּׁם יִפָּרֵד וְהָיָה לְאַרְבָּעָה רָאשִׁים׃",
+      "transliterationPtBr": "venahar yotze me'eden lehashqot et-hagan umisham yipared vehayah le'arba'ah rashim",
+      "directTranslation": "E um rio saía de Éden para regar o jardim; e dali se repartia e tornava-se quatro braços.",
+      "traditionalText": "E saía um rio do Éden para regar o jardim; e dali se dividia e se tornava em quatro braços."
+    },
+    {
+      "number": 11,
+      "originalText": "שֵׁם הָאֶחָד פִּישׁוֹן הוּא הַסֹּבֵב אֵת כָּל־אֶרֶץ הַחֲוִילָה אֲשֶׁר־שָׁם הַזָּהָב׃",
+      "transliterationPtBr": "shem ha'echad pishon hu hasovev et kol-eretz hachavilah asher-sham hazahav",
+      "directTranslation": "O nome do primeiro é Pisom; ele é o que contorna toda a terra de Havilá, onde há ouro.",
+      "traditionalText": "O nome do primeiro é Pisom; este é o que rodeia toda a terra de Havilá, onde há ouro."
+    },
+    {
+      "number": 12,
+      "originalText": "וּזֲהַב הָאָרֶץ הַהִוא טוֹב שָׁם הַבְּדֹלַח וְאֶבֶן הַשֹּׁהַם׃",
+      "transliterationPtBr": "uzahav ha'aretz hahi tov sham habedolach ve'even hashoham",
+      "directTranslation": "E o ouro daquela terra é bom; ali há bdélio e a pedra de ônix.",
+      "traditionalText": "E o ouro dessa terra é bom; ali há o bdélio, e a pedra sardônica."
+    },
+    {
+      "number": 13,
+      "originalText": "וְשֵׁם־הַנָּהָר הַשֵּׁנִי גִּיחוֹן הוּא הַסּוֹבֵב אֵת כָּל־אֶרֶץ כּוּשׁ׃",
+      "transliterationPtBr": "veshem-hanahar hasheni gichon hu hasovev et kol-eretz kush",
+      "directTranslation": "E o nome do segundo rio é Giom; ele é o que contorna toda a terra de Cuxe.",
+      "traditionalText": "E o nome do segundo rio é Giom; este é o que rodeia toda a terra de Cuxe."
+    },
+    {
+      "number": 14,
+      "originalText": "וְשֵׁם הַנָּהָר הַשְּׁלִישִׁי חִדֶּקֶל הוּא הַהֹלֵךְ קִדְמַת אַשּׁוּר וְהַנָּהָר הָרְבִיעִי הוּא פְרָת׃",
+      "transliterationPtBr": "veshem hanahar hashelishi chideqel hu haholech qidmat ashur vehanahar harevi'i hu ferat",
+      "directTranslation": "E o nome do terceiro rio é Tigre; ele é o que corre a leste da Assíria. E o quarto rio é o Eufrates.",
+      "traditionalText": "E o nome do terceiro rio é Tigre; este é o que vai para o lado oriental da Assíria; e o quarto rio é o Eufrates."
+    },
+    {
+      "number": 15,
+      "originalText": "וַיִּקַּח יְהוָה אֱלֹהִים אֶת־הָאָדָם וַיַּנִּחֵהוּ בְגַן־עֵדֶן לְעָבְדָהּ וּלְשָׁמְרָהּ׃",
+      "transliterationPtBr": "vayiqach YHWH Elohim et-ha'adam vayanichehu vegan-eden le'ovdah uleshamrah",
+      "directTranslation": "E YHWH Elohim tomou o ser humano e o colocou no jardim de Éden para cultivá-lo e guardá-lo.",
+      "traditionalText": "E tomou o Senhor Deus o homem, e o pôs no jardim do Éden para o lavrar e o guardar."
+    },
+    {
+      "number": 16,
+      "originalText": "וַיְצַו יְהוָה אֱלֹהִים עַל־הָאָדָם לֵאמֹר מִכֹּל עֵץ־הַגָּן אָכֹל תֹּאכֵל׃",
+      "transliterationPtBr": "vayetzav YHWH Elohim al-ha'adam lemor mikol etz-hagan achol tochel",
+      "directTranslation": "E YHWH Elohim ordenou ao ser humano, dizendo: \"De toda árvore do jardim poderás comer livremente;",
+      "traditionalText": "E ordenou o Senhor Deus ao homem, dizendo: De toda a árvore do jardim comerás livremente,"
+    },
+    {
+      "number": 17,
+      "originalText": "וּמֵעֵץ הַדַּעַת טוֹב וָרָע לֹא תֹאכַל מִמֶּנּוּ כִּי בְּיוֹם אֲכָלְךָ מִמֶּנּוּ מוֹת תָּמוּת׃",
+      "transliterationPtBr": "ume'etz hada'at tov vara lo tochal mimenu ki beyom acholcha mimenu mot tamut",
+      "directTranslation": "mas da árvore do conhecimento do bem e do mal não comerás dela, pois no dia em que dela comeres, certamente morrerás.\"",
+      "traditionalText": "Mas da árvore do conhecimento do bem e do mal, dela não comerás; porque no dia em que dela comeres, certamente morrerás."
+    },
+    {
+      "number": 18,
+      "originalText": "וַיֹּאמֶר יְהוָה אֱלֹהִים לֹא־טוֹב הֱיוֹת הָאָדָם לְבַדּוֹ אֶעֱשֶׂה־לּוֹ עֵזֶר כְּנֶגְדּוֹ׃",
+      "transliterationPtBr": "vayomer YHWH Elohim lo-tov heyot ha'adam levado e'eseh-lo ezer kenegdo",
+      "directTranslation": "E disse YHWH Elohim: \"Não é bom que o ser humano esteja só; farei para ele um socorro correspondente diante dele.\"",
+      "traditionalText": "E disse o Senhor Deus: Não é bom que o homem esteja só; far-lhe-ei uma ajudadora idônea para ele.",
+      "criticalStudyId": "GEN/2/18"
+    },
+    {
+      "number": 19,
+      "originalText": "וַיִּצֶר יְהוָה אֱלֹהִים מִן־הָאֲדָמָה כָּל־חַיַּת הַשָּׂדֶה וְאֵת כָּל־עוֹף הַשָּׁמַיִם וַיָּבֵא אֶל־הָאָדָם לִרְאוֹת מַה־יִּקְרָא־לוֹ וְכֹל אֲשֶׁר יִקְרָא־לוֹ הָאָדָם נֶפֶשׁ חַיָּה הוּא שְׁמוֹ׃",
+      "transliterationPtBr": "vayitzer YHWH Elohim min-ha'adamah kol-chayat hasadeh ve'et kol-of hashamayim vayave el-ha'adam lir'ot mah-yiqra-lo vechol asher yiqra-lo ha'adam nefesh chayah hu shemo",
+      "directTranslation": "E YHWH Elohim moldou do solo todo animal do campo e toda ave dos céus, e os trouxe ao ser humano para ver como ele os chamaria; e tudo o que o ser humano chamou a cada ser vivente, esse foi o seu nome.",
+      "traditionalText": "Havendo, pois, o Senhor Deus formado da terra todo o animal do campo, e toda a ave dos céus, os trouxe a Adão, para este ver como lhes chamaria; e tudo o que Adão chamou a toda a alma vivente, isso foi o seu nome."
+    },
+    {
+      "number": 20,
+      "originalText": "וַיִּקְרָא הָאָדָם שֵׁמוֹת לְכָל־הַבְּהֵמָה וּלְעוֹף הַשָּׁמַיִם וּלְכֹל חַיַּת הַשָּׂדֶה וּלְאָדָם לֹא־מָצָא עֵזֶר כְּנֶגְדּוֹ׃",
+      "transliterationPtBr": "vayiqra ha'adam shemot lechol-habehemah ule'of hashamayim ulechol chayat hasadeh ule'adam lo-matza ezer kenegdo",
+      "directTranslation": "E o ser humano deu nomes a todo o rebanho, às aves dos céus e a todo animal do campo; mas para o ser humano não se encontrou um socorro correspondente diante dele.",
+      "traditionalText": "E Adão pôs os nomes a todo o gado, e às aves dos céus, e a todo o animal do campo; mas para o homem não se achava ajudadora idônea."
+    },
+    {
+      "number": 21,
+      "originalText": "וַיַּפֵּל יְהוָה אֱלֹהִים תַּרְדֵּמָה עַל־הָאָדָם וַיִּישָׁן וַיִּקַּח אַחַת מִצַּלְעֹתָיו וַיִּסְגֹּר בָּשָׂר תַּחְתֶּנָּה׃",
+      "transliterationPtBr": "vayapel YHWH Elohim tardemah al-ha'adam vayishan vayiqach achat mitzal'otav vayisgor basar tachtennah",
+      "directTranslation": "Então YHWH Elohim fez cair um sono profundo sobre o ser humano, e ele dormiu; e tomou uma de suas laterais e fechou com carne o seu lugar.",
+      "traditionalText": "Então o Senhor Deus fez cair um sono pesado sobre Adão, e este adormeceu; e tomou uma das suas costelas, e cerrou a carne em seu lugar;"
+    },
+    {
+      "number": 22,
+      "originalText": "וַיִּבֶן יְהוָה אֱלֹהִים אֶת־הַצֵּלָע אֲשֶׁר־לָקַח מִן־הָאָדָם לְאִשָּׁה וַיְבִאֶהָ אֶל־הָאָדָם׃",
+      "transliterationPtBr": "vayiven YHWH Elohim et-hatzela asher-laqach min-ha'adam le'ishah vayevi'eha el-ha'adam",
+      "directTranslation": "E YHWH Elohim edificou a lateral que tomara do ser humano em uma mulher e a trouxe ao ser humano.",
+      "traditionalText": "E da costela que o Senhor Deus tomou do homem, formou uma mulher, e trouxe-a a Adão."
+    },
+    {
+      "number": 23,
+      "originalText": "וַיֹּאמֶר הָאָדָם זֹאת הַפַּעַם עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי לְזֹאת יִקָּרֵא אִשָּׁה כִּי מֵאִישׁ לֻקֳחָה־זֹּאת׃",
+      "transliterationPtBr": "vayomer ha'adam zot hapa'am etzem me'atzamai uvasar mibsari lezot yiqare ishah ki me'ish luqochah-zot",
+      "directTranslation": "E disse o ser humano: \"Esta, enfim, é osso dos meus ossos e carne da minha carne; esta será chamada ishah (mulher), porque de ish (homem) foi tomada esta.\"",
+      "traditionalText": "E disse Adão: Esta é agora osso dos meus ossos, e carne da minha carne; esta será chamada mulher, porquanto do homem foi tomada."
+    },
+    {
+      "number": 24,
+      "originalText": "עַל־כֵּן יַעֲזָב־אִישׁ אֶת־אָבִיו וְאֶת־אִמּוֹ וְדָבַק בְּאִשְׁתּוֹ וְהָיוּ לְבָשָׂר אֶחָד׃",
+      "transliterationPtBr": "al-ken ya'azav-ish et-aviv ve'et-imo vedavaq be'ishto vehayu levasar echad",
+      "directTranslation": "Por isso deixa o homem seu pai e sua mãe, e se apega à sua mulher, e tornam-se uma só carne.",
+      "traditionalText": "Portanto deixará o homem o seu pai e a sua mãe, e apegar-se-á à sua mulher, e serão ambos uma carne."
+    },
+    {
+      "number": 25,
+      "originalText": "וַיִּהְיוּ שְׁנֵיהֶם עֲרוּמִּים הָאָדָם וְאִשְׁתּוֹ וְלֹא יִתְבֹּשָׁשׁוּ׃",
+      "transliterationPtBr": "vayihyu sheneihem arumim ha'adam ve'ishto velo yitboshashu",
+      "directTranslation": "E estavam ambos nus, o ser humano e sua mulher, e não se envergonhavam.",
+      "traditionalText": "E ambos estavam nus, o homem e a sua mulher; e não se envergonhavam."
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 2:1-25" },
+    { "sourceId": "almeida-1911", "locator": "Gn 2:1-25" },
+    { "sourceId": "alter-1996", "locator": "Gen 2" },
+    { "sourceId": "trible-1978", "locator": "pp. 72-104" },
+    { "sourceId": "walton-2009", "locator": "pp. 93-112" }
+  ]
+}
