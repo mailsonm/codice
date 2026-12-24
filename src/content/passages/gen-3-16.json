@@ -1,0 +1,60 @@
+{
+  "id": "GEN/3/16",
+  "dossierSlugs": ["genero-e-papel-da-mulher", "casamento-divorcio-e-familia"],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 3:16",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "אֶל־הָאִשָּׁה אָמַר הַרְבָּה אַרְבֶּה עִצְּבוֹנֵךְ וְהֵרֹנֵךְ בְּעֶצֶב תֵּלְדִי בָנִים וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ׃",
+  "transliterationPtBr": "el-ha'ishah amar harbah arbeh itzvonech veheronech be'etzev teldi vanim ve'el-ishech teshuqatech vehu yimshal-bach",
+  "directTranslation": "À mulher ele disse: \"Multiplicarei sobremaneira tua labuta e tua gravidez; com esforço darás à luz filhos; e para teu marido irá teu desejo, e ele exercerá domínio sobre ti.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E à mulher disse: Multiplicarei grandemente a tua dor, e a tua conceição; com dor darás à luz filhos; e o teu desejo será para o teu marido, e ele te dominará."
+  },
+  "comparisonSummary": "Dois pontos cruciais costumam ser distorcidos: primeiro, 'itzvonech' é a mesma palavra hebraica traduzida por labuta/fadiga no trabalho agrícola do homem em Gênesis 3:17 — não apenas 'dor' física; segundo, 'ele exercerá domínio sobre ti' descreve a distorção trágica do mundo quebrado, jamais o ideal original da criação (parceria igualitária em Gn 1:27 e 2:18).",
+  "historicalContext": "Como apontam estudos arqueológicos e antropológicos do Israel antigo (Carol Meyers), a subsistência agrária nas aldeias de montanha exigia intensa mão de obra feminina tanto no cultivo quanto na maternidade.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Traduções tradicionais tratam 'etzev' como dor do parto e alguns teólogos complementarianos leem 'domínio' como ordem normativa; estudiosos histórico-críticos leem o versículo como diagnóstico descritivo do patriarcado após a ruptura.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/2/18", "GEN/2/21-23", "EPH/5/21-22"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "itzvonech",
+      "surfacePtBr": "tua labuta",
+      "originalScript": "עִצְּבוֹנֵךְ",
+      "transliteration": "itzvonech",
+      "language": "hebraico",
+      "literalMeaning": "teu trabalho árduo, tua fadiga/labuta",
+      "philologicalFacts": "O substantivo עִצָּבוֹן (itzavon) aparece apenas três vezes na Bíblia Hebraica: Gn 3:16 (mulher), Gn 3:17 (homem no solo) e Gn 5:29 (trabalho humano em geral).",
+      "scholarlyAnalysis": "Carol Meyers demonstra que a expressão 'tua labuta e tua gravidez' funciona como hendíade para o pesado fardo cotidiano das mulheres agricultoras no Israel antigo.",
+      "bibliography": [
+        { "sourceId": "meyers-2013", "locator": "pp. 81-102" },
+        { "sourceId": "alter-1996", "locator": "Gen 3:16" }
+      ]
+    },
+    {
+      "id": "yimshal-bach",
+      "surfacePtBr": "ele exercerá domínio sobre ti",
+      "originalScript": "וְהוּא יִמְשָׁל־בָּךְ",
+      "transliteration": "vehu yimshal-bach",
+      "language": "hebraico",
+      "literalMeaning": "e ele governará/dominará sobre ti",
+      "philologicalFacts": "Forma imperfeita do verbo משל (mashal, 'governar/exercer poder sobre'). No contexto dos oráculos de juízo (vv. 14-19), anuncia uma consequência lamentável, não um mandamento ético.",
+      "scholarlyAnalysis": "Phyllis Trible destaca que usar Gn 3:16 para justificar submissão feminina é confundir a maldição pós-ruptura com a bênção criacional de Gn 1–2.",
+      "bibliography": [
+        { "sourceId": "trible-1978", "locator": "pp. 126-135" },
+        { "sourceId": "meyers-2013", "locator": "pp. 95-102" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 3:16" },
+    { "sourceId": "almeida-1911", "locator": "Gn 3:16" },
+    { "sourceId": "trible-1978", "locator": "pp. 126-135" },
+    { "sourceId": "meyers-2013", "locator": "pp. 81-102" },
+    { "sourceId": "alter-1996", "locator": "Gen 3:16" }
+  ]
+}

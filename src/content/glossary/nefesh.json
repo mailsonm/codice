@@ -1,0 +1,19 @@
+{
+  "slug": "nefesh",
+  "term": "Nefesh",
+  "originalScript": "נֶפֶשׁ",
+  "transliteration": "nefesh",
+  "language": "hebraico",
+  "traditionalRendering": "alma",
+  "directSense": "ser vivente, criatura que respira, pessoa inteira",
+  "philologicalFacts": "Originalmente ligada à garganta, à respiração e ao apetite. Em Gênesis 1–2, 'nefesh chayah' é usada igualmente para animais e seres humanos.",
+  "misconceptionHistory": "Sob influência da filosofia grega (platonismo) e da Septuaginta/Vulgata (psychē/anima), 'alma' passou a soar como substância imortal separada do corpo — conceito estranho ao hebraico clássico de Gênesis.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["GEN/2/7", "PSA/16/10"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "נֶפֶשׁ" },
+    { "sourceId": "johnston-2002", "locator": "pp. 12-34" }
+  ]
+}

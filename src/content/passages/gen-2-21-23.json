@@ -1,0 +1,48 @@
+{
+  "id": "GEN/2/21-23",
+  "dossierSlugs": ["genero-e-papel-da-mulher"],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 2:21-23",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיַּפֵּל יְהוָה אֱלֹהִים תַּרְדֵּמָה עַל־הָאָדָם וַיִּישָׁן וַיִּקַּח אַחַת מִצַּלְעֹתָיו וַיִּסְגֹּר בָּשָׂר תַּחְתֶּנָּה׃ וַיִּבֶן יְהוָה אֱלֹהִים אֶת־הַצֵּלָע אֲשֶׁר־לָקַח מִן־הָאָדָם לְאִשָּׁה וַיְבִאֶהָ אֶל־הָאָדָם׃",
+  "transliterationPtBr": "vayapel YHWH Elohim tardemah al-ha'adam vayishan vayiqach achat mitzal'otav vayisgor basar tachtennah; vayiven YHWH Elohim et-hatzela asher-laqach min-ha'adam le'ishah vayevi'eha el-ha'adam",
+  "directTranslation": "Então YHWH Elohim fez cair um sono profundo sobre o ser humano, e ele dormiu; e tomou uma de suas laterais e fechou com carne o seu lugar. E YHWH Elohim edificou a lateral que tomara do ser humano em uma mulher e a trouxe ao ser humano.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Então o Senhor Deus fez cair um sono pesado sobre Adão, e este adormeceu; e tomou uma das suas costelas, e cerrou a carne em seu lugar; E da costela que o Senhor Deus tomou do homem, formou uma mulher, e trouxe-a a Adão."
+  },
+  "comparisonSummary": "A tradução tradicional 'costela' consolidou a imagem cultural de que a mulher veio de um pequeno osso secundário. Em cerca de 40 outras ocorrências na Bíblia Hebraica, porém, 'tsela' significa 'lado', 'lateral' ou 'metade estrutural' (como os lados da Arca, do Tabernáculo e de montanhas) — enfatizando igualdade de substância e origem.",
+  "historicalContext": "O verbo 'banah' (edificar/construir) é um termo arquitetônico solene. Só após essa divisão lateral do ser humano indiferenciado (ha'adam) é que o texto introduz os nomes sexualmente distintos 'ishah' (mulher) e 'ish' (homem) no versículo 23.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Alguns léxicos ainda listam 'costela' como sentido anatômico possível especificamente em Gn 2:21-22, mas hebraístas como Trible e Alter destacam que o uso bíblico esmagador de tsela é 'lado/lateral'.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/2/18", "GEN/3/16"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "tsela",
+      "surfacePtBr": "uma de suas laterais",
+      "originalScript": "אַחַת מִצַּלְעֹתָיו",
+      "transliteration": "achat mitzal'otav",
+      "language": "hebraico",
+      "literalMeaning": "um dos seus lados / uma de suas laterais",
+      "philologicalFacts": "Substantivo feminino צֵלָע (tsela), amplamente atestado em Êxodo 25:12, 26:20 e 1 Reis 6:5 para descrever as paredes ou faces laterais de estruturas sagradas.",
+      "scholarlyAnalysis": "Phyllis Trible e Robert Alter mostram que ler tsela como 'lado' harmoniza com ezer kenegdo ('socorro correspondente diante dele'), reforçando parceria e simetria.",
+      "glossarySlug": "tsela",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "צֵלָע" },
+        { "sourceId": "trible-1978", "locator": "pp. 94-102" },
+        { "sourceId": "alter-1996", "locator": "Gen 2:21-23" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 2:21-23" },
+    { "sourceId": "almeida-1911", "locator": "Gn 2:21-23" },
+    { "sourceId": "halot-2000", "locator": "צֵלָע" },
+    { "sourceId": "trible-1978", "locator": "pp. 94-102" },
+    { "sourceId": "alter-1996", "locator": "Gen 2:21-23" }
+  ]
+}

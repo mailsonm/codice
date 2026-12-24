@@ -1,0 +1,60 @@
+{
+  "id": "GEN/1/26-28",
+  "dossierSlugs": ["ciencia-criacao-e-cosmologia-antiga"],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 1:26-28",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיֹּאמֶר אֱלֹהִים נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבַבְּהֵמָה וּבְכָל־הָאָרֶץ׃ וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם׃",
+  "transliterationPtBr": "vayomer Elohim na'aseh adam betzalmenu kidmutenu veyirdu vidgat hayam uve'of hashamayim uvabehemah uvechol-ha'aretz; vayivra Elohim et-ha'adam betzalmo betzelem Elohim bara oto zachar uneqevah bara otam",
+  "directTranslation": "E disse Deus: \"Façamos o ser humano à nossa imagem, conforme nossa semelhança; e exerçam eles domínio sobre os peixes do mar, sobre as aves dos céus, sobre o rebanho e sobre toda a terra.\" E criou Deus o ser humano à sua imagem; à imagem de Deus o criou; macho e fêmea os criou.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E disse Deus: Façamos o homem à nossa imagem, conforme a nossa semelhança; e domine sobre os peixes do mar, e sobre as aves dos céus, e sobre o gado, e sobre toda a terra. E criou Deus o homem à sua imagem; à imagem de Deus o criou; homem e mulher os criou."
+  },
+  "comparisonSummary": "Dois equívocos recorrentes marcam este trecho: ler o plural 'façamos' (na'aseh) como prova direta da doutrina cristã tardia da Trindade e usar 'domínio/sujeitar' como licença para exploração predatória da natureza. No contexto do Antigo Oriente Próximo, o plural evoca o conselho divino celestial (Sl 82; Is 6:8) e ser 'imagem de Deus' (tselem) significa representar o cuidado real sobre a terra (cf. Gn 2:15).",
+  "historicalContext": "Na Mesopotâmia e no Egito, apenas o rei era chamado 'imagem do deus' — seu representante vivo encarregado de manter ordem e justiça. Gênesis 1 democratiza essa linguagem: toda a humanidade, macho e fêmea em igualdade, porta a imagem divina como guardiã da criação.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Estudiosos do hebraico veem em 'na'aseh' referência ao conselho celestial ou plural de deliberação majestática; leituras confessionais trinitárias pertencem à recepção teológica cristã posterior.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/1/1-2", "GEN/2/18"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "naaseh-tselem",
+      "surfacePtBr": "Façamos",
+      "originalScript": "נַעֲשֶׂה",
+      "transliteration": "na'aseh",
+      "language": "hebraico",
+      "literalMeaning": "façamos (coortativo plural)",
+      "philologicalFacts": "Primeira pessoa plural de asah ('fazer'). Em textos israelitas como 1 Reis 22:19, Isaías 6:8 e Salmos 82:1, Deus dialoga no plural com uma corte ou assembleia celestial.",
+      "scholarlyAnalysis": "Mark Smith e Robert Alter destacam que projetar formulações teológicas do século IV d.C. sobre um poema hebraico do período exílico/pós-exílico apaga a imaginação literária do Antigo Oriente Próximo.",
+      "bibliography": [
+        { "sourceId": "smith-2010", "locator": "pp. 105-120" },
+        { "sourceId": "alter-1996", "locator": "Gen 1:26" }
+      ]
+    },
+    {
+      "id": "tselem-elohim",
+      "surfacePtBr": "imagem de Deus",
+      "originalScript": "צֶלֶם אֱלֹהִים",
+      "transliteration": "tselem Elohim",
+      "language": "hebraico",
+      "literalMeaning": "estátua ou representante visível de Deus",
+      "philologicalFacts": "Na Bíblia Hebraica, tselem frequentemente designa estátuas ou efígies colocadas em templos e territórios para indicar a presença soberana de um rei ou divindade.",
+      "scholarlyAnalysis": "John Walton argumenta que o 'domínio' associado a tselem não autoriza destruição ecológica, mas responsabilidade administrativa de zelar pelo santuário cósmico.",
+      "bibliography": [
+        { "sourceId": "walton-2009", "locator": "pp. 68-75" },
+        { "sourceId": "alter-1996", "locator": "Gen 1:27" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 1:26-28" },
+    { "sourceId": "almeida-1911", "locator": "Gn 1:26-28" },
+    { "sourceId": "walton-2009", "locator": "pp. 68-75" },
+    { "sourceId": "smith-2010", "locator": "pp. 105-120" },
+    { "sourceId": "alter-1996", "locator": "Gen 1:26-28" }
+  ]
+}

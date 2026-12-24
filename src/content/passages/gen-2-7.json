@@ -1,0 +1,46 @@
+{
+  "id": "GEN/2/7",
+  "dossierSlugs": ["inferno-julgamento-e-pos-vida"],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 2:7",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיִּיצֶר יְהוָה אֱלֹהִים אֶת־הָאָדָם עָפָר מִן־הָאֲדָמָה וַיִּפַּח בְּאַפָּיו נִשְׁמַת חַיִּים וַיְהִי הָאָדָם לְנֶפֶשׁ חַיָּה׃",
+  "transliterationPtBr": "vayitzer YHWH Elohim et-ha'adam afar min-ha'adamah vayipach be'apav nishmat chayim vayehi ha'adam lenefesh chayah",
+  "directTranslation": "Então YHWH Elohim moldou o ser humano, pó do solo, e soprou em suas narinas o sopro de vida; e o ser humano tornou-se um ser vivente.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E formou o Senhor Deus o homem do pó da terra, e soprou em suas narinas o fôlego da vida; e o homem foi feito alma vivente."
+  },
+  "comparisonSummary": "A tradução 'alma vivente' induz o leitor moderno a projetar a ideia grega platônica de uma alma imortal aprisionada no corpo. No hebraico, porém, 'nefesh chayah' significa simplesmente 'ser vivente' ou 'criatura que respira' — exatamente a mesma expressão aplicada aos animais em Gênesis 1:20, 21, 24 e 2:19.",
+  "historicalContext": "O pensamento hebraico antigo era integrado e unitário, não dualista. O ser humano não 'possui' uma alma separada do corpo: ele 'é' uma nefesh viva quando o barro (adamah) recebe o sopro vital (neshamah/ruach).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["PSA/16/10"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "nefesh-chayah",
+      "surfacePtBr": "um ser vivente",
+      "originalScript": "נֶפֶשׁ חַיָּה",
+      "transliteration": "nefesh chayah",
+      "language": "hebraico",
+      "literalMeaning": "garganta/respiração viva; criatura vivente",
+      "philologicalFacts": "Ocorre tanto para humanos (Gn 2:7) quanto para animais marinhos e terrestres (Gn 1:20, 21, 24; 2:19). A raiz de nefesh liga-se literalmente à garganta, ao apetite e ao fôlego.",
+      "scholarlyAnalysis": "Philip Johnston destaca que, no Antigo Testamento, 'alma' jamais designa uma entidade desencarnada que sobrevive consciente após a morte em oposição ao corpo.",
+      "glossarySlug": "nefesh",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "נֶפֶשׁ" },
+        { "sourceId": "johnston-2002", "locator": "pp. 12-34" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 2:7" },
+    { "sourceId": "almeida-1911", "locator": "Gn 2:7" },
+    { "sourceId": "halot-2000", "locator": "נֶפֶשׁ" },
+    { "sourceId": "johnston-2002", "locator": "pp. 12-34" },
+    { "sourceId": "alter-1996", "locator": "Gen 2:7" }
+  ]
+}

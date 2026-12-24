@@ -1,0 +1,46 @@
+{
+  "id": "GEN/3/1",
+  "dossierSlugs": ["inferno-julgamento-e-pos-vida"],
+  "bookTitlePtBr": "Gênesis",
+  "referenceLabel": "Gênesis 3:1",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וְהַנָּחָשׁ הָיָה עָרוּם מִכֹּל חַיַּת הַשָּׂדֶה אֲשֶׁר עָשָׂה יְהוָה אֱלֹהִים וַיֹּאמֶר אֶל־הָאִשָּׁה אַף כִּי־אָמַר אֱלֹהִים לֹא תֹאכְלוּ מִכֹּל עֵץ הַגָּן׃",
+  "transliterationPtBr": "vehanachash hayah arum mikol chayat hasadeh asher asah YHWH Elohim vayomer el-ha'ishah af ki-amar Elohim lo tochlu mikol etz hagan",
+  "directTranslation": "Ora, a serpente era a mais astuta de todos os animais do campo que YHWH Elohim fizera. E ela disse à mulher: \"É verdade que Deus disse: não comereis de nenhuma árvore do jardim?\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Ora, a serpente era mais astuta que todas as alimárias do campo que o Senhor Deus tinha feito. E esta disse à mulher: É assim que Deus disse: Não comereis de toda a árvore do jardim?"
+  },
+  "comparisonSummary": "Na tradição popular, presume-se que Gênesis 3 descreva Satanás disfarçado de cobra. No texto hebraico, porém, não há nenhuma menção ao Diabo, a anjos caídos ou à 'queda cósmica': 'hanachash' (a serpente) é apresentada explicitamente como um animal do campo criado por Deus, abrindo um jogo literário entre 'arum' (astuta) e 'arumim' (nus, em Gn 2:25).",
+  "historicalContext": "A identificação da serpente do Éden com Satanás ou o Diabo é um desenvolvimento interpretativo séculos posterior, atestado apenas na literatura judaica tardia (Sabedoria 2:24) e no cristianismo primitivo (Apocalipse 12:9; 20:2).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/1/1-2"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hanachash-arum",
+      "surfacePtBr": "a serpente era a mais astuta",
+      "originalScript": "וְהַנָּחָשׁ הָיָה עָרוּם",
+      "transliteration": "vehanachash hayah arum",
+      "language": "hebraico",
+      "literalMeaning": "e a serpente era astuta/sagaz",
+      "philologicalFacts": "O adjetivo עָרוּם (arum, 'astuto/perspicaz') ecoa diretamente עֲרוּמִּים (arumim, 'nus') do versículo anterior (Gn 2:25), ligando nudez inocente e astúcia ambígua.",
+      "scholarlyAnalysis": "Alter, Trible e Bernstein ressaltam que ler Satanás dentro de Gênesis 3 é um caso clássico de anacronismo teológico ausente do texto hebraico original.",
+      "bibliography": [
+        { "sourceId": "alter-1996", "locator": "Gen 3:1" },
+        { "sourceId": "bernstein-1993", "locator": "pp. 178-190" },
+        { "sourceId": "trible-1978", "locator": "pp. 108-115" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 3:1" },
+    { "sourceId": "almeida-1911", "locator": "Gn 3:1" },
+    { "sourceId": "alter-1996", "locator": "Gen 3:1" },
+    { "sourceId": "bernstein-1993", "locator": "pp. 178-190" },
+    { "sourceId": "trible-1978", "locator": "pp. 108-115" }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "tsela",
+  "term": "Tsela",
+  "originalScript": "צֵלָע",
+  "transliteration": "tsela",
+  "language": "hebraico",
+  "traditionalRendering": "costela",
+  "directSense": "lado, lateral ou metade estrutural",
+  "philologicalFacts": "Substantivo feminino usado cerca de 40 vezes na Bíblia Hebraica para designar paredes laterais, lados da Arca, do Tabernáculo e encostas de montanhas.",
+  "misconceptionHistory": "Traduzir tsela por 'costela' apenas em Gênesis 2:21-22 reforçou séculos de imaginário sobre a mulher como parte menor ou secundária do homem, ocultando o sentido de parceria lateral e igualdade.",
+  "consensusLevel": "leitura-majoritaria",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["GEN/2/21-23"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "צֵלָע" },
+    { "sourceId": "trible-1978", "locator": "pp. 94-102" },
+    { "sourceId": "alter-1996", "locator": "Gen 2:21-23" }
+  ]
+}
