@@ -1,7 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { validateCorpusIntegrity } from '../src/domain/integrity.js';
 import { ChapterSchema } from '../src/domain/schemas.js';
-import { groupChaptersByBook, toRoman } from '../src/lib/presentation.js';
+import {
+  findChapterContextForPassage,
+  groupChaptersByBook,
+  toRoman,
+} from '../src/lib/presentation.js';
 
 function makeValidChapter() {
   return {
@@ -123,5 +127,16 @@ describe('Presentation helpers (toRoman & groupChaptersByBook)', () => {
     expect(groups[0]?.totalVerses).toBe(3);
     expect(groups[1]?.book).toBe('PHM');
     expect(groups[1]?.totalVerses).toBe(2);
+  });
+
+  it('finds chapter context for a linked passage and returns null when unlinked', () => {
+    const phm1 = ChapterSchema.parse(makeValidChapter());
+    expect(findChapterContextForPassage('PHM/1/15-16', [phm1])).toEqual({
+      chapterSlug: 'phm-1',
+      bookTitlePtBr: 'Filemom',
+      chapterNumber: 1,
+      verseNumber: 2,
+    });
+    expect(findChapterContextForPassage('GEN/1/1-2', [phm1])).toBeNull();
   });
 });

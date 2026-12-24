@@ -5,8 +5,12 @@ import {
   formatComparisonShareText,
 } from '../domain/comparison';
 import type { BibliographySource, Dossier, Passage } from '../domain/schemas';
-import { getDossierPath, getPassagePath } from '../domain/url';
-import { formatBibliographyRef, getLanguageMeta } from '../lib/presentation';
+import { getChapterPath, getDossierPath, getPassagePath } from '../domain/url';
+import {
+  formatBibliographyRef,
+  getLanguageMeta,
+  type ChapterPassageContext,
+} from '../lib/presentation';
 import ConsensusBadge from './ConsensusBadge.astro';
 import ResearcherDrawer from './ResearcherDrawer.astro';
 
@@ -15,9 +19,11 @@ interface Props {
   canonicalUrl: string;
   dossierMap: Map<string, Dossier>;
   sourceMap: Map<string, BibliographySource>;
+  chapterContext?: ChapterPassageContext | null;
 }
 
-const { passage, canonicalUrl, dossierMap, sourceMap } = Astro.props;
+const { passage, canonicalUrl, dossierMap, sourceMap, chapterContext = null } =
+  Astro.props;
 const base = import.meta.env.BASE_URL;
 const { isRtl, langCode, scriptClass } = getLanguageMeta(passage.language);
 
@@ -32,6 +38,19 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
   <div class="codex-page codex-page--left">
     <header style="margin-bottom: 1.25rem;">
       <p class="pill-row">
+        {
+          chapterContext && (
+            <a
+              class="btn"
+              href={`${getChapterPath(chapterContext.chapterSlug, base)}#v-${chapterContext.verseNumber}`}
+              data-nav-dir="prev"
+              data-return-reading
+              data-chapter-label={`${chapterContext.bookTitlePtBr} ${chapterContext.chapterNumber}`}
+            >
+              ← Ler no capítulo ({chapterContext.bookTitlePtBr} {chapterContext.chapterNumber}:{chapterContext.verseNumber})
+            </a>
+          )
+        }
         {
           passage.dossierSlugs.map((slug) => {
             const dossier = dossierMap.get(slug);
@@ -223,4 +242,21 @@ const shareText = formatComparisonShareText(passage, canonicalUrl);
 
 <script>
   import '../scripts/passage-reader';
+
+  const returnLink = document.querySelector<HTMLAnchorElement>('[data-return-reading]');
+  if (returnLink) {
+    const params = new URLSearchParams(window.location.search);
+    const from = params.get('from');
+    const verse = params.get('v');
+    if (from && /^[a-z0-9-]+$/.test(from) && verse && /^\d+$/.test(verse)) {
+      const url = new URL(returnLink.href, window.location.origin);
+      url.hash = `v-${verse}`;
+      returnLink.href = `${url.pathname}${url.hash}`;
+      const label = returnLink.dataset.chapterLabel ?? '';
+      returnLink.textContent = label
+        ? `← Voltar à leitura (${label}:${verse})`
+        : `← Voltar à leitura (v. ${verse})`;
+      returnLink.classList.add('btn-primary');
+    }
+  }
 </script>

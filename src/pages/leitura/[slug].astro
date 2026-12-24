@@ -52,7 +52,7 @@ const { isRtl, langCode, scriptClass } = getLanguageMeta(chapter.language);
                   <a
                     class="pill pill--majority"
                     style="text-decoration: none; font-family: var(--font-sans); font-size: 0.72rem;"
-                    href={getPassagePath(verse.criticalStudyId, base)}
+                    href={`${getPassagePath(verse.criticalStudyId, base)}?from=${chapter.slug}&v=${verse.number}`}
                   >
                     Ver estudo crítico →
                   </a>

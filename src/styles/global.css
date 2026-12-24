@@ -1056,3 +1056,14 @@ dialog.researcher-dialog::backdrop {
 .book-group-section:last-child {
   margin-bottom: 0;
 }
+
+.biblical-text[id^='v-'] {
+  scroll-margin-top: 5.5rem;
+}
+
+.biblical-text[id^='v-']:target {
+  background: var(--accent-highlight);
+  border-radius: var(--radius-sm);
+  padding: 0.2rem 0.45rem;
+  margin-inline: -0.45rem;
+}

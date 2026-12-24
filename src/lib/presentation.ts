@@ -92,3 +92,28 @@ export function groupChaptersByBook(chapters: Chapter[]): BookChapterGroup[] {
   }
   return Array.from(groups.values());
 }
+
+export interface ChapterPassageContext {
+  chapterSlug: string;
+  bookTitlePtBr: string;
+  chapterNumber: number;
+  verseNumber: number;
+}
+
+export function findChapterContextForPassage(
+  passageId: string,
+  chapters: Chapter[],
+): ChapterPassageContext | null {
+  for (const chapter of chapters) {
+    const match = chapter.verses.find((v) => v.criticalStudyId === passageId);
+    if (match) {
+      return {
+        chapterSlug: chapter.slug,
+        bookTitlePtBr: chapter.bookTitlePtBr,
+        chapterNumber: chapter.chapter,
+        verseNumber: match.number,
+      };
+    }
+  }
+  return null;
+}
