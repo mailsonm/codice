@@ -1,0 +1,45 @@
+{
+  "id": "1CO/7/15",
+  "dossierSlugs": ["casamento-divorcio-e-familia"],
+  "bookTitlePtBr": "1 Coríntios",
+  "referenceLabel": "1 Coríntios 7:15",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "εἰ δὲ ὁ ἄπιστος χωρίζεται, χωριζέσθω· οὐ δεδούλωται ὁ ἀδελφὸς ἢ ἡ ἀδελφὴ ἐν τοῖς τοιούτοις· ἐν δὲ εἰρήνῃ κέκληκεν ὑμᾶς ὁ θεός.",
+  "transliterationPtBr": "ei de ho apistos chōrizetai, chōrizesthō; ou dedoulōtai ho adelphos ē hē adelphē en tois toioutois; en de eirēnē keklēken hymas ho theos.",
+  "directTranslation": "Mas se o cônjuge que não compartilha da fé se separa, que se separe; não está escravizado o irmão ou a irmã em tais situações; pois Deus vos chamou para a paz.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Mas, se o descrente se apartar, aparte-se; porque neste caso o irmão, ou irmã, não está sujeito à servidão; mas Deus chamou-nos para a paz."
+  },
+  "comparisonSummary": "O verbo grego 'dedoulōtai' (perfeito passivo de douloō, 'escravizar') é muito mais forte do que um simples 'sujeito'. Paulo afirma de forma simétrica que tanto o homem ('irmão') quanto a mulher ('irmã') estão livres de servidão conjugal quando há abandono ou ruptura de paz.",
+  "historicalContext": "Em Corinto, famílias mistas enfrentavam tensões religiosas e civis. Notavelmente, em todo o capítulo 7, Paulo aplica rigorosa simetria entre marido e esposa — algo raro no direito romano e judaico tradicional.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MAT/19/9"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "ou-dedoulotai",
+      "surfacePtBr": "não está escravizado",
+      "originalScript": "οὐ δεδούλωται",
+      "transliteration": "ou dedoulōtai",
+      "language": "grego",
+      "literalMeaning": "não foi nem permanece escravizado/acorrentado",
+      "philologicalFacts": "Perfeito passivo de douloō (da mesma raiz de doulos, 'escravo'). Indica que o vínculo não se impõe como cativeiro quando a paz e o acordo mútuo são rompidos.",
+      "scholarlyAnalysis": "Anthony Thiselton e Craig Keener argumentam que a frase de Paulo garante proteção, dignidade e liberdade de consciência para que o cônjuge abandonado não viva sob coerção.",
+      "glossarySlug": "doulos",
+      "bibliography": [
+        { "sourceId": "thiselton-2000", "locator": "1 Cor 7:15" },
+        { "sourceId": "keener-1991", "locator": "pp. 50-67" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "1 Cor 7:15" },
+    { "sourceId": "almeida-1911", "locator": "1 Co 7:15" },
+    { "sourceId": "thiselton-2000", "locator": "1 Cor 7:15" },
+    { "sourceId": "keener-1991", "locator": "pp. 50-67" }
+  ]
+}

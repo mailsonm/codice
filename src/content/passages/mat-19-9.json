@@ -1,0 +1,47 @@
+{
+  "id": "MAT/19/9",
+  "dossierSlugs": ["casamento-divorcio-e-familia"],
+  "bookTitlePtBr": "Mateus",
+  "referenceLabel": "Mateus 19:9",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "λέγω δὲ ὑμῖν ὅτι ὃς ἂν ἀπολύσῃ τὴν γυναῖκα αὐτοῦ μὴ ἐπὶ πορνείᾳ καὶ γαμήσῃ ἄλλην μοιχᾶται.",
+  "transliterationPtBr": "legō de hymin hoti hos an apolysē tēn gynaika autou mē epi porneia kai gamēsē allēn moichatai.",
+  "directTranslation": "Eu, porém, vos digo: quem despedir sua mulher, exceto por causa de infidelidade ou abuso sexual grave, e se casar com outra, comete adultério.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Eu vos digo, porém, que qualquer que repudiar sua mulher, não sendo por causa de fornicação, e casar com outra, comete adultério; e o que casar com a repudiada também comete adultério."
+  },
+  "comparisonSummary": "O termo 'fornicação' (Almeida 1911) obscurece o debate jurídico judaico do século I sobre Deuteronômio 24:1. Naquela época, a escola de Hillel permitia que maridos descartassem esposas por 'qualquer motivo' (até queimar a comida). Jesus intervém para proteger a mulher contra o abandono arbitrário, e Mateus registra a exceção explícita em casos de porneia.",
+  "historicalContext": "No direito romano e judaico antigo, o divórcio unilateral masculino frequentemente lançava a mulher na pobreza absoluta. O ensino de Jesus no contexto de Mateus 19:3-9 funciona como defesa contra a descartabilidade conjugal.",
+  "consensusLevel": "leitura-majoritaria",
+  "divergences": "Estudiosos debatem a extensão precisa de 'porneia' em Mateus (adultério, incesto conforme Lv 18, ou quebra grave de fidelidade), mas concordam que o contexto imediato é a disputa entre Hillel e Shamai sobre repúdio trivial.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["1CO/7/15", "MAL/2/16"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "porneia",
+      "surfacePtBr": "infidelidade ou abuso sexual grave",
+      "originalScript": "πορνείᾳ",
+      "transliteration": "porneia",
+      "language": "grego",
+      "literalMeaning": "transgressão sexual grave, prostituição ou infidelidade",
+      "philologicalFacts": "Termo amplo no grego koiné que abrange desde adultério e exploração sexual até uniões ilícitas definidas no código de santidade de Levítico 18.",
+      "scholarlyAnalysis": "Craig Keener e Davies-Allison mostram que, ao contrastar com o debate 'por qualquer motivo' (kata pasan aitian, Mt 19:3), Mateus recusa tanto a facilidade arbitrária masculina quanto uma rigidez cega que ignore violações graves.",
+      "glossarySlug": "porneia",
+      "bibliography": [
+        { "sourceId": "bdag-2000", "locator": "πορνεία" },
+        { "sourceId": "keener-1991", "locator": "pp. 26-49" },
+        { "sourceId": "davies-allison-1988", "locator": "Matt 19:9" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Matt 19:9" },
+    { "sourceId": "almeida-1911", "locator": "Mt 19:9" },
+    { "sourceId": "davies-allison-1988", "locator": "Matt 19:9" },
+    { "sourceId": "keener-1991", "locator": "pp. 26-49" }
+  ]
+}

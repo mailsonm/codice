@@ -3,18 +3,19 @@ import { buildSearchIndex } from '../src/domain/search.js';
 import { clearCorpusCache, loadValidatedCorpus } from '../src/lib/content-loader.js';
 
 describe('SEAM-08: real corpus validation gate', () => {
-  it('loads and validates the entire real corpus with Wave 3B exact counts', () => {
+  it('loads and validates the entire real corpus with Wave 3C exact counts', () => {
     clearCorpusCache();
     const corpus = loadValidatedCorpus();
 
-    expect(corpus.dossiers).toHaveLength(11);
-    expect(corpus.passages).toHaveLength(45);
-    expect(corpus.glossary).toHaveLength(32);
-    expect(corpus.chapters).toHaveLength(3);
+    expect(corpus.dossiers).toHaveLength(12);
+    expect(corpus.passages).toHaveLength(49);
+    expect(corpus.glossary).toHaveLength(35);
+    expect(corpus.chapters).toHaveLength(4);
     expect(corpus.chapterMap.get('gen-1')?.verses).toHaveLength(31);
     expect(corpus.chapterMap.get('gen-2')?.verses).toHaveLength(25);
+    expect(corpus.chapterMap.get('gen-3')?.verses).toHaveLength(24);
     expect(corpus.chapterMap.get('phm-1')?.verses).toHaveLength(25);
-    expect(corpus.bibliography.length).toBeGreaterThanOrEqual(61);
+    expect(corpus.bibliography.length).toBeGreaterThanOrEqual(66);
   });
 
   it('builds a search index covering all dossiers, passages, glossary entries, and chapters', () => {

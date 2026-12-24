@@ -1,0 +1,20 @@
+{
+  "slug": "hypotasso",
+  "term": "Hypotasso",
+  "originalScript": "ὑποτάσσω",
+  "transliteration": "hypotassō",
+  "language": "grego",
+  "traditionalRendering": "sujeitar-se / obedecer",
+  "directSense": "alinhar-se ou dispor-se voluntariamente ao serviço mútuo",
+  "philologicalFacts": "Na voz média/passiva com o pronome recíproco allēlois (Ef 5:21), expressa mutualidade e consideração voluntária entre iguais, não dominação forçada.",
+  "misconceptionHistory": "A inserção tardia de um verbo e um ponto final no versículo 22 separou a instrução às esposas do princípio de submissão mútua do versículo 21, reforçando leituras hierárquicas rígidas.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["EPH/5/21-22", "ROM/13/1-7"],
+  "bibliography": [
+    { "sourceId": "bdag-2000", "locator": "ὑποτάσσω" },
+    { "sourceId": "lincoln-1990", "locator": "Eph 5:21-22" },
+    { "sourceId": "hoehner-2002", "locator": "Eph 5:21-22" }
+  ]
+}

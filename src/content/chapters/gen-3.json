@@ -1,0 +1,188 @@
+{
+  "slug": "gen-3",
+  "book": "GEN",
+  "chapter": 3,
+  "bookTitlePtBr": "Gênesis",
+  "title": "Gênesis 3 — A Serpente, o Conhecimento e a Ruptura",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Gênesis 3 (24 versículos), encerrando o bloco inicial Gênesis 1–3. O texto hebraico abre com um jogo de palavras entre 'arum' (astuta, v. 1) e 'arumim' (nus, 2:25), e não usa a expressão 'pecado original' nem identifica a serpente como Satanás — interpretações surgidas séculos depois na literatura judaica tardia e cristã.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וְהַנָּחָשׁ הָיָה עָרוּם מִכֹּל חַיַּת הַשָּׂדֶה אֲשֶׁר עָשָׂה יְהוָה אֱלֹהִים וַיֹּאמֶר אֶל־הָאִשָּׁה אַף כִּי־אָמַר אֱלֹהִים לֹא תֹאכְלוּ מִכֹּל עֵץ הַגָּן׃",
+      "transliterationPtBr": "vehanachash hayah arum mikol chayat hasadeh asher asah YHWH Elohim vayomer el-ha'ishah af ki-amar Elohim lo tochlu mikol etz hagan",
+      "directTranslation": "Ora, a serpente era a mais astuta de todos os animais do campo que YHWH Elohim fizera. E ela disse à mulher: \"É verdade que Deus disse: não comereis de nenhuma árvore do jardim?\"",
+      "traditionalText": "Ora, a serpente era mais astuta que todas as alimárias do campo que o Senhor Deus tinha feito. E esta disse à mulher: É assim que Deus disse: Não comereis de toda a árvore do jardim?"
+    },
+    {
+      "number": 2,
+      "originalText": "וַתֹּאמֶר הָאִשָּׁה אֶל־הַנָּחָשׁ מִפְּרִי עֵץ־הַגָּן נֹאכֵל׃",
+      "transliterationPtBr": "vatomer ha'ishah el-hanachash miperi etz-hagan nochel",
+      "directTranslation": "E disse a mulher à serpente: \"Do fruto das árvores do jardim podemos comer;",
+      "traditionalText": "E disse a mulher à serpente: Do fruto das árvores do jardim comeremos,"
+    },
+    {
+      "number": 3,
+      "originalText": "וּמִפְּרִי הָעֵץ אֲשֶׁר בְּתוֹךְ־הַגָּן אָמַר אֱלֹהִים לֹא תֹאכְלוּ מִמֶּנּוּ וְלֹא תִגְּעוּ בּוֹ פֶּן־תְּמֻתוּן׃",
+      "transliterationPtBr": "umiperi ha'etz asher betoch-hagan amar Elohim lo tochlu mimenu velo tig'u bo pen-temutun",
+      "directTranslation": "mas do fruto da árvore que está no meio do jardim Deus disse: 'Não comereis dele, nem tocareis nele, para que não morrais.'\"",
+      "traditionalText": "Mas do fruto da árvore que está no meio do jardim, disse Deus: Não comereis dele, nem nele tocareis para que não morrais."
+    },
+    {
+      "number": 4,
+      "originalText": "וַיֹּאמֶר הַנָּחָשׁ אֶל־הָאִשָּׁה לֹא־מוֹת תְּמֻתוּן׃",
+      "transliterationPtBr": "vayomer hanachash el-ha'ishah lo-mot temutun",
+      "directTranslation": "E disse a serpente à mulher: \"Certamente não morrereis!",
+      "traditionalText": "Então a serpente disse à mulher: Certamente não morrereis."
+    },
+    {
+      "number": 5,
+      "originalText": "כִּי יֹדֵעַ אֱלֹהִים כִּי בְּיוֹם אֲכָלְכֶם מִמֶּנּוּ וְנִפְקְחוּ עֵינֵיכֶם וִהְיִיתֶם כֵּאלֹהִים יֹדְעֵי טוֹב וָרָע׃",
+      "transliterationPtBr": "ki yodea Elohim ki beyom acholchem mimenu venifqechu eineichem vihiyitem kelohim yode'ei tov vara",
+      "directTranslation": "Pois Deus sabe que, no dia em que dele comerdes, vossos olhos se abrirão e sereis como seres divinos, conhecedores do bem e do mal.\"",
+      "traditionalText": "Porque Deus sabe que no dia em que dele comerdes se abrirão os vossos olhos, e sereis como Deus, sabendo o bem e o mal."
+    },
+    {
+      "number": 6,
+      "originalText": "וַתֵּרֶא הָאִשָּׁה כִּי טוֹב הָעֵץ לְמַאֲכָל וְכִי תַאֲוָה־הוּא לָעֵינַיִם וְנֶחְמָד הָעֵץ לְהַשְׂכִּיל וַתִּקַּח מִפִּרְיוֹ וַתֹּאכַל וַתִּתֵּן גַּם־לְאִישָׁהּ עִמָּהּ וַיֹּאכַל׃",
+      "transliterationPtBr": "vatere ha'ishah ki tov ha'etz lema'achal vechi ta'avah-hu la'einayim venechmad ha'etz lehaskil vatiqach mipiryo vatochal vatiten gam-le'ishah imah vayochal",
+      "directTranslation": "E viu a mulher que a árvore era boa para alimento, e que era um deleite aos olhos, e desejável para tornar alguém sábio; e tomou de seu fruto e comeu, e deu também a seu marido que estava com ela, e ele comeu.",
+      "traditionalText": "E viu a mulher que aquela árvore era boa para se comer, e agradável aos olhos, e árvore desejável para dar entendimento; tomou do seu fruto, e comeu, e deu também a seu marido, e ele comeu com ela."
+    },
+    {
+      "number": 7,
+      "originalText": "וַתִּפָּקַחְנָה עֵינֵי שְׁנֵיהֶם וַיֵּדְעוּ כִּי עֵירֻמִּם הֵם וַיִּתְפְּרוּ עֲלֵה תְאֵנָה וַיַּעֲשׂוּ לָהֶם חֲגֹרֹת׃",
+      "transliterationPtBr": "vatipaqachnah einei sheneihem vayede'u ki eirumim hem vayitperu aleh te'enah vaya'asu lahem chagorot",
+      "directTranslation": "Então os olhos de ambos se abriram, e perceberam que estavam nus; e costuraram folhas de figueira e fizeram para si tangas.",
+      "traditionalText": "Então foram abertos os olhos de ambos, e conheceram que estavam nus; e coseram folhas de figueira, e fizeram para si aventais."
+    },
+    {
+      "number": 8,
+      "originalText": "וַיִּשְׁמְעוּ אֶת־קוֹל יְהוָה אֱלֹהִים מִתְהַלֵּךְ בַּגָּן לְרוּחַ הַיּוֹם וַיִּתְחַבֵּא הָאָדָם וְאִשְׁתּוֹ מִפְּנֵי יְהוָה אֱלֹהִים בְּתוֹךְ עֵץ הַגָּן׃",
+      "transliterationPtBr": "vayishme'u et-qol YHWH Elohim mithalech bagan leruach hayom vayitchabe ha'adam ve'ishto mipenei YHWH Elohim betoch etz hagan",
+      "directTranslation": "E ouviram o som de YHWH Elohim caminhando pelo jardim à brisa do dia; e o ser humano e sua mulher se esconderam da presença de YHWH Elohim entre as árvores do jardim.",
+      "traditionalText": "E ouviram a voz do Senhor Deus, que passeava no jardim pela viração do dia; e esconderam-se Adão e sua mulher da presença do Senhor Deus, entre as árvores do jardim."
+    },
+    {
+      "number": 9,
+      "originalText": "וַיִּקְרָא יְהוָה אֱלֹהִים אֶל־הָאָדָם וַיֹּאמֶר לוֹ אַיֶּכָּה׃",
+      "transliterationPtBr": "vayiqra YHWH Elohim el-ha'adam vayomer lo ayekah",
+      "directTranslation": "E YHWH Elohim chamou o ser humano e lhe disse: \"Onde estás?\"",
+      "traditionalText": "E chamou o Senhor Deus a Adão, e disse-lhe: Onde estás?"
+    },
+    {
+      "number": 10,
+      "originalText": "וַיֹּאמֶר אֶת־קֹלְךָ שָׁמַעְתִּי בַּגָּן וָאִירָא כִּי־עֵירֹם אָנֹכִי וָאֵחָבֵא׃",
+      "transliterationPtBr": "vayomer et-qolcha shamati bagan va'ira ki-eirom anochi va'echave",
+      "directTranslation": "E ele disse: \"Ouvi o teu som no jardim e tive medo, pois estou nu, e me escondi.\"",
+      "traditionalText": "E ele disse: Ouvi a tua voz soar no jardim, e temi, porque estava nu, e escondi-me."
+    },
+    {
+      "number": 11,
+      "originalText": "וַיֹּאמֶר מִי הִגִּיד לְךָ כִּי עֵירֹם אָתָּה הֲמִן־הָעֵץ אֲשֶׁר צִוִּיתִיךָ לְבִלְתִּי אֲכָל־מִמֶּנּוּ אָכָלְתָּ׃",
+      "transliterationPtBr": "vayomer mi higid lecha ki eirom atah hamin-ha'etz asher tziviticha levilti achol-mimenu achalta",
+      "directTranslation": "E ele disse: \"Quem te contou que estás nu? Por acaso comeste da árvore da qual te ordenei que não comesses?\"",
+      "traditionalText": "E Deus disse: Quem te mostrou que estavas nu? Comeste tu da árvore de que te ordenei que não comesses?"
+    },
+    {
+      "number": 12,
+      "originalText": "וַיֹּאמֶר הָאָדָם הָאִשָּׁה אֲשֶׁר נָתַתָּה עִמָּדִי הִוא נָתְנָה־לִּי מִן־הָעֵץ וָאֹכֵל׃",
+      "transliterationPtBr": "vayomer ha'adam ha'ishah asher natatah imadi hi natnah-li min-ha'etz va'ochel",
+      "directTranslation": "E disse o ser humano: \"A mulher que puseste comigo, ela me deu da árvore, e eu comi.\"",
+      "traditionalText": "Então disse Adão: A mulher que me deste por companheira, ela me deu da árvore, e comi."
+    },
+    {
+      "number": 13,
+      "originalText": "וַיֹּאמֶר יְהוָה אֱלֹהִים לָאִשָּׁה מַה־זֹּאת עָשִׂית וַתֹּאמֶר הָאִשָּׁה הַנָּחָשׁ הִשִּׁיאַנִי וָאֹכֵל׃",
+      "transliterationPtBr": "vayomer YHWH Elohim la'ishah mah-zot asit vatomer ha'ishah hanachash hishi'ani va'ochel",
+      "directTranslation": "E disse YHWH Elohim à mulher: \"Que é isto que fizeste?\" E disse a mulher: \"A serpente me enganou, e eu comi.\"",
+      "traditionalText": "E disse o Senhor Deus à mulher: Por que fizeste isto? E disse a mulher: A serpente me enganou, e eu comi."
+    },
+    {
+      "number": 14,
+      "originalText": "וַיֹּאמֶר יְהוָה אֱלֹהִים אֶל־הַנָּחָשׁ כִּי עָשִׂיתָ זֹּאת אָרוּר אַתָּה מִכָּל־הַבְּהֵמָה וּמִכֹּל חַיַּת הַשָּׂדֶה עַל־גְּחֹנְךָ תֵלֵךְ וְעָפָר תֹּאכַל כָּל־יְמֵי חַיֶּיךָ׃",
+      "transliterationPtBr": "vayomer YHWH Elohim el-hanachash ki asita zot arur atah mikol-habehemah umikol chayat hasadeh al-gechoncha telech ve'afar tochal kol-yemei chayeicha",
+      "directTranslation": "E disse YHWH Elohim à serpente: \"Porquanto fizeste isto, maldita és tu dentre todo o rebanho e dentre todo animal do campo; sobre teu ventre andarás e pó comerás todos os dias de tua vida.",
+      "traditionalText": "Então o Senhor Deus disse à serpente: Porquanto fizeste isto, maldita serás mais que toda a fera, e mais que todos os animais do campo; sobre o teu ventre andarás, e pó comerás todos os dias da tua vida."
+    },
+    {
+      "number": 15,
+      "originalText": "וְאֵיבָה אָשִׁית בֵּינְךָ וּבֵין הָאִשָּׁה וּבֵין זַרְעֲךָ וּבֵין זַרְעָהּ הוּא יְשׁוּפְךָ רֹאשׁ וְאַתָּה תְּשׁוּפֶנּוּ עָקֵב׃",
+      "transliterationPtBr": "ve'eivah ashit beincha uvein ha'ishah uvein zar'acha uvein zar'ah hu yeshufcha rosh ve'atah teshufenu aqev",
+      "directTranslation": "E porei inimizade entre ti e a mulher, e entre tua descendência e a descendência dela; ela te atingirá a cabeça, e tu lhe atingirás o calcanhar.\"",
+      "traditionalText": "E porei inimizade entre ti e a mulher, e entre a tua semente e a sua semente; esta te ferirá a cabeça, e tu lhe ferirás o calcanhar."
+    },
+    {
+      "number": 16,
+      "originalText": "אֶל־הָאִשָּׁה אָמַר הַרְבָּה אַרְבֶּה עִצְּבוֹנֵךְ וְהֵרֹנֵךְ בְּעֶצֶב תֵּלְדִי בָנִים וְאֶל־אִישֵׁךְ תְּשׁוּקָתֵךְ וְהוּא יִמְשָׁל־בָּךְ׃",
+      "transliterationPtBr": "el-ha'ishah amar harbah arbeh itzvonech veheronech be'etzev teldi vanim ve'el-ishech teshuqatech vehu yimshal-bach",
+      "directTranslation": "À mulher ele disse: \"Multiplicarei sobremaneira tua labuta e tua gravidez; com esforço darás à luz filhos; e para teu marido irá teu desejo, e ele exercerá domínio sobre ti.\"",
+      "traditionalText": "E à mulher disse: Multiplicarei grandemente a tua dor, e a tua conceição; com dor darás à luz filhos; e o teu desejo será para o teu marido, e ele te dominará."
+    },
+    {
+      "number": 17,
+      "originalText": "וּלְאָדָם אָמַר כִּי־שָׁמַעְתָּ לְקוֹל אִשְׁתֶּךָ וַתֹּאכַל מִן־הָעֵץ אֲשֶׁר צִוִּיתִיךָ לֵאמֹר לֹא תֹאכַל מִמֶּנּוּ אֲרוּרָה הָאֲדָמָה בַּעֲבוּרֶךָ בְּעִצָּבוֹן תֹּאכֲלֶנָּה כֹּל יְמֵי חַיֶּיךָ׃",
+      "transliterationPtBr": "ule'adam amar ki-shamata leqol ishtecha vatochal min-ha'etz asher tziviticha lemor lo tochal mimenu arurah ha'adamah ba'avurecha be'itzavon tochalenah kol yemei chayeicha",
+      "directTranslation": "E ao ser humano ele disse: \"Porquanto ouviste a voz de tua mulher e comeste da árvore da qual te ordenei dizendo 'não comerás dela', maldito é o solo por tua causa; com labuta dele comerás todos os dias de tua vida;",
+      "traditionalText": "E a Adão disse: Porquanto deste ouvidos à voz de tua mulher, e comeste da árvore de que te ordenei, dizendo: Não comerás dela, maldita é a terra por causa de ti; com dor comerás dela todos os dias da tua vida."
+    },
+    {
+      "number": 18,
+      "originalText": "וְקוֹץ וְדַרְדַּר תַּצְמִיחַ לָךְ וְאָכַלְתָּ אֶת־עֵשֶׂב הַשָּׂדֶה׃",
+      "transliterationPtBr": "veqotz vedardar tatzmiach lach ve'achalta et-esev hasadeh",
+      "directTranslation": "espinhos e cardos ele fará brotar para ti, e comerás a erva do campo.",
+      "traditionalText": "Espinhos, e cardos também, te produzirá; e comerás a erva do campo."
+    },
+    {
+      "number": 19,
+      "originalText": "בְּזֵעַת אַפֶּיךָ תֹּאכַל לֶחֶם עַד שׁוּבְךָ אֶל־הָאֲדָמָה כִּי מִמֶּנָּה לֻקָּחְתָּ כִּי־עָפָר אַתָּה וְאֶל־עָפָר תָּשׁוּב׃",
+      "transliterationPtBr": "beze'at apeicha tochal lechem ad shuvcha el-ha'adamah ki mimenah luqachta ki-afar atah ve'el-afar tashuv",
+      "directTranslation": "Com o suor do teu rosto comerás pão, até que retornes ao solo, pois dele foste tomado; pois pó tu és, e ao pó retornarás.\"",
+      "traditionalText": "No suor do teu rosto comerás o teu pão, até que te tornes à terra; porque dela foste tomado; porquanto és pó e em pó te tornarás."
+    },
+    {
+      "number": 20,
+      "originalText": "וַיִּקְרָא הָאָדָם שֵׁם אִשְׁתּוֹ חַוָּה כִּי הִוא הָיְתָה אֵם כָּל־חָי׃",
+      "transliterationPtBr": "vayiqra ha'adam shem ishto chavah ki hi hayetah em kol-chai",
+      "directTranslation": "E o ser humano deu à sua mulher o nome de Eva (Chavah), porque ela foi a mãe de todo ser vivente.",
+      "traditionalText": "E chamou Adão o nome de sua mulher Eva; porquanto era a mãe de todos os viventes."
+    },
+    {
+      "number": 21,
+      "originalText": "וַיַּעַשׂ יְהוָה אֱלֹהִים לְאָדָם וּלְאִשְׁתּוֹ כָּתְנוֹת עוֹר וַיַּלְבִּשֵׁם׃",
+      "transliterationPtBr": "vaya'as YHWH Elohim le'adam ule'ishto kotnot or vayalbishem",
+      "directTranslation": "E YHWH Elohim fez túnicas de pele para o ser humano e para sua mulher, e os vestiu.",
+      "traditionalText": "E fez o Senhor Deus a Adão e à sua mulher túnicas de peles, e os vestiu."
+    },
+    {
+      "number": 22,
+      "originalText": "וַיֹּאמֶר יְהוָה אֱלֹהִים הֵן הָאָדָם הָיָה כְּאַחַד מִמֶּנּוּ לָדַעַת טוֹב וָרָע וְעַתָּה פֶּן־יִשְׁלַח יָדוֹ וְלָקַח גַּם מֵעֵץ הַחַיִּים וְאָכַל וָחַי לְעֹלָם׃",
+      "transliterationPtBr": "vayomer YHWH Elohim hen ha'adam hayah ke'achad mimenu lada'at tov vara ve'atah pen-yishlach yado velaqach gam me'etz hachayim ve'achal vachai le'olam",
+      "directTranslation": "E disse YHWH Elohim: \"Eis que o ser humano se tornou como um de nós, conhecedor do bem e do mal; e agora, que não estenda ele a mão e tome também da árvore da vida, e coma, e viva para sempre!\"",
+      "traditionalText": "Então disse o Senhor Deus: Eis que o homem é como um de nós, sabendo o bem e o mal; ora, para que não estenda a sua mão, e tome também da árvore da vida, e coma e viva eternamente,"
+    },
+    {
+      "number": 23,
+      "originalText": "וַיְשַׁלְּחֵהוּ יְהוָה אֱלֹהִים מִגַּן־עֵדֶן לַעֲבֹד אֶת־הָאֲדָמָה אֲשֶׁר לֻקַּח מִשָּׁם׃",
+      "transliterationPtBr": "vayeshalchehu YHWH Elohim migan-eden la'avod et-ha'adamah asher luqach misham",
+      "directTranslation": "E YHWH Elohim o enviou para fora do jardim de Éden, para cultivar o solo do qual fora tomado.",
+      "traditionalText": "O Senhor Deus, pois, o lançou fora do jardim do Éden, para lavrar a terra de que fora tomado."
+    },
+    {
+      "number": 24,
+      "originalText": "וַיְגָרֶשׁ אֶת־הָאָדָם וַיַּשְׁכֵּן מִקֶּדֶם לְגַן־עֵדֶן אֶת־הַכְּרֻבִים וְאֵת לַהַט הַחֶרֶב הַמִּתְהַפֶּכֶת לִשְׁמֹר אֶת־דֶּרֶךְ עֵץ הַחַיִּים׃",
+      "transliterationPtBr": "vayegaresh et-ha'adam vayashken miqedem legan-eden et-hakeruvim ve'et lahat hacherev hamithapechet lishmor et-derech etz hachayim",
+      "directTranslation": "E expulsou o ser humano; e a leste do jardim de Éden posicionou os querubins e a chama da espada revolvente, para guardar o caminho da árvore da vida.",
+      "traditionalText": "E havendo lançado fora o homem, pôs querubins ao oriente do jardim do Éden, e uma espada inflamada que andava ao redor, para guardar o caminho da árvore da vida."
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Gen 3:1-24" },
+    { "sourceId": "almeida-1911", "locator": "Gn 3:1-24" },
+    { "sourceId": "alter-1996", "locator": "Gen 3" },
+    { "sourceId": "trible-1978", "locator": "pp. 105-143" },
+    { "sourceId": "meyers-2013", "locator": "pp. 81-102" }
+  ]
+}

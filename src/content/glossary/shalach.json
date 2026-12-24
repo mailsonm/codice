@@ -1,0 +1,20 @@
+{
+  "slug": "shalach",
+  "term": "Shalach",
+  "originalScript": "שַׁלַּח",
+  "transliteration": "shalach",
+  "language": "hebraico",
+  "traditionalRendering": "repúdio / divórcio",
+  "directSense": "enviar embora, despedir ou repudiar unilateralmente",
+  "philologicalFacts": "Raiz verbal שלח (sh-l-ch). No contexto matrimonial (Dt 24:1; Ml 2:16), refere-se ao ato jurídico masculino de expulsar a esposa de casa.",
+  "misconceptionHistory": "A tradução popular de Malaquias 2:16 como 'Deus odeia o divórcio' foi frequentemente usada para silenciar vítimas de violência doméstica, quando o texto antigo repreende o cônjuge que age com traição e violência (chamas).",
+  "consensusLevel": "debate-ativo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["MAL/2/16"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "שׁלח" },
+    { "sourceId": "hill-1998", "locator": "Mal 2:16" },
+    { "sourceId": "verhoef-1987", "locator": "Mal 2:16" }
+  ]
+}

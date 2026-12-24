@@ -1,0 +1,47 @@
+{
+  "id": "MAL/2/16",
+  "dossierSlugs": ["casamento-divorcio-e-familia"],
+  "bookTitlePtBr": "Malaquias",
+  "referenceLabel": "Malaquias 2:16",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "כִּי־שָׂנֵא שַׁלַּח אָמַר יְהוָה אֱלֹהֵי יִשְׂרָאֵל וְכִסָּה חָמָס עַל־לְבוּשׁוֹ",
+  "transliterationPtBr": "ki-sane shalach amar YHWH Elohei Yisrael vechisah chamas al-levusho",
+  "directTranslation": "Pois \"se alguém odeia e repudia\", diz YHWH Deus de Israel, \"cobre de violência a própria veste\".",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Porque o Senhor, o Deus de Israel, diz que odeia o repúdio, e aquele que encobre a violência com a sua roupa."
+  },
+  "comparisonSummary": "A frase célebre 'Deus odeia o divórcio' vem de uma opção difícil de tradução sobre um hebraico sintaticamente ambíguo. Testemunhos antigos (como o rolo de Qumran 4QXIIa e a Septuaginta) favorecem ler 'se alguém odeia e repudia [a esposa]', condenando a traição e a violência (chamas) contra mulheres vulneráveis — não condenando vítimas que fogem de abusos.",
+  "historicalContext": "Em Judá no século V a.C., homens judeus estavam repudiando esposas mais velhas para contrair novas alianças familiares vantajosas. Malaquias ataca o abuso econômico e afetivo praticado contra a 'mulher da juventude' (Ml 2:14-15).",
+  "consensusLevel": "debate-ativo",
+  "divergences": "Comentadores dividem-se entre manter a leitura tradicional ('Deus odeia o repúdio') e adotar a leitura sintática de 4QXIIa/LXX ('se alguém odeia e repudia, cobre de violência a própria veste', preferida por Hill e traduções recentes como ESV/NRSV).",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MAT/19/9"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "shalach",
+      "surfacePtBr": "repudia",
+      "originalScript": "שַׁלַּח",
+      "transliteration": "shalach",
+      "language": "hebraico",
+      "literalMeaning": "mandar embora, despedir, repudiar",
+      "philologicalFacts": "Forma verbal da raiz שלח (sh-l-ch). No Texto Massorético está em infinitivo/imperativo piel (shallach); no manuscrito 4QXIIa de Qumran aparece como forma finita paralela a sanē ('odiar').",
+      "scholarlyAnalysis": "Andrew Hill e Pieter Verhoef ressaltam que o alvo do oráculo é o homem que age com deslealdade (bagad) e violência (chamas) ao expulsar a esposa de casa sem amparo.",
+      "glossarySlug": "shalach",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "שׁלח" },
+        { "sourceId": "hill-1998", "locator": "Mal 2:16" },
+        { "sourceId": "verhoef-1987", "locator": "Mal 2:16" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Mal 2:16" },
+    { "sourceId": "almeida-1911", "locator": "Ml 2:16" },
+    { "sourceId": "hill-1998", "locator": "Mal 2:16" },
+    { "sourceId": "verhoef-1987", "locator": "Mal 2:16" }
+  ]
+}

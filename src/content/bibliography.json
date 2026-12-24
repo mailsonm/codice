@@ -662,5 +662,55 @@
     "year": 2014,
     "publisher": "Yale University Press",
     "type": "commentary"
+  },
+  {
+    "id": "lincoln-1990",
+    "authors": [
+      "Andrew T. Lincoln"
+    ],
+    "title": "Ephesians (Word Biblical Commentary 42)",
+    "year": 1990,
+    "publisher": "Word Books",
+    "type": "commentary"
+  },
+  {
+    "id": "keener-1991",
+    "authors": [
+      "Craig S. Keener"
+    ],
+    "title": "...And Marries Another: Divorce and Remarriage in the Teaching of the New Testament",
+    "year": 1991,
+    "publisher": "Hendrickson",
+    "type": "book"
+  },
+  {
+    "id": "hill-1998",
+    "authors": [
+      "Andrew E. Hill"
+    ],
+    "title": "Malachi: A New Translation with Introduction and Commentary (Anchor Bible 25D)",
+    "year": 1998,
+    "publisher": "Doubleday",
+    "type": "commentary"
+  },
+  {
+    "id": "thiselton-2000",
+    "authors": [
+      "Anthony C. Thiselton"
+    ],
+    "title": "The First Epistle to the Corinthians (NIGTC)",
+    "year": 2000,
+    "publisher": "Eerdmans",
+    "type": "commentary"
+  },
+  {
+    "id": "meyers-2013",
+    "authors": [
+      "Carol Meyers"
+    ],
+    "title": "Rediscovering Eve: Ancient Israelite Women in Context",
+    "year": 2013,
+    "publisher": "Oxford University Press",
+    "type": "book"
   }
 ]

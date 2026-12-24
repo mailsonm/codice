@@ -1,0 +1,47 @@
+{
+  "id": "EPH/5/21-22",
+  "dossierSlugs": ["casamento-divorcio-e-familia"],
+  "bookTitlePtBr": "Efésios",
+  "referenceLabel": "Efésios 5:21-22",
+  "language": "grego",
+  "sourceEdition": "SR GNT",
+  "originalText": "ὑποτασσόμενοι ἀλλήλοις ἐν φόβῳ Χριστοῦ, αἱ γυναῖκες τοῖς ἰδίοις ἀνδράσιν ὡς τῷ κυρίῳ,",
+  "transliterationPtBr": "hypotassomenoi allēlois en phobō Christou, hai gynaikes tois idiois andrasin hōs tō kyriō,",
+  "directTranslation": "submetendo-vos mutuamente uns aos outros em reverência a Cristo — as mulheres a seus próprios maridos, como ao Senhor;",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Sujeitando-vos uns aos outros no temor de Deus. Vós, mulheres, sujeitai-vos a vossos maridos, como ao Senhor;"
+  },
+  "comparisonSummary": "As traduções tradicionais inserem um ponto final entre os versículos 21 e 22 e repetem o verbo 'sujeitai-vos' como uma nova ordem isolada às mulheres. Nos manuscritos gregos mais antigos (incluindo o Papiro 46 e o Códice Vaticano), o versículo 22 sequer contém verbo: ele depende diretamente do particípio 'hypotassomenoi allēlois' ('submetendo-vos mutuamente uns aos outros') do versículo 21.",
+  "historicalContext": "Os códigos domésticos greco-romanos (Haustafeln) normalmente ordenavam obediência unilateral de esposas, filhos e escravos ao paterfamilias. Efésios subverte parcialmente essa convenção ao abrir a seção com um princípio de mutualidade comunitária e ao encerrar exigindo que maridos amem suas esposas de modo sacrificial.",
+  "consensusLevel": "consenso-amplo",
+  "divergences": "Embora todos os críticos textuais confirmem a ausência do verbo no v. 22 nos manuscritos mais antigos, há debate teológico sobre até que ponto a carta equaliza os papéis conjugais versus preserva a hierarquia doméstica antiga.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GAL/3/28"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "hypotassomenoi-allelois",
+      "surfacePtBr": "submetendo-vos mutuamente uns aos outros",
+      "originalScript": "ὑποτασσόμενοι ἀλλήλοις",
+      "transliteration": "hypotassomenoi allēlois",
+      "language": "grego",
+      "literalMeaning": "alinhando-se ou colocando-se em serviço mútuo uns aos outros",
+      "philologicalFacts": "Particípio presente médio/passivo de hypotassō + pronome recíproco allēlois ('uns aos outros'). O versículo 22 herda exatamente esse particípio, sem verbo próprio nos melhores manuscritos (P46, B).",
+      "scholarlyAnalysis": "Andrew Lincoln e Harold Hoehner destacam que a divisão em versículos (criada no século XVI) quebrou a frase original e favoreceu leituras patriarcais que ignoram a cláusula de reciprocidade do v. 21.",
+      "glossarySlug": "hypotasso",
+      "bibliography": [
+        { "sourceId": "bdag-2000", "locator": "ὑποτάσσω" },
+        { "sourceId": "lincoln-1990", "locator": "Eph 5:21-22" },
+        { "sourceId": "hoehner-2002", "locator": "Eph 5:21-22" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "sr-gnt-2023", "locator": "Eph 5:21-22" },
+    { "sourceId": "almeida-1911", "locator": "Ef 5:21-22" },
+    { "sourceId": "lincoln-1990", "locator": "Eph 5:21-22" },
+    { "sourceId": "hoehner-2002", "locator": "Eph 5:21-22" }
+  ]
+}
