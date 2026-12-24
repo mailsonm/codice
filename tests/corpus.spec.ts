@@ -8,7 +8,7 @@ describe('SEAM-08: real corpus validation gate', () => {
     const corpus = loadValidatedCorpus();
 
     expect(corpus.dossiers).toHaveLength(12);
-    expect(corpus.passages).toHaveLength(49);
+    expect(corpus.passages).toHaveLength(50);
     expect(corpus.glossary).toHaveLength(35);
     expect(corpus.chapters).toHaveLength(4);
     expect(corpus.chapterMap.get('gen-1')?.verses).toHaveLength(31);

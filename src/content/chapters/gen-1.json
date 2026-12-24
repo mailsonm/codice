@@ -6,7 +6,7 @@
   "title": "Gênesis 1 — O Poema da Criação",
   "language": "hebraico",
   "sourceEdition": "WLC/OSHB",
-  "intro": "Leitura contínua completa de Gênesis 1 (31 versículos). Composto como um poema litúrgico do Antigo Oriente Próximo, o capítulo apresenta a criação como ordenação cósmica de tempos e funções em seis dias rumo ao descanso do sétimo dia. Os versículos 1 e 2 conectam-se diretamente ao estudo crítico de GEN/1/1-2.",
+  "intro": "Leitura contínua completa de Gênesis 1 (31 versículos). Composto como um poema litúrgico do Antigo Oriente Próximo, o capítulo apresenta a criação como ordenação cósmica de tempos e funções em seis dias rumo ao descanso do sétimo dia. Os versículos 1–2 e 6–8 conectam-se diretamente aos estudos críticos de GEN/1/1-2 e GEN/1/6-8 (sobre a abóbada firme e a cosmologia antiga, evitando confusões com terra plana).",
   "traditionalEdition": "Almeida Clássica (1911)",
   "verses": [
     {
@@ -51,21 +51,24 @@
       "originalText": "וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם וִיהִי מַבְדִּיל בֵּין מַיִם לָמָיִם׃",
       "transliterationPtBr": "vayomer Elohim yehi raqia betoch hamayim vihiy mavdil bein mayim lamayim",
       "directTranslation": "E disse Deus: \"Haja uma abóbada firme no meio das águas, e separe ela entre águas e águas.\"",
-      "traditionalText": "E disse Deus: Haja uma expansão no meio das águas, e haja separação entre águas e águas."
+      "traditionalText": "E disse Deus: Haja uma expansão no meio das águas, e haja separação entre águas e águas.",
+      "criticalStudyId": "GEN/1/6-8"
     },
     {
       "number": 7,
       "originalText": "וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל בֵּין הַמַּיִם אֲשֶׁר מִתַּחַת לָרָקִיעַ וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ וַיְהִי־כֵן׃",
       "transliterationPtBr": "vaya'as Elohim et-haraqia vayavdel bein hamayim asher mitachat laraqia uvein hamayim asher me'al laraqia vayehi-chen",
       "directTranslation": "E fez Deus a abóbada firme e separou entre as águas que estavam abaixo da abóbada firme e as águas que estavam acima da abóbada firme; e assim se fez.",
-      "traditionalText": "E fez Deus a expansão, e fez separação entre as águas que estavam debaixo da expansão e as águas que estavam sobre a expansão; e assim foi."
+      "traditionalText": "E fez Deus a expansão, e fez separação entre as águas que estavam debaixo da expansão e as águas que estavam sobre a expansão; e assim foi.",
+      "criticalStudyId": "GEN/1/6-8"
     },
     {
       "number": 8,
       "originalText": "וַיִּקְרָא אֱלֹהִים לָרָקִיעַ שָׁמָיִם וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שֵׁנִי׃",
       "transliterationPtBr": "vayiqra Elohim laraqia shamayim vayehi-erev vayehi-voqer yom sheni",
       "directTranslation": "E Deus chamou à abóbada firme \"Céus\". E houve entardecer e houve manhã: segundo dia.",
-      "traditionalText": "E chamou Deus à expansão Céus, e foi a tarde e a manhã, o dia segundo."
+      "traditionalText": "E chamou Deus à expansão Céus, e foi a tarde e a manhã, o dia segundo.",
+      "criticalStudyId": "GEN/1/6-8"
     },
     {
       "number": 9,
