@@ -2,9 +2,11 @@
 import { getChapterPath } from '../../domain/url';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { loadValidatedCorpus } from '../../lib/content-loader';
+import { groupChaptersByBook } from '../../lib/presentation';
 
 const corpus = loadValidatedCorpus();
 const base = import.meta.env.BASE_URL;
+const bookGroups = groupChaptersByBook(corpus.chapters);
 ---
 
 <BaseLayout
@@ -14,30 +16,63 @@ const base = import.meta.env.BASE_URL;
   sectionLabel="Leitura Contínua"
 >
   <section class="measure" style="margin-bottom: 2rem;">
-    <h1>Leitura Contínua</h1>
+    <p class="codex-eyebrow">Texto Original · Capítulo a Capítulo</p>
+    <h1 style="margin-top: 0;">Leitura Contínua</h1>
     <p class="biblical-text">
       Capítulos e livros completos traduzidos diretamente das fontes abertas,
       com texto original, transliteração em PT-BR e atalhos para os estudos
       críticos dos dossiês temáticos.
     </p>
+    <div class="codex-stats" aria-label="Resumo da leitura contínua">
+      <span><strong>{bookGroups.length}</strong> {bookGroups.length === 1 ? 'livro' : 'livros'}</span>
+      <span aria-hidden="true">·</span>
+      <span><strong>{corpus.chapters.length}</strong> capítulos</span>
+      <span aria-hidden="true">·</span>
+      <span>
+        <strong>{bookGroups.reduce((acc, g) => acc + g.totalVerses, 0)}</strong> versículos
+      </span>
+    </div>
   </section>
 
-  <div class="card-grid">
-    {
-      corpus.chapters.map((chapter) => (
-        <article class="card">
-          <span class="pill pill--status">
-            {chapter.language} · {chapter.sourceEdition}
+  {
+    bookGroups.map((group) => (
+      <section class="book-group-section">
+        <div class="section-head">
+          <h2>{group.bookTitlePtBr}</h2>
+          <span class="section-meta">
+            {group.language} · {group.sourceEdition} · {group.totalVerses} versículos
           </span>
-          <h2 style="margin-top: 0.65rem;">
-            <a href={getChapterPath(chapter.slug, base)}>{chapter.title}</a>
-          </h2>
-          <p>{chapter.intro}</p>
-          <p class="muted" style="margin-bottom: 0;">
-            {chapter.verses.length} versículos
-          </p>
-        </article>
-      ))
-    }
-  </div>
+        </div>
+
+        <nav
+          class="chapter-pills"
+          aria-label={`Acesso rápido aos capítulos de ${group.bookTitlePtBr}`}
+          style="margin-top: 0; margin-bottom: 1rem;"
+        >
+          {group.chapters.map((chapter) => (
+            <a class="chapter-pill" href={getChapterPath(chapter.slug, base)}>
+              Capítulo {chapter.chapter} ({chapter.verses.length} vv.)
+            </a>
+          ))}
+        </nav>
+
+        <div class="card-grid">
+          {group.chapters.map((chapter) => (
+            <article class="card">
+              <span class="pill pill--status">
+                {group.bookTitlePtBr} {chapter.chapter}
+              </span>
+              <h3 style="margin-top: 0.65rem;">
+                <a href={getChapterPath(chapter.slug, base)}>{chapter.title}</a>
+              </h3>
+              <p>{chapter.intro}</p>
+              <p class="muted" style="margin-bottom: 0;">
+                {chapter.verses.length} versículos
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))
+  }
 </BaseLayout>

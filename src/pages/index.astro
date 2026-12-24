@@ -1,55 +1,109 @@
 ---
-import { getDossierPath, getGlossaryPath, withBase } from '../domain/url';
+import { getChapterPath, getDossierPath, getGlossaryPath, withBase } from '../domain/url';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { loadValidatedCorpus } from '../lib/content-loader';
+import { groupChaptersByBook, toRoman } from '../lib/presentation';
 
 const corpus = loadValidatedCorpus();
 const base = import.meta.env.BASE_URL;
-const leftDossiers = corpus.dossiers.slice(0, 4);
-const rightDossiers = corpus.dossiers.slice(4);
+const bookGroups = groupChaptersByBook(corpus.chapters);
 const featuredGlossary = corpus.glossary.slice(0, 4);
+const lastRoman = toRoman(corpus.dossiers.length);
 ---
 
 <BaseLayout
   title="Códice — Bíblia direto do Hebraico, Aramaico e Grego"
   description="Leitura direta de passagens bíblicas críticas direto dos manuscritos originais, com transliteração PT-BR, fatos filológicos e transparência acadêmica."
   path="/"
+  sectionLabel="Sumário Geral"
 >
   <div class="codex-spread">
     <div class="codex-page codex-page--left">
-      <section style="margin-bottom: 2rem;">
-        <h1>Bíblia direto do Hebraico, Aramaico e Grego</h1>
-        <p class="biblical-text">
-          O <strong>Códice</strong> apresenta leitura direta das fontes abertas
-          (<strong>WLC/OSHB</strong> e <strong>SR GNT</strong>) lado a lado com a
-          tradução tradicional em domínio público (<strong>Almeida Clássica 1911</strong>),
-          separando fatos filológicos verificáveis de interpretações confessionais.
+      <section style="margin-bottom: 1.85rem;">
+        <p class="codex-eyebrow">Edição Crítica Aberta · WLC/OSHB &amp; SR GNT</p>
+        <h1 class="codex-hero-title">Bíblia direto do Hebraico, Aramaico e Grego</h1>
+        <p style="margin: 0 0 1rem; color: var(--text-secondary);">
+          Tradução direta das fontes abertas lado a lado com a
+          <strong>Almeida Clássica (1911)</strong>, separando fatos filológicos
+          verificáveis de interpretações confessionais.
         </p>
-        <p class="pill-row">
-          <a class="btn btn-primary" href={withBase('/busca/', base)}>
+
+        <div class="codex-stats" aria-label="Resumo do acervo">
+          <span><strong>{corpus.dossiers.length}</strong> dossiês</span>
+          <span aria-hidden="true">·</span>
+          <span><strong>{corpus.passages.length}</strong> passagens</span>
+          <span aria-hidden="true">·</span>
+          <span><strong>{corpus.glossary.length}</strong> verbetes</span>
+          <span aria-hidden="true">·</span>
+          <span><strong>{corpus.chapters.length}</strong> capítulos contínuos</span>
+        </div>
+
+        <p class="pill-row" style="margin: 0;">
+          <a class="btn btn-primary" href={withBase('/leitura/', base)}>
+            Leitura Contínua
+          </a>
+          <a class="btn" href={withBase('/busca/', base)}>
             Buscar no acervo
           </a>
           <a class="btn" href={withBase('/metodologia/', base)}>
-            Conhecer o método
+            Método
           </a>
         </p>
       </section>
 
-      <section>
-        <h2>Dossiês Temáticos (I–IV)</h2>
-        <div class="card-grid">
+      <section style="margin-bottom: 1.85rem;">
+        <div class="section-head">
+          <h2>Leitura Contínua</h2>
+          <a href={withBase('/leitura/', base)}>Ver todos →</a>
+        </div>
+        <div class="book-index-list">
           {
-            leftDossiers.map((dossier) => (
-              <article class="card">
-                <h3>
-                  <a href={getDossierPath(dossier.slug, base)}>{dossier.title}</a>
-                </h3>
-                <p>{dossier.subtitle}</p>
-                <p class="muted" style="margin-bottom: 0;">
-                  {dossier.passageIds.length}{' '}
-                  {dossier.passageIds.length === 1 ? 'passagem' : 'passagens'}
+            bookGroups.map((group) => (
+              <article class="book-index-card">
+                <div class="book-index-meta">
+                  <h3>{group.bookTitlePtBr}</h3>
+                  <span class="pill pill--status">
+                    {group.language} · {group.sourceEdition}
+                  </span>
+                </div>
+                <p class="book-index-sub">
+                  {group.chapters.length}{' '}
+                  {group.chapters.length === 1 ? 'capítulo completo' : 'capítulos completos'} ·{' '}
+                  {group.totalVerses} versículos
                 </p>
+                <nav
+                  class="chapter-pills"
+                  aria-label={`Capítulos de ${group.bookTitlePtBr}`}
+                >
+                  {group.chapters.map((ch) => (
+                    <a class="chapter-pill" href={getChapterPath(ch.slug, base)}>
+                      Cap. {ch.chapter}
+                    </a>
+                  ))}
+                </nav>
               </article>
+            ))
+          }
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <h2>Léxico de Equívocos</h2>
+          <a href={withBase('/dicionario/', base)}>
+            Todos os {corpus.glossary.length} verbetes →
+          </a>
+        </div>
+        <div class="glossary-index-list">
+          {
+            featuredGlossary.map((entry) => (
+              <a class="glossary-index-item" href={getGlossaryPath(entry.slug, base)}>
+                <span class="glossary-index-term">{entry.term}</span>
+                <span class="glossary-index-meta">
+                  <em>{entry.transliteration}</em> · {entry.language}
+                </span>
+                <span class="glossary-index-sense">{entry.directSense}</span>
+              </a>
             ))
           }
         </div>
@@ -57,46 +111,33 @@ const featuredGlossary = corpus.glossary.slice(0, 4);
     </div>
 
     <div class="codex-page codex-page--right">
-      <section style="margin-bottom: 2rem;">
-        <h2>Dossiês Temáticos (V–VII)</h2>
-        <div class="card-grid">
-          {
-            rightDossiers.map((dossier) => (
-              <article class="card">
-                <h3>
-                  <a href={getDossierPath(dossier.slug, base)}>{dossier.title}</a>
-                </h3>
-                <p>{dossier.subtitle}</p>
-                <p class="muted" style="margin-bottom: 0;">
-                  {dossier.passageIds.length}{' '}
-                  {dossier.passageIds.length === 1 ? 'passagem' : 'passagens'}
-                </p>
-              </article>
-            ))
-          }
-        </div>
-      </section>
-
       <section>
-        <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.75rem;">
-          <h2>Dicionário de Equívocos</h2>
-          <a href={withBase('/dicionario/', base)}>Ver todos os verbetes →</a>
+        <div class="section-head">
+          <h2>Sumário dos Dossiês</h2>
+          <span class="section-meta">
+            I–{lastRoman} · {corpus.passages.length} passagens
+          </span>
         </div>
-        <div class="card-grid">
+
+        <ol class="toc-list">
           {
-            featuredGlossary.map((entry) => (
-              <article class="card">
-                <h3>
-                  <a href={getGlossaryPath(entry.slug, base)}>{entry.term}</a>
-                </h3>
-                <p class="muted" style="margin-top: 0;">
-                  <em>{entry.transliteration}</em> ({entry.language})
-                </p>
-                <p style="margin-bottom: 0;">{entry.directSense}</p>
-              </article>
+            corpus.dossiers.map((dossier) => (
+              <li class="toc-item">
+                <a class="toc-link" href={getDossierPath(dossier.slug, base)}>
+                  <span class="toc-roman">{toRoman(dossier.order)}</span>
+                  <span>
+                    <span class="toc-title">{dossier.title}</span>
+                    <span class="toc-subtitle">{dossier.subtitle}</span>
+                  </span>
+                  <span class="toc-count">
+                    {dossier.passageIds.length}{' '}
+                    {dossier.passageIds.length === 1 ? 'estudo' : 'estudos'}
+                  </span>
+                </a>
+              </li>
             ))
           }
-        </div>
+        </ol>
       </section>
     </div>
   </div>

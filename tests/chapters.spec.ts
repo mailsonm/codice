@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { validateCorpusIntegrity } from '../src/domain/integrity.js';
 import { ChapterSchema } from '../src/domain/schemas.js';
+import { groupChaptersByBook, toRoman } from '../src/lib/presentation.js';
 
 function makeValidChapter() {
   return {
@@ -71,5 +72,56 @@ describe('ChapterSchema & continuous reading integrity', () => {
         chapters: [chapter],
       }),
     ).toThrow(/unknown criticalStudyId/);
+  });
+});
+
+describe('Presentation helpers (toRoman & groupChaptersByBook)', () => {
+  it('converts positive integers to Roman numerals', () => {
+    expect(toRoman(1)).toBe('I');
+    expect(toRoman(4)).toBe('IV');
+    expect(toRoman(9)).toBe('IX');
+    expect(toRoman(12)).toBe('XII');
+    expect(toRoman(0)).toBe('0');
+  });
+
+  it('groups chapters by book in numeric order and sums totalVerses', () => {
+    const gen2 = ChapterSchema.parse({
+      ...makeValidChapter(),
+      slug: 'gen-2',
+      book: 'GEN',
+      chapter: 2,
+      bookTitlePtBr: 'Gênesis',
+      title: 'Gênesis 2',
+      language: 'hebraico',
+      sourceEdition: 'WLC/OSHB',
+      verses: [
+        {
+          number: 1,
+          originalText: 'וַיְכֻלּוּ',
+          transliterationPtBr: 'vayechulu',
+          directTranslation: 'Foram concluídos.',
+          traditionalText: 'Foram acabados.',
+        },
+      ],
+    });
+    const gen1 = ChapterSchema.parse({
+      ...gen2,
+      slug: 'gen-1',
+      chapter: 1,
+      title: 'Gênesis 1',
+      verses: [
+        gen2.verses[0]!,
+        { ...gen2.verses[0]!, number: 2 },
+      ],
+    });
+    const phm1 = ChapterSchema.parse(makeValidChapter());
+
+    const groups = groupChaptersByBook([gen2, gen1, phm1]);
+    expect(groups).toHaveLength(2);
+    expect(groups[0]?.book).toBe('GEN');
+    expect(groups[0]?.chapters.map((c) => c.chapter)).toEqual([1, 2]);
+    expect(groups[0]?.totalVerses).toBe(3);
+    expect(groups[1]?.book).toBe('PHM');
+    expect(groups[1]?.totalVerses).toBe(2);
   });
 });
