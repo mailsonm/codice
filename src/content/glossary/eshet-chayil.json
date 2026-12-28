@@ -1,0 +1,20 @@
+{
+  "slug": "eshet-chayil",
+  "term": "Eshet Chayil",
+  "originalScript": "אֵשֶׁת חַיִל",
+  "transliteration": "eshet chayil",
+  "language": "hebraico",
+  "traditionalRendering": "mulher virtuosa",
+  "directSense": "mulher de valor, força, competência e nobreza",
+  "philologicalFacts": "Combina 'ishah' (mulher) com 'chayil' — palavra usada para valor militar, força física, capacidade econômica e coragem moral (a mesma usada para Boaz em Rt 2:1).",
+  "misconceptionHistory": "Traduzir 'eshet chayil' por 'mulher virtuosa' doméstico-passiva suavizou a energia, inteligência e iniciativa pública atribuídas a Rute (Rt 3:11) e à matriarca de Provérbios 31:10.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["RUT/3/9-11"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "חַיִל" },
+    { "sourceId": "meyers-2013", "locator": "pp. 166-179" },
+    { "sourceId": "schipper-2016", "locator": "Ruth 3:11" }
+  ]
+}

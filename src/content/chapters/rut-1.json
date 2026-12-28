@@ -1,0 +1,176 @@
+{
+  "slug": "rut-1",
+  "book": "RUT",
+  "chapter": 1,
+  "bookTitlePtBr": "Rute",
+  "title": "Rute 1 — Fome, Exílio e o Voto de Lealdade",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Rute 1 (22 versículos). Em meio à fome em Judá e ao luto em Moabe, duas mulheres viúvas — Noemi e a estrangeira Rute — reconstroem sua sobrevivência por meio de lealdade solidária (chesed). Os versículos 16–17 conectam-se diretamente ao estudo crítico RUT/1/16-17.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וַיְהִי בִּימֵי שְׁפֹט הַשֹּׁפְטִים וַיְהִי רָעָב בָּאָרֶץ וַיֵּלֶךְ אִישׁ מִבֵּית לֶחֶם יְהוּדָה לָגוּר בִּשְׂדֵי מוֹאָב הוּא וְאִשְׁתּוֹ וּשְׁנֵי בָנָיו׃",
+      "transliterationPtBr": "vayehi bimei shefot hashoftim vayehi ra'av ba'aretz vayelech ish mibeit lechem Yehudah lagur bisdei Moav hu ve'ishto ushenei vanav",
+      "directTranslation": "Nos dias em que governavam os juízes, houve fome na terra; e um homem de Belém de Judá foi residir como migrante nos campos de Moabe, ele, sua mulher e seus dois filhos.",
+      "traditionalText": "E sucedeu que, nos dias em que os juízes julgavam, houve uma fome na terra; por isso um homem de Belém de Judá saiu a peregrinar nos campos de Moabe, ele e sua mulher, e seus dois filhos;"
+    },
+    {
+      "number": 2,
+      "originalText": "וְשֵׁם הָאִישׁ אֱלִימֶלֶךְ וְשֵׁם אִשְׁתּוֹ נָעֳמִי וְשֵׁם שְׁנֵי־בָנָיו מַחְלוֹן וְכִלְיוֹן אֶפְרָתִים מִבֵּית לֶחֶם יְהוּדָה וַיָּבֹאוּ שְׂדֵי־מוֹאָב וַיִּהְיוּ־שָׁם׃",
+      "transliterationPtBr": "veshem ha'ish Elimelech veshem ishto No'omi veshem shenei-vanav Machlon veChilyon Efratim mibeit lechem Yehudah vayavo'u sedei-Moav vayihyu-sham",
+      "directTranslation": "O nome do homem era Elimeleque, o nome de sua mulher era Noemi e os nomes de seus dois filhos eram Malom e Quiliom, efrateus de Belém de Judá. E chegaram aos campos de Moabe e ali permaneceram.",
+      "traditionalText": "E era o nome deste homem Elimeleque, e o de sua mulher Noemi, e os de seus dois filhos Malom e Quiliom, efrateus, de Belém de Judá; e chegaram aos campos de Moabe, e ficaram ali."
+    },
+    {
+      "number": 3,
+      "originalText": "וַיָּמָת אֱלִימֶלֶךְ אִישׁ נָעֳמִי וַתִּשָּׁאֵר הִיא וּשְׁנֵי בָנֶיהָ׃",
+      "transliterationPtBr": "vayamat Elimelech ish No'omi vatisha'er hi ushenei vaneha",
+      "directTranslation": "E morreu Elimeleque, marido de Noemi; e ficaram ela e seus dois filhos.",
+      "traditionalText": "E morreu Elimeleque, marido de Noemi; e ficou ela com os seus dois filhos,"
+    },
+    {
+      "number": 4,
+      "originalText": "וַיִּשְׂאוּ לָהֶם נָשִׁים מֹאֲבִיּוֹת שֵׁם הָאַחַת עָרְפָּה וְשֵׁם הַשֵּׁנִית רוּת וַיֵּשְׁבוּ שָׁם כְּעֶשֶׂר שָׁנִים׃",
+      "transliterationPtBr": "vayis'u lahem nashim mo'aviyot shem ha'achat Orpah veshem hashenit Rut vayeshvu sham ke'eser shanim",
+      "directTranslation": "E tomaram para si mulheres moabitas: o nome de uma era Orfa e o nome da segunda era Rute; e habitaram ali cerca de dez anos.",
+      "traditionalText": "Os quais tomaram para si mulheres moabitas; e era o nome de uma Orfa, e o da outra Rute; e ficaram ali quase dez anos."
+    },
+    {
+      "number": 5,
+      "originalText": "וַיָּמוּתוּ גַם־שְׁנֵיהֶם מַחְלוֹן וְכִלְיוֹן וַתִּשָּׁאֵר הָאִשָּׁה מִשְּׁנֵי יְלָדֶיהָ וּמֵאִישָׁהּ׃",
+      "transliterationPtBr": "vayamutu gam-sheneihem Machlon veChilyon vatisha'er ha'ishah mishenei yeladeha ume'ishah",
+      "directTranslation": "E morreram também ambos, Malom e Quiliom; e a mulher ficou desamparada, sem seus dois filhos e sem seu marido.",
+      "traditionalText": "E morreram também ambos, Malom e Quiliom, ficando só a mulher, desamparada dos seus dois filhos e de seu marido."
+    },
+    {
+      "number": 6,
+      "originalText": "וַתָּקָם הִיא וְכַלֹּתֶיהָ וַתָּשָׁב מִשְּׂדֵי מוֹאָב כִּי שָׁמְעָה בִּשְׂדֵה מוֹאָב כִּי־פָקַד יְהוָה אֶת־עַמּוֹ לָתֵת לָהֶם לָחֶם׃",
+      "transliterationPtBr": "vataqom hi vechaloteha vatashov misdei Moav ki sham'ah bisdeh Moav ki-faqad YHWH et-amo latet lahem lachem",
+      "directTranslation": "Então ela se levantou com suas noras para voltar dos campos de Moabe, pois ouvira no campo de Moabe que YHWH havia visitado seu povo, dando-lhes pão.",
+      "traditionalText": "Então se levantou ela com as suas noras, e voltou dos campos de Moabe, porquanto na terra de Moabe ouviu que o Senhor tinha visitado o seu povo, dando-lhe pão."
+    },
+    {
+      "number": 7,
+      "originalText": "וַתֵּצֵא מִן־הַמָּקוֹם אֲשֶׁר הָיְתָה־שָׁמָּה וּשְׁתֵּי כַלֹּתֶיהָ עִמָּהּ וַתֵּלַכְנָה בַדֶּרֶךְ לָשׁוּב אֶל־אֶרֶץ יְהוּדָה׃",
+      "transliterationPtBr": "vatetze min-hamaqom asher hayetah-shamah ushtei chaloteha imah vatelachnah vaderech lashuv el-eretz Yehudah",
+      "directTranslation": "E saiu do lugar onde estava, e suas duas noras com ela; e seguiram pelo caminho para retornar à terra de Judá.",
+      "traditionalText": "Por isso saiu do lugar onde estivera, e as suas duas noras com ela. E, indo elas caminhando, para voltarem para a terra de Judá,"
+    },
+    {
+      "number": 8,
+      "originalText": "וַתֹּאמֶר נָעֳמִי לִשְׁתֵּי כַלֹּתֶיהָ לֵכְנָה שֹּׁבְנָה אִשָּׁה לְבֵית אִמָּהּ יַעַשׂ יְהוָה עִמָּכֶם חֶסֶד כַּאֲשֶׁר עֲשִׂיתֶם עִם־הַמֵּתִים וְעִמָּדִי׃",
+      "transliterationPtBr": "vatomer No'omi lishtei chaloteha lechnah shovnah ishah leveit imah ya'as YHWH imachem chesed ka'asher asitem im-hametim ve'imadi",
+      "directTranslation": "E disse Noemi às suas duas noras: \"Ide, voltai cada uma para a casa de sua mãe; pratique YHWH lealdade amorosa (chesed) convosco, assim como praticastes com os falecidos e comigo!",
+      "traditionalText": "Disse Noemi às suas duas noras: Ide, voltai cada uma à casa de sua mãe; e o Senhor use convosco de benevolência, como vós usastes com os falecidos e comigo."
+    },
+    {
+      "number": 9,
+      "originalText": "יִתֵּן יְהוָה לָכֶם וּמְצֶאןָ מְנוּחָה אִשָּׁה בֵּית אִישָׁהּ וַתִּשַּׁק לָהֶן וַתִּשֶּׂאנָה קוֹלָן וַתִּבְכֶּינָה׃",
+      "transliterationPtBr": "yiten YHWH lachem umetzena menuchah ishah beit ishah vatishaq lahen vatisenah qolan vativkeinah",
+      "directTranslation": "Conceda-vos YHWH que encontreis descanso, cada uma na casa de um novo marido.\" E ela as beijou; e elas levantaram a voz e choraram.",
+      "traditionalText": "O Senhor vos dê que acheis descanso cada uma em casa de seu marido. E beijou-as, e levantaram a sua voz e choraram."
+    },
+    {
+      "number": 10,
+      "originalText": "וַתֹּאמַרְנָה־לָּהּ כִּי־אִתָּךְ נָשׁוּב לְעַמֵּךְ׃",
+      "transliterationPtBr": "vatomarnah-lah ki-itach nashuv le'amech",
+      "directTranslation": "E disseram-lhe: \"Não! Contigo retornaremos ao teu povo.\"",
+      "traditionalText": "E disseram-lhe: Certamente voltaremos contigo ao teu povo."
+    },
+    {
+      "number": 11,
+      "originalText": "וַתֹּאמֶר נָעֳמִי שֹׁבְנָה בְנֹתַי לָמָּה תֵלַכְנָה עִמִּי הַעוֹד־לִי בָנִים בְּמֵעַי וְהָיוּ לָכֶם לַאֲנָשִׁים׃",
+      "transliterationPtBr": "vatomer No'omi shovnah venotai lamah telachnah imi ha'od-li vanim beme'ai vehayu lachem la'anashim",
+      "directTranslation": "Mas disse Noemi: \"Voltai, minhas filhas; por que iríeis comigo? Acaso ainda tenho filhos em meu ventre para que vos sejam maridos?",
+      "traditionalText": "Porém Noemi disse: Voltai, minhas filhas. Por que iríeis comigo? Tenho eu ainda no meu ventre mais filhos, para que vos sejam por maridos?"
+    },
+    {
+      "number": 12,
+      "originalText": "שֹׁבְנָה בְנֹתַי לֵכְןָ כִּי זָקַנְתִּי מִהְיוֹת לְאִישׁ כִּי אָמַרְתִּי יֶשׁ־לִי תִקְוָה גַּם הָיִיתִי הַלַּיְלָה לְאִישׁ וְגַם יָלַדְתִּי בָנִים׃",
+      "transliterationPtBr": "shovnah venotai lechnah ki zaqanti mihyot le'ish ki amarti yesh-li tiqvah gam hayiti halaylah le'ish vegam yaladti vanim",
+      "directTranslation": "Voltai, minhas filhas, ide; pois sou velha demais para ter um marido. Ainda que eu dissesse 'tenho esperança', mesmo que nesta noite me casasse e desse à luz filhos,",
+      "traditionalText": "Voltai, filhas minhas, ide-vos embora, que já mui velha sou para ter marido; ainda quando eu dissesse: Tenho esperança, ou ainda que esta noite tivesse marido e ainda tivesse filhos,"
+    },
+    {
+      "number": 13,
+      "originalText": "הֲלָהֵן תְּשַׂבֵּרְנָה עַד אֲשֶׁר יִגְדָּלוּ הֲלָהֵן תֵּעָגֵנָה לְבִלְתִּי הֱיוֹת לְאִישׁ אַל בְּנֹתַי כִּי־מַר־לִי מְאֹד מִכֶּם כִּי־יָצְאָה בִי יַד־יְהוָה׃",
+      "transliterationPtBr": "halahen tesabernah ad asher yigdalu halahen te'agenah levilti heyot le'ish al benotai ki-mar-li me'od mikem ki-yatz'ah vi yad-YHWH",
+      "directTranslation": "por eles esperaríeis até que crescessem? Por eles vos prenderíeis sem ter marido? Não, minhas filhas! Pois a minha situação é muito mais amarga que a vossa, porque a mão de YHWH se voltou contra mim.\"",
+      "traditionalText": "Esperá-los-íeis até que viessem a ser grandes? Deter-vos-íeis por eles, sem tomardes marido? Não, filhas minhas, que mais amargo me é a mim do que a vós mesmas; porquanto a mão do Senhor se descarregou contra mim."
+    },
+    {
+      "number": 14,
+      "originalText": "וַתִּשֶּׂנָה קוֹלָן וַתִּבְכֶּינָה עוֹד וַתִּשַּׁק עָרְפָּה לַחֲמוֹתָהּ וְרוּת דָּבְקָה בָּהּ׃",
+      "transliterationPtBr": "vatisenah qolan vativkeinah od vatishaq Orpah lachamotah ve-Rut davqah bah",
+      "directTranslation": "Então levantaram a voz e choraram novamente; e Orfa beijou sua sogra, mas Rute se apegou firmemente a ela.",
+      "traditionalText": "Então levantaram a sua voz, e tornaram a chorar; e Orfa beijou a sua sogra, porém Rute se apegou a ela."
+    },
+    {
+      "number": 15,
+      "originalText": "וַתֹּאמֶר הִנֵּה שָׁבָה יְבִמְתֵּךְ אֶל־עַמָּהּ וְאֶל־אֱלֹהֶיהָ שׁוּבִי אַחֲרֵי יְבִמְתֵּךְ׃",
+      "transliterationPtBr": "vatomer hineh shavah yevimtech el-amah ve'el-eloheha shuvi acharei yevimtech",
+      "directTranslation": "E disse Noemi: \"Eis que tua cunhada voltou ao seu povo e aos seus deuses; volta também tu atrás da tua cunhada.\"",
+      "traditionalText": "Por isso disse Noemi: Eis que voltou tua cunhada ao seu povo e aos seus deuses; volta tu também após tua cunhada."
+    },
+    {
+      "number": 16,
+      "originalText": "וַתֹּאמֶר רוּת אַל־תִּפְגְּעִי־בִי לְעָזְבֵךְ לָשׁוּב מֵאַחֲרָיִךְ כִּי אֶל־אֲשֶׁר תֵּלְכִי אֵלֵךְ וּבַאֲשֶׁר תָּלִינִי אָלִין עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי׃",
+      "transliterationPtBr": "vatomer Rut al-tifge'i-vi le'ozvech lashuv me'acharayich ki el-asher telchi elech uva'asher talini alin amech ami ve'Elohayich Elohai",
+      "directTranslation": "Mas disse Rute: \"Não me pressiones para te deixar e parar de te seguir! Pois aonde fores, eu irei; e onde pousares, eu pousarei; o teu povo é o meu povo, e o teu Deus é o meu Deus;",
+      "traditionalText": "Disse, porém, Rute: Não me instes para que te abandone, e deixe de seguir-te; porque aonde quer que tu fores irei eu, e onde quer que pousares, ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus;",
+      "criticalStudyId": "RUT/1/16-17"
+    },
+    {
+      "number": 17,
+      "originalText": "בַּאֲשֶׁר תָּמוּתִי אָמוּת וְשָׁם אֶקָּבֵר כֹּה יַעֲשֶׂה יְהוָה לִי וְכֹה יוֹסִיף כִּי הַמָּוֶת יַפְרִיד בֵּינִי וּבֵינֵךְ׃",
+      "transliterationPtBr": "ba'asher tamuti amut vesham eqaver koh ya'aseh YHWH li vechoh yosif ki hamavet yafrid beini uveinech",
+      "directTranslation": "onde morreres, eu morrerei e ali serei sepultada. Que YHWH me castigue com rigor se outra coisa além da morte separar entre mim e ti!\"",
+      "traditionalText": "Onde quer que morreres morrerei eu, e ali serei sepultada. Faça-me assim o Senhor, e outro tanto, se outra coisa que não seja a morte me separar de ti.",
+      "criticalStudyId": "RUT/1/16-17"
+    },
+    {
+      "number": 18,
+      "originalText": "וַתֵּרֶא כִּי־מִתְאַמֶּצֶת הִיא לָלֶכֶת אִתָּהּ וַתֶּחְדַּל לְדַבֵּר אֵלֶיהָ׃",
+      "transliterationPtBr": "vatere ki-mit'ametzet hi lalechet itah vatechdal ledaber eileha",
+      "directTranslation": "Vendo Noemi que ela estava firmemente decidida a ir consigo, deixou de insistir com ela.",
+      "traditionalText": "Vendo Noemi, que de todo estava resolvida a ir com ela, deixou de lhe falar."
+    },
+    {
+      "number": 19,
+      "originalText": "וַתֵּלַכְנָה שְׁתֵּיהֶם עַד־בּוֹאָנָה בֵּית לָחֶם וַיְהִי כְּבוֹאָנָה בֵּית לֶחֶם וַתֵּהֹם כָּל־הָעִיר עֲלֵיהֶן וַתֹּאמַרְנָה הֲזֹאת נָעֳמִי׃",
+      "transliterationPtBr": "vatelachnah sheteihem ad-bo'anah beit lachem vayehi kevo'anah beit lechem vatehom kol-ha'ir aleihen vatomarnah hazot No'omi",
+      "directTranslation": "Assim caminharam as duas até chegarem a Belém. E ao chegarem a Belém, toda a cidade se agitou por causa delas; e as mulheres diziam: \"Esta é Noemi?\"",
+      "traditionalText": "Assim, pois, foram-se ambas, até que chegaram a Belém; e sucedeu que, entrando elas em Belém, toda a cidade se comoveu por causa delas, e diziam: Não é esta Noemi?"
+    },
+    {
+      "number": 20,
+      "originalText": "וַתֹּאמֶר אֲלֵיהֶן אַל־תִּקְרֶאנָה לִי נָעֳמִי קְרֶאןָ לִי מָרָא כִּי־הֵמַר שַׁדַּי לִי מְאֹד׃",
+      "transliterationPtBr": "vatomer aleihen al-tiqrenah li No'omi qerenah li Mara ki-hemar Shaddai li me'od",
+      "directTranslation": "Ela lhes respondeu: \"Não me chameis de Noemi ('Agradável'); chamai-me de Mara ('Amarga'), pois Shaddai me tratou com grande amargura!",
+      "traditionalText": "Porém ela lhes dizia: Não me chameis Noemi; chamai-me Mara; porque grande amargura me tem dado o Todo-Poderoso."
+    },
+    {
+      "number": 21,
+      "originalText": "אֲנִי מְלֵאָה הָלַכְתִּי וְרֵיקָם הֱשִׁיבַנִי יְהוָה לָמָּה תִקְרֶאנָה לִי נָעֳמִי וַיהוָה עָנָה בִי וְשַׁדַּי הֵרַע לִי׃",
+      "transliterationPtBr": "ani mele'ah halachti vereiqam heshivani YHWH lamah tiqrenah li No'omi va-YHWH anah vi veShaddai hera li",
+      "directTranslation": "Eu parti cheia, e de mãos vazias YHWH me fez voltar. Por que me chamaríeis de Noemi, se YHWH testemunhou contra mim e Shaddai me trouxe desgraça?\"",
+      "traditionalText": "Cheia parti, porém vazia o Senhor me fez tornar; por que pois me chamareis Noemi? O Senhor testifica contra mim, e o Todo-Poderoso me tem afligido tanto."
+    },
+    {
+      "number": 22,
+      "originalText": "וַתָּשָׁב נָעֳמִי וְרוּת הַמּוֹאֲבִיָּה כַלָּתָהּ עִמָּהּ הַשָּׁבָה מִשְּׂדֵי מוֹאָב וְהֵמָּה בָּאוּ בֵּית לֶחֶם בִּתְחִלַּת קְצִיר שְׂעֹרִים׃",
+      "transliterationPtBr": "vatashov No'omi ve-Rut hamo'aviyah chalatah imah hashavah misdei Moav vehemah ba'u beit lechem bitchilat qetzir se'orim",
+      "directTranslation": "Assim retornou Noemi, e com ela Rute, a moabita, sua nora, que voltara dos campos de Moabe; e chegaram a Belém no início da colheita da cevada.",
+      "traditionalText": "Assim Noemi voltou, e com ela Rute a moabita, sua nora, que veio dos campos de Moabe; e chegaram a Belém no princípio da colheita das cevadas."
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ruth 1:1-22" },
+    { "sourceId": "almeida-1911", "locator": "Rt 1:1-22" },
+    { "sourceId": "campbell-1975", "locator": "Ruth 1" },
+    { "sourceId": "sasson-1979", "locator": "Ruth 1" },
+    { "sourceId": "schipper-2016", "locator": "Ruth 1" }
+  ]
+}

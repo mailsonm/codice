@@ -1,0 +1,44 @@
+{
+  "id": "RUT/1/16-17",
+  "dossierSlugs": ["raca-etnia-e-racismo", "genero-e-papel-da-mulher"],
+  "bookTitlePtBr": "Rute",
+  "referenceLabel": "Rute 1:16-17",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַתֹּאמֶר רוּת אַל־תִּפְגְּעִי־בִי לְעָזְבֵךְ לָשׁוּב מֵאַחֲרָיִךְ כִּי אֶל־אֲשֶׁר תֵּלְכִי אֵלֵךְ וּבַאֲשֶׁר תָּלִינִי אָלִין עַמֵּךְ עַמִּי וֵאלֹהַיִךְ אֱלֹהָי׃ בַּאֲשֶׁר תָּמוּתִי אָמוּת וְשָׁם אֶקָּבֵר",
+  "transliterationPtBr": "vatomer Rut al-tifge'i-vi le'ozvech lashuv me'acharayich ki el-asher telchi elech uva'asher talini alin amech ami ve'Elohayich Elohai; ba'asher tamuti amut vesham eqaver",
+  "directTranslation": "Mas disse Rute: \"Não me pressiones para te deixar e parar de te seguir! Pois aonde fores, eu irei; e onde pousares, eu pousarei; o teu povo é o meu povo, e o teu Deus é o meu Deus; onde morreres, eu morrerei e ali serei sepultada.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Disse, porém, Rute: Não me instes para que te abandone, e deixe de seguir-te; porque aonde quer que tu fores irei eu, e onde quer que pousares, ali pousarei eu; o teu povo é o meu povo, o teu Deus é o meu Deus; Onde quer que morreres morrerei eu, e ali serei sepultada."
+  },
+  "comparisonSummary": "Esse célebre juramento é lido com frequência em casamentos modernos, mas no texto original é um voto de lealdade radical entre duas mulheres viúvas — uma israelita e uma estrangeira moabita — que não têm marido nem herança para sobreviver. O versículo 14 já prepara a cena com o verbo hebraico 'davaq' ('apegar-se firmemente'), o mesmo verbo de aliança usado em Gênesis 2:24.",
+  "historicalContext": "No período pós-exílico (quando Esdras e Neemias proibiam casamentos mistos e Deuteronômio 23:3 excluía moabitas da assembleia), o livro de Rute narra uma mulher estrangeira incorporando-se ao povo de Israel por meio da solidariedade incondicional.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["NUM/12/1-15", "RUT/4/9-17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "amech-ami",
+      "surfacePtBr": "o teu povo é o meu povo",
+      "originalScript": "עַמֵּךְ עַמִּי",
+      "transliteration": "amech ami",
+      "language": "hebraico",
+      "literalMeaning": "o teu povo [é] o meu povo",
+      "philologicalFacts": "Oração nominal hebraica direta que não requer verbo de ligação, afirmando pertença plena e imediata antes mesmo de qualquer ritual formal.",
+      "scholarlyAnalysis": "Phyllis Trible e Jeremy Schipper destacam que Rute assume um papel radicalmente ativo e autônomo em um contexto patriarcal onde a segurança feminina dependia inteiramente dos laços familiares.",
+      "bibliography": [
+        { "sourceId": "trible-1978", "locator": "pp. 166-199" },
+        { "sourceId": "schipper-2016", "locator": "Ruth 1:16-17" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ruth 1:16-17" },
+    { "sourceId": "almeida-1911", "locator": "Rt 1:16-17" },
+    { "sourceId": "trible-1978", "locator": "pp. 166-199" },
+    { "sourceId": "schipper-2016", "locator": "Ruth 1:16-17" }
+  ]
+}

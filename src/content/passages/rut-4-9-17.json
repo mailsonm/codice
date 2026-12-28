@@ -1,0 +1,46 @@
+{
+  "id": "RUT/4/9-17",
+  "dossierSlugs": ["raca-etnia-e-racismo", "casamento-divorcio-e-familia"],
+  "bookTitlePtBr": "Rute",
+  "referenceLabel": "Rute 4:9-17",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַתֹּאמַרְנָה הַנָּשִׁים אֶל־נָעֳמִי בָּרוּךְ יְהוָה אֲשֶׁר לֹא הִשְׁבִּית לָךְ גֹּאֵל הַיּוֹם ... כִּי כַלָּתֵךְ אֲשֶׁר־אֲהֵבַתֶךְ יְלָדַתּוּ אֲשֶׁר־הִיא טוֹבָה לָךְ מִשִּׁבְעָה בָּנִים׃",
+  "transliterationPtBr": "vatomarnah hanashim el-No'omi baruch YHWH asher lo hishbit lach go'el hayom ... ki chalatech asher-ahevatech yeladatu asher-hi tovah lach mishiv'ah banim",
+  "directTranslation": "Então as mulheres disseram a Noemi: \"Bendito seja YHWH, que hoje não te deixou sem parente-resgatador! ... pois tua nora, que te ama, o deu à luz — ela que vale mais para ti do que sete filhos!\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Então as mulheres disseram a Noemi: Bendito seja o Senhor, que não deixou hoje de te dar remidor ... pois tua nora, que te ama, o deu à luz, e ela te é melhor do que sete filhos."
+  },
+  "comparisonSummary": "O desfecho do livro combina o instituto jurídico do parente-resgatador (go'el) com uma das declarações mais subversivas da Bíblia Hebraica: numa cultura patriarcal e preocupada com pureza étnica, as mulheres de Belém declaram que uma estrangeira moabita 'vale mais do que sete filhos' — e a genealogia final revela que dela descende o próprio rei Davi.",
+  "historicalContext": "O termo 'go'el' (traduzido como 'remidor' na Almeida) não tinha sentido teológico abstrato: designava o parente com dever legal de impedir a perda da terra familiar e a miséria de viúvas (Lv 25:25). O casamento de Boaz com Rute responde diretamente à exclusão xenófoba de Deuteronômio 23:3.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["RUT/1/16-17", "GAL/3/28"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "goel-rute",
+      "surfacePtBr": "parente-resgatador",
+      "originalScript": "גֹּאֵל",
+      "transliteration": "go'el",
+      "language": "hebraico",
+      "literalMeaning": "parente próximo com dever legal de resgate e proteção",
+      "philologicalFacts": "Particípio ativo de גאל (ga'al, 'resgatar/recomprar'). No direito israelita antigo, cobria resgate de terras vendidas por pobreza, libertação de parentes escravizados por dívidas e proteção de viúvas.",
+      "scholarlyAnalysis": "Edward Campbell e Jeremy Schipper destacam que o livro sublinha como Rute, Boaz e as mulheres de Belém ampliam criativamente o conceito de resgate comunitário para além das fronteiras étnicas.",
+      "glossarySlug": "goel",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "גאל" },
+        { "sourceId": "campbell-1975", "locator": "Ruth 4:9-17" },
+        { "sourceId": "schipper-2016", "locator": "Ruth 4:9-17" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ruth 4:9-17" },
+    { "sourceId": "almeida-1911", "locator": "Rt 4:9-17" },
+    { "sourceId": "campbell-1975", "locator": "Ruth 4:9-17" },
+    { "sourceId": "schipper-2016", "locator": "Ruth 4:9-17" }
+  ]
+}

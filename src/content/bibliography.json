@@ -742,5 +742,35 @@
     "year": 1999,
     "publisher": "Jewish Publication Society",
     "type": "commentary"
+  },
+  {
+    "id": "campbell-1975",
+    "authors": [
+      "Edward F. Campbell Jr."
+    ],
+    "title": "Ruth: A New Translation with Introduction, Notes, and Commentary (Anchor Bible 7)",
+    "year": 1975,
+    "publisher": "Doubleday",
+    "type": "commentary"
+  },
+  {
+    "id": "sasson-1979",
+    "authors": [
+      "Jack M. Sasson"
+    ],
+    "title": "Ruth: A New Translation with a Philological Commentary and a Formalist-Folklorist Interpretation",
+    "year": 1979,
+    "publisher": "Johns Hopkins University Press",
+    "type": "commentary"
+  },
+  {
+    "id": "schipper-2016",
+    "authors": [
+      "Jeremy Schipper"
+    ],
+    "title": "Ruth: A New Translation with Introduction and Commentary (Anchor Yale Bible 7D)",
+    "year": 2016,
+    "publisher": "Yale University Press",
+    "type": "commentary"
   }
 ]

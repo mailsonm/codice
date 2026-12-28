@@ -1,0 +1,183 @@
+{
+  "slug": "rut-2",
+  "book": "RUT",
+  "chapter": 2,
+  "bookTitlePtBr": "Rute",
+  "title": "Rute 2 — O Direito à Respiga e o Encontro no Campo",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Rute 2 (23 versículos). Rute exerce o direito legal israelita da respiga — previsto em Levítico 19:9-10 e Deuteronômio 24:19 para proteger viúvas, pobres e estrangeiros. Os versículos 2 e 7 conectam-se diretamente ao estudo crítico RUT/2/2-7.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וּלְנָעֳמִי מֹדַע לְאִישָׁהּ אִישׁ גִּבּוֹר חַיִל מִמִּשְׁפַּחַת אֱלִימֶלֶךְ וּשְׁמוֹ בֹּעַז׃",
+      "transliterationPtBr": "ule-No'omi moda le'ishah ish gibor chayil mimishpachat Elimelech ushemo Bo'az",
+      "directTranslation": "E Noemi tinha um parente por parte de seu marido, um homem de valor e posses (gibor chayil), da família de Elimeleque, e seu nome era Boaz.",
+      "traditionalText": "E tinha Noemi um parente de seu marido, homem valente e poderoso, da família de Elimeleque; e era o seu nome Boaz."
+    },
+    {
+      "number": 2,
+      "originalText": "וַתֹּאמֶר רוּת הַמּוֹאֲבִיָּה אֶל־נָעֳמִי אֵלְכָה־נָּא הַשָּׂדֶה וַאֲלַקֳטָה בַשִּׁבֳּלִים אַחַר אֲשֶׁר אֶמְצָא־חֵן בְּעֵינָיו וַתֹּאמֶר לָהּ לְכִי בִתִּי׃",
+      "transliterationPtBr": "vatomer Rut hamo'aviyah el-No'omi elchah-na hasadeh va'alaqotah vashibolim achar asher emtza-chen be'einav vatomer lah lechi biti",
+      "directTranslation": "E disse Rute, a moabita, a Noemi: \"Deixa-me ir ao campo para recolher espigas atrás daquele em cujos olhos eu encontrar favor.\" E ela lhe disse: \"Vai, minha filha.\"",
+      "traditionalText": "E Rute, a moabita, disse a Noemi: Deixa-me ir ao campo, e apanharei espigas atrás daquele em cujos olhos eu achar graça. E ela disse: Vai, minha filha.",
+      "criticalStudyId": "RUT/2/2-7"
+    },
+    {
+      "number": 3,
+      "originalText": "וַתֵּלֶךְ וַתָּבוֹא וַתְּלַקֵּט בַּשָּׂדֶה אַחֲרֵי הַקֹּצְרִים וַיִּקֶר מִקְרֶהָ חֶלְקַת הַשָּׂדֶה לְבֹעַז אֲשֶׁר מִמִּשְׁפַּחַת אֱלִימֶלֶךְ׃",
+      "transliterationPtBr": "vatelech vatavo vatelaqet basadeh acharei haqotzrim vayiqer miqreha chelqat hasadeh le-Vo'az asher mimishpachat Elimelech",
+      "directTranslation": "Então ela foi, chegou e pôs-se a recolher espigas no campo atrás dos ceifeiros; e, por acaso, acabou indo à parcela do campo pertencente a Boaz, que era da família de Elimeleque.",
+      "traditionalText": "Foi, pois, e chegou, e apanhava espigas no campo após os segadores; e caiu-lhe em sorte uma parte do campo de Boaz, que era da família de Elimeleque."
+    },
+    {
+      "number": 4,
+      "originalText": "וְהִנֵּה־בֹעַז בָּא מִבֵּית לֶחֶם וַיֹּאמֶר לַקּוֹצְרִים יְהוָה עִמָּכֶם וַיֹּאמְרוּ לוֹ יְבָרֶכְךָ יְהוָה׃",
+      "transliterationPtBr": "vehineh-Vo'az ba mibeit lechem vayomer laqotzrim YHWH imachem vayomru lo yevarechecha YHWH",
+      "directTranslation": "E eis que Boaz chegou de Belém e disse aos ceifeiros: \"YHWH esteja convosco!\" E eles lhe responderam: \"YHWH te abençoe!\"",
+      "traditionalText": "E eis que Boaz veio de Belém, e disse aos segadores: O Senhor seja convosco. E disseram-lhe eles: O Senhor te abençoe."
+    },
+    {
+      "number": 5,
+      "originalText": "וַיֹּאמֶר בֹּעַז לְנַעֲרוֹ הַנִּצָּב עַל־הַקּוֹצְרִים לְמִי הַנַּעֲרָה הַזֹּאת׃",
+      "transliterationPtBr": "vayomer Bo'az lena'aro hanitzav al-haqotzrim lemi hana'arah hazot",
+      "directTranslation": "E perguntou Boaz ao seu capataz encarregado dos ceifeiros: \"A quem pertence esta jovem?\"",
+      "traditionalText": "Depois disse Boaz a seu moço, que estava posto sobre os segadores: De quem é esta moça?"
+    },
+    {
+      "number": 6,
+      "originalText": "וַיַּעַן הַנַּעַר הַנִּצָּב עַל־הַקּוֹצְרִים וַיֹּאמַר נַעֲרָה מוֹאֲבִיָּה הִיא הַשָּׁבָה עִם־נָעֳמִי מִשְּׂדֵי מוֹאָב׃",
+      "transliterationPtBr": "vaya'an hana'ar hanitzav al-haqotzrim vayomar na'arah mo'aviyah hi hashavah im-No'omi misdei Moav",
+      "directTranslation": "E respondeu o capataz encarregado dos ceifeiros, dizendo: \"É uma jovem moabita, a que voltou com Noemi dos campos de Moabe.",
+      "traditionalText": "E respondeu o moço, que estava posto sobre os segadores, e disse: Esta é a moça moabita que voltou com Noemi dos campos de Moabe."
+    },
+    {
+      "number": 7,
+      "originalText": "וַתֹּאמֶר אֲלַקֳטָה־נָּא וְאָסַפְתִּי בָעֳמָרִים אַחֲרֵי הַקּוֹצְרִים וַתָּבוֹא וַתַּעֲמוֹד מֵאָז הַבֹּקֶר וְעַד־עַתָּה זֶה שִׁבְתָּהּ הַבַּיִת מְעָט׃",
+      "transliterationPtBr": "vatomer alaqotah-na ve'asafti va'omarim acharei haqotzrim vatavo vata'amod me'az haboqer ve'ad-atah zeh shivtah habayit me'at",
+      "directTranslation": "Ela pediu: 'Deixa-me recolher espigas e juntar entre os feixes atrás dos ceifeiros.' E veio e permaneceu em pé desde a manhã até agora, tendo descansado no abrigo apenas um pouco.\"",
+      "traditionalText": "Disse-me ela: Deixa-me colher espigas, e ajuntá-las entre as gavelas após os segadores. Assim ela veio, e desde pela manhã está aqui até agora, a não ser um pouco que esteve sentada em casa.",
+      "criticalStudyId": "RUT/2/2-7"
+    },
+    {
+      "number": 8,
+      "originalText": "וַיֹּאמֶר בֹּעַז אֶל־רוּת הֲלוֹא שָׁמַעַתְּ בִּתִּי אַל־תֵּלְכִי לִלְקֹט בְּשָׂדֶה אַחֵר וְגַם לֹא תַעֲבוּרִי מִזֶּה וְכֹה תִדְבָּקִין עִם־נַעֲרֹתָי׃",
+      "transliterationPtBr": "vayomer Bo'az el-Rut halo shamat biti al-telchi lilqot besadeh acher vegam lo ta'avuri mizeh vechoh tidbaqin im-na'arotai",
+      "directTranslation": "Então disse Boaz a Rute: \"Ouve bem, minha filha: não vás recolher espigas em outro campo, nem saias daqui, mas fica bem junto às minhas trabalhadoras.",
+      "traditionalText": "Então disse Boaz a Rute: Não ouves, filha minha? Não vás colher em outro campo, nem tampouco passes daqui; porém aqui te ajuntarás com as minhas moças."
+    },
+    {
+      "number": 9,
+      "originalText": "עֵינַיִךְ בַּשָּׂדֶה אֲשֶׁר־יִקְצֹרוּן וְהָלַכְתְּ אַחֲרֵיהֶן הֲלוֹא צִוִּיתִי אֶת־הַנְּעָרִים לְבִלְתִּי נָגְעֵךְ וְצָמִת וְהָלַכְתְּ אֶל־הַכֵּלִים וְשָׁתִית מֵאֲשֶׁר יִשְׁאֲבוּן הַנְּעָרִים׃",
+      "transliterationPtBr": "einayich basadeh asher-yiqtzorun vehalacht achareihen halo tziviti et-hane'arim levilti nog'ech vetzamit vehalacht el-hakelim veshatit me'asher yish'avun hane'arim",
+      "directTranslation": "Põe teus olhos no campo onde estiverem ceifando e segue atrás delas. Porventura não ordenei aos rapazes que não te incomodem? E, se tiveres sede, vai até as jarras e bebe da água que os rapazes tirarem.\"",
+      "traditionalText": "Os teus olhos estarão atentos no campo que segarem, e irás após elas; não dei ordem aos moços, que não te molestem? Tendo tu sede, vai aos vasos, e bebe do que os moços tirarem."
+    },
+    {
+      "number": 10,
+      "originalText": "וַתִּפֹּל עַל־פָּנֶיהָ וַתִּשְׁתַּחוּ אָרְצָה וַתֹּאמֶר אֵלָיו מַדּוּעַ מָצָאתִי חֵן בְּעֵינֶיךָ לְהַכִּירֵנִי וְאָנֹכִי נָכְרִיָּה׃",
+      "transliterationPtBr": "vatipol al-paneha vatishtachu artzah vatomer elav madua matzati chen be'eineicha lehakireni ve'anochi nochriyah",
+      "directTranslation": "Então ela se inclinou com o rosto em terra e lhe disse: \"Por que encontrei favor aos teus olhos, a ponto de me reconheceres, sendo eu uma estrangeira?\"",
+      "traditionalText": "Então ela caiu sobre o seu rosto, e se inclinou à terra; e disse-lhe: Por que achei graça em teus olhos, para que faças caso de mim, sendo eu uma estrangeira?"
+    },
+    {
+      "number": 11,
+      "originalText": "וַיַּעַן בֹּעַז וַיֹּאמֶר לָהּ הֻגֵּד הֻגַּד לִי כֹּל אֲשֶׁר־עָשִׂית אֶת־חֲמוֹתֵךְ אַחֲרֵי מוֹת אִישֵׁךְ וַתַּעַזְבִי אָבִיךְ וְאִמֵּךְ וְאֶרֶץ מוֹלַדְתֵּךְ וַתֵּלְכִי אֶל־עַם אֲשֶׁר לֹא־יָדַעַתְּ תְּמוֹל שִׁלְשׁוֹם׃",
+      "transliterationPtBr": "vaya'an Bo'az vayomer lah huged hugad li kol asher-asit et-chamotech acharei mot ishech vata'azvi avich ve'imech ve'eretz moladetech vatelchi el-am asher lo-yadat temol shilshom",
+      "directTranslation": "E respondeu Boaz e lhe disse: \"Contaram-me em detalhe tudo o que fizeste por tua sogra após a morte de teu marido, e como deixaste teu pai, tua mãe e a terra de teu nascimento para vires a um povo que não conhecias antes.",
+      "traditionalText": "E respondeu Boaz, e disse-lhe: Bem se me contou quanto fizeste à tua sogra, depois da morte de teu marido; e deixaste a teu pai e a tua mãe, e a terra onde nasceste, e vieste para um povo que antes não conheceste."
+    },
+    {
+      "number": 12,
+      "originalText": "יְשַׁלֵּם יְהוָה פָּעֳלֵךְ וּתְהִי מַשְׂכֻּרְתֵּךְ שְׁלֵמָה מֵעִם יְהוָה אֱלֹהֵי יִשְׂרָאֵל אֲשֶׁר־בָּאת לַחֲסוֹת תַּחַת־כְּנָפָיו׃",
+      "transliterationPtBr": "yeshalem YHWH po'olech utehi maskurtech shelemah me'im YHWH Elohei Yisrael asher-bat lachasot tachat-kenafav",
+      "directTranslation": "Recompense YHWH o que fizeste, e seja plena a tua paga da parte de YHWH, Deus de Israel, sob cujas asas vieste buscar refúgio!\"",
+      "traditionalText": "O Senhor pague o teu feito, e te seja concedido pleno galardão da parte do Senhor Deus de Israel, sob cujas asas te vieste abrigar."
+    },
+    {
+      "number": 13,
+      "originalText": "וַתֹּאמֶר אֶמְצָא־חֵן בְּעֵינֶיךָ אֲדֹנִי כִּי נִחַמְתָּנִי וְכִי דִבַּרְתָּ עַל־לֵב שִׁפְחָתֶךָ וְאָנֹכִי לֹא אֶהְיֶה כְּאַחַת שִׁפְחֹתֶיךָ׃",
+      "transliterationPtBr": "vatomer emtza-chen be'eineicha adoni ki nichamtani vechi dibarta al-lev shifchatech ve'anochi lo ehyeh ke'achat shifchoteicha",
+      "directTranslation": "Ela disse: \"Continue eu encontrando favor aos teus olhos, meu senhor; pois me consolaste e falaste com carinho ao coração de tua serva, embora eu nem mesmo seja como uma de tuas servas.\"",
+      "traditionalText": "E disse ela: Ache eu graça em teus olhos, senhor meu, pois me consolaste, e falaste ao coração da tua serva, não sendo eu nem ainda como uma das tuas criadas."
+    },
+    {
+      "number": 14,
+      "originalText": "וַיֹּאמֶר לָה בֹעַז לְעֵת הָאֹכֶל גֹּשִׁי הֲלֹם וְאָכַלְתְּ מִן־הַלֶּחֶם וְטָבַלְתְּ פִּתֵּךְ בַּחֹמֶץ וַתֵּשֶׁב מִצַּד הַקּוֹצְרִים וַיִּצְבָּט־לָהּ קָלִי וַתֹּאכַל וַתִּשְׂבַּע וַתֹּתַר׃",
+      "transliterationPtBr": "vayomer lah Vo'az le'et ha'ochel goshi halom ve'achalt min-halechem vetavalt pitech bachometz vateshev mitzad haqotzrim vayitzbat-lah qali vatochal vatisba vatotar",
+      "directTranslation": "E disse-lhe Boaz na hora da refeição: \"Chega aqui, come do pão e molha teu pedaço no vinagre.\" Ela sentou-se ao lado dos ceifeiros; ele lhe serviu grão tostado, ela comeu, saciou-se e ainda sobrou.",
+      "traditionalText": "E, sendo já hora de comer, disse-lhe Boaz: Achega-te aqui, e come do pão, e molha o teu bocado no vinagre. E ela se assentou ao lado dos segadores, e ele lhe deu do trigo tostado, e comeu, e se fartou, e ainda lhe sobejou."
+    },
+    {
+      "number": 15,
+      "originalText": "וַתָּקָם לְלַקֵּט וַיְצַו בֹּעַז אֶת־נְעָרָיו לֵאמֹר גַּם בֵּין הָעֳמָרִים תְּלַקֵּט וְלֹא תַכְלִימוּהָ׃",
+      "transliterationPtBr": "vataqom lelaqet vayetzav Bo'az et-ne'arav lemor gam bein ha'omarim telaqet velo tachlimuha",
+      "directTranslation": "Quando ela se levantou para recolher espigas, Boaz ordenou aos seus rapazes: \"Que ela recolha até mesmo entre os feixes, e não a humilheis.",
+      "traditionalText": "E, levantando-se ela a colher, Boaz deu ordem aos seus moços, dizendo: Até entre as gavelas deixai-a colher, e não a repreendais."
+    },
+    {
+      "number": 16,
+      "originalText": "וְגַם שֹׁל־תָּשֹׁלּוּ לָהּ מִן־הַצְּבָתִים וַעֲזַבְתֶּם וְלִקְּטָה וְלֹא תִגְעֲרוּ־בָהּ׃",
+      "transliterationPtBr": "vegam shol-tasholu lah min-hatzevatim va'azavtem veliqetah velo tig'aru-vah",
+      "directTranslation": "E deixai cair para ela, de propósito, espigas dos molhos; deixai-as para que ela recolha, e não a repreendais.\"",
+      "traditionalText": "E tirai também dos molhos para ela, e deixai-o ficar para que o colha, e não a repreendais."
+    },
+    {
+      "number": 17,
+      "originalText": "וַתְּלַקֵּט בַּשָּׂדֶה עַד־הָעָרֶב וַתַּחְבֹּט אֵת אֲשֶׁר־לִקֵּטָה וַיְהִי כְּאֵיפָה שְׂעֹרִים׃",
+      "transliterationPtBr": "vatelaqet basadeh ad-ha'arev vatachbot et asher-liqetah vayehi ke'eifah se'orim",
+      "directTranslation": "Assim ela recolheu espigas no campo até a tarde; e debulhou o que havia colhido, e deu cerca de um efa de cevada.",
+      "traditionalText": "E esteve ela apanhando naquele campo até à tarde; e debulhou o que apanhou, e foi quase um efa de cevada."
+    },
+    {
+      "number": 18,
+      "originalText": "וַתִּשָּׂא וַתָּבוֹא הָעִיר וַתֵּרֶא חֲמוֹתָהּ אֵת אֲשֶׁר־לִקֵּטָה וַתּוֹצֵא וַתִּתֶּן־לָהּ אֵת אֲשֶׁר־הוֹתִרָה מִשָּׂבְעָהּ׃",
+      "transliterationPtBr": "vatisa vatavo ha'ir vatere chamotah et asher-liqetah vatotze vatiten-lah et asher-hotirah misov'ah",
+      "directTranslation": "Ela o carregou e entrou na cidade; e sua sogra viu o que havia colhido. Também tirou e lhe deu o que sobrara de sua refeição.",
+      "traditionalText": "E tomou-o, e veio à cidade; e viu sua sogra o que tinha apanhado; também tirou, e deu-lhe o que sobejara depois de fartar-se."
+    },
+    {
+      "number": 19,
+      "originalText": "וַתֹּאמֶר לָהּ חֲמוֹתָהּ אֵיפֹה לִקַּטְתְּ הַיּוֹם וְאָנָה עָשִׂית יְהִי מַכִּירֵךְ בָּרוּךְ וַתַּגֵּד לַחֲמוֹתָהּ אֵת אֲשֶׁר־עָשְׂתָה עִמּוֹ וַתֹּאמֶר שֵׁם הָאִישׁ אֲשֶׁר עָשִׂיתִי עִמּוֹ הַיּוֹם בֹּעַז׃",
+      "transliterationPtBr": "vatomer lah chamotah eifoh liqatet hayom ve'anah asit yehi makirech baruch vataged lachamotah et asher-astah imo vatomer shem ha'ish asher asiti imo hayom Bo'az",
+      "directTranslation": "Então sua sogra lhe perguntou: \"Onde colheste hoje, e onde trabalhaste? Bendito seja quem te acolheu!\" Ela contou à sogra com quem trabalhara e disse: \"O nome do homem com quem trabalhei hoje é Boaz.\"",
+      "traditionalText": "Então disse-lhe sua sogra: Onde colheste hoje, e onde trabalhaste? Bendito seja aquele que te reconheceu. E relatou à sua sogra com quem tinha trabalhado, e disse: O nome do homem com quem hoje trabalhei é Boaz."
+    },
+    {
+      "number": 20,
+      "originalText": "וַתֹּאמֶר נָעֳמִי לְכַלָּתָהּ בָּרוּךְ הוּא לַיהוָה אֲשֶׁר לֹא־עָזַב חַסְדּוֹ אֶת־הַחַיִּים וְאֶת־הַמֵּתִים וַתֹּאמֶר לָהּ נָעֳמִי קָרוֹב לָנוּ הָאִישׁ מִגֹּאֲלֵנוּ הוּא׃",
+      "transliterationPtBr": "vatomer No'omi lechalatah baruch hu la-YHWH asher lo-azav chasdo et-hachayim ve'et-hametim vatomer lah No'omi qarov lanu ha'ish migo'alenu hu",
+      "directTranslation": "E disse Noemi à sua nora: \"Bendito seja ele por YHWH, que não deixou de mostrar sua lealdade amorosa (chesed) aos vivos e aos mortos!\" E acrescentou Noemi: \"Esse homem é parente próximo nosso; ele é um dos nossos resgatadores.\"",
+      "traditionalText": "Então Noemi disse à sua nora: Bendito seja ele do Senhor, que ainda não tem deixado a sua beneficência nem para com os vivos nem para com os mortos. Disse-lhe mais Noemi: Este homem é nosso parente chegado, e um dentre os nossos remidores."
+    },
+    {
+      "number": 21,
+      "originalText": "וַתֹּאמֶר רוּת הַמּוֹאֲבִיָּה גַּם כִּי־אָמַר אֵלַי עִם־הַנְּעָרִים אֲשֶׁר־לִי תִּדְבָּקִין עַד אִם־כִּלּוּ אֵת כָּל־הַקָּצִיר אֲשֶׁר־לִי׃",
+      "transliterationPtBr": "vatomer Rut hamo'aviyah gam ki-amar elai im-hane'arim asher-li tidbaqin ad im-kilu et kol-haqatzir asher-li",
+      "directTranslation": "E disse Rute, a moabita: \"Além disso, ele me disse: 'Permanece junto aos meus trabalhadores até que terminem toda a minha colheita.'\"",
+      "traditionalText": "E disse Rute, a moabita: Também ainda me disse: Com os moços que tenho te ajuntarás, até que acabem toda a sega que tenho."
+    },
+    {
+      "number": 22,
+      "originalText": "וַתֹּאמֶר נָעֳמִי אֶל־רוּת כַּלָּתָהּ טוֹב בִּתִּי כִּי תֵצְאִי עִם־נַעֲרוֹתָיו וְלֹא יִפְגְּעוּ־בָךְ בְּשָׂדֶה אַחֵר׃",
+      "transliterationPtBr": "vatomer No'omi el-Rut kalatah tov biti ki tetz'i im-na'arotav velo yifge'u-vach besadeh acher",
+      "directTranslation": "E disse Noemi a Rute, sua nora: \"É bom, minha filha, que saias com as trabalhadoras dele, para que não te maltratem em outro campo.\"",
+      "traditionalText": "E disse Noemi a sua nora, Rute: Melhor é, filha minha, que saias com as suas moças, para que noutro campo não te encontrem."
+    },
+    {
+      "number": 23,
+      "originalText": "וַתִּדְבַּק בְּנַעֲרוֹת בֹּעַז לְלַקֵּט עַד־כְּלוֹת קְצִיר־הַשְּׂעֹרִים וּקְצִיר הַחִטִּים וַתֵּשֶׁב אֶת־חֲמוֹתָהּ׃",
+      "transliterationPtBr": "vatidbaq bena'arot Bo'az lelaqet ad-kelot qetzir-hase'orim uqetzir hachitim vateshev et-chamotah",
+      "directTranslation": "Assim ela permaneceu junto às trabalhadoras de Boaz para recolher espigas até o fim da colheita da cevada e do trigo; e continuou morando com sua sogra.",
+      "traditionalText": "Assim, ajuntou-se com as moças de Boaz, para colher até que a sega das cevadas e dos trigos se acabou; e ficou com a sua sogra."
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ruth 2:1-23" },
+    { "sourceId": "almeida-1911", "locator": "Rt 2:1-23" },
+    { "sourceId": "campbell-1975", "locator": "Ruth 2" },
+    { "sourceId": "sasson-1979", "locator": "Ruth 2" },
+    { "sourceId": "schipper-2016", "locator": "Ruth 2" }
+  ]
+}

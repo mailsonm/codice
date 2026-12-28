@@ -1,0 +1,44 @@
+{
+  "id": "RUT/2/2-7",
+  "dossierSlugs": ["dinheiro-dizimo-e-prosperidade"],
+  "bookTitlePtBr": "Rute",
+  "referenceLabel": "Rute 2:2-7",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַתֹּאמֶר רוּת הַמּוֹאֲבִיָּה אֶל־נָעֳמִי אֵלְכָה־נָּא הַשָּׂדֶה וַאֲלַקֳטָה בַשִּׁבֳּלִים אַחַר אֲשֶׁר אֶמְצָא־חֵן בְּעֵינָיו",
+  "transliterationPtBr": "vatomer Rut hamo'aviyah el-No'omi elchah-na hasadeh va'alaqotah vashibolim achar asher emtza-chen be'einav",
+  "directTranslation": "E disse Rute, a moabita, a Noemi: \"Deixa-me ir ao campo para recolher espigas atrás daquele em cujos olhos eu encontrar favor.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E Rute, a moabita, disse a Noemi: Deixa-me ir ao campo, e apanharei espigas atrás daquele em cujos olhos eu achar graça."
+  },
+  "comparisonSummary": "Leituras individualistas tratam a respiga como mera 'esmola' ou caridade voluntária de Boaz. Na legislação da Torá, porém, recolher espigas (laqat) era um direito social obrigatório dos pobres, das viúvas e dos estrangeiros (Lv 19:9-10; Dt 24:19), garantindo dignidade e subsistência pela justiça comunitária.",
+  "historicalContext": "Como migrante recém-chegada sem terras nem marido, Rute dependia da efetividade prática dessas leis agrárias de proteção. Boaz não apenas cumpre a lei, mas instrui seus trabalhadores a não humilhá-la nem assediá-la (Rt 2:9, 15).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MAL/3/10"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "laqat-respiga",
+      "surfacePtBr": "recolher espigas",
+      "originalScript": "וַאֲלַקֳטָה בַשִּׁבֳּלִים",
+      "transliteration": "va'alaqotah vashibolim",
+      "language": "hebraico",
+      "literalMeaning": "recolher/respigar espigas caídas",
+      "philologicalFacts": "Verbo לקט (laqat), termo técnico jurídico usado em Levítico 19:9 e 23:22 para a coleta garantida aos vulneráveis após a passagem dos ceifeiros.",
+      "scholarlyAnalysis": "Edward Campbell e Jeremy Schipper mostram que o livro de Rute ilustra a ética econômica solidária do Israel antigo, em forte contraste com discursos que reduzem solidariedade a favor paternalista.",
+      "bibliography": [
+        { "sourceId": "campbell-1975", "locator": "Ruth 2:2-7" },
+        { "sourceId": "schipper-2016", "locator": "Ruth 2:2-7" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ruth 2:2-7" },
+    { "sourceId": "almeida-1911", "locator": "Rt 2:2-7" },
+    { "sourceId": "campbell-1975", "locator": "Ruth 2:2-7" },
+    { "sourceId": "schipper-2016", "locator": "Ruth 2:2-7" }
+  ]
+}

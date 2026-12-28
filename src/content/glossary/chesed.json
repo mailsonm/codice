@@ -11,7 +11,7 @@
   "consensusLevel": "consenso-amplo",
   "editorialStatus": "curated-bibliography",
   "reviewers": [],
-  "relatedPassages": ["JON/4/1-11"],
+  "relatedPassages": ["RUT/3/9-11", "JON/4/1-11"],
   "bibliography": [
     { "sourceId": "halot-2000", "locator": "חֶסֶד" },
     { "sourceId": "sasson-1990", "locator": "Jonah 4:2" },

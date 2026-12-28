@@ -1,0 +1,62 @@
+{
+  "id": "RUT/3/9-11",
+  "dossierSlugs": ["genero-e-papel-da-mulher"],
+  "bookTitlePtBr": "Rute",
+  "referenceLabel": "Rute 3:9-11",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַתֹּאמֶר אָנֹכִי רוּת אֲמָתֶךָ וּפָרַשְׂתָּ כְנָפְךָ עַל־אֲמָתְךָ כִּי גֹאֵל אָתָּה׃ ... כִּי יוֹדֵעַ כָּל־שַׁעַר עַמִּי כִּי אֵשֶׁת חַיִל אָתְּ׃",
+  "transliterationPtBr": "vatomer anochi Rut amatech ufarasta chenafcha al-amatech ki go'el atah; ... ki yodea kol-sha'ar ami ki eshet chayil at",
+  "directTranslation": "Ela respondeu: \"Sou Rute, tua serva; estende a borda do teu manto sobre tua serva, pois tu és parente-resgatador.\" ... \"Fizeste esta tua lealdade amorosa final ainda maior que a primeira... pois toda a assembleia do meu povo sabe que tu és uma mulher de valor e força.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E ela disse: Sou Rute, tua serva; estende pois tua aba sobre a tua serva, porque tu és o remidor. ... melhor fizeste esta tua última benevolência do que a primeira ... pois toda a cidade do meu povo sabe que és mulher virtuosa."
+  },
+  "comparisonSummary": "A tradução clássica 'mulher virtuosa' soa passiva e moralista em português moderno. No hebraico, Boaz chama Rute de 'eshet chayil' — exatamente a mesma raiz de coragem, capacidade e força ('chayil') usada para descrever o próprio Boaz em Rute 2:1 ('gibor chayil'). Além disso, 'kanaf' (borda do manto/asa) ecoa a bênção de Rute 2:12 ('sob cujas asas vieste buscar refúgio').",
+  "historicalContext": "Na eira noturna, Rute reinterpreta as palavras de Boaz com firmeza: quem orara para que Deus a abrigasse 'sob suas asas' é agora convidado por ela a agir concretamente como protetor e resgatador.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/2/18", "RUT/1/16-17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "eshet-chayil",
+      "surfacePtBr": "mulher de valor e força",
+      "originalScript": "אֵשֶׁת חַיִל",
+      "transliteration": "eshet chayil",
+      "language": "hebraico",
+      "literalMeaning": "mulher de força, vigor, competência e nobreza",
+      "philologicalFacts": "Expressão rara na Bíblia Hebraica (Rt 3:11; Pv 12:4; 31:10). O substantivo חַיִל (chayil) significa força militar, capacidade econômica, coragem e dignidade.",
+      "scholarlyAnalysis": "Carol Meyers e Jack Sasson enfatizam que traduzir eshet chayil por 'virtuosa' apaga a autonomia, liderança e coragem prática de Rute.",
+      "glossarySlug": "eshet-chayil",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "חַיִל" },
+        { "sourceId": "meyers-2013", "locator": "pp. 166-179" },
+        { "sourceId": "sasson-1979", "locator": "Ruth 3:11" }
+      ]
+    },
+    {
+      "id": "chasdech-rute",
+      "surfacePtBr": "tua lealdade amorosa",
+      "originalScript": "חַסְדֵּךְ",
+      "transliteration": "chasdech",
+      "language": "hebraico",
+      "literalMeaning": "tua lealdade solidária e fidelidade pactual",
+      "philologicalFacts": "Substantivo חֶסֶד (chesed) com sufixo possessivo feminino singular.",
+      "scholarlyAnalysis": "Boaz atribui chesed diretamente à iniciativa de Rute — elevando a estrangeira moabita a exemplo moral máximo dentro da comunidade de Israel.",
+      "glossarySlug": "chesed",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "חֶסֶד" },
+        { "sourceId": "sasson-1979", "locator": "Ruth 3:10" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Ruth 3:9-11" },
+    { "sourceId": "almeida-1911", "locator": "Rt 3:9-11" },
+    { "sourceId": "halot-2000", "locator": "חַיִל; חֶסֶד" },
+    { "sourceId": "sasson-1979", "locator": "Ruth 3:9-11" },
+    { "sourceId": "meyers-2013", "locator": "pp. 166-179" }
+  ]
+}

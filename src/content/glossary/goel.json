@@ -1,0 +1,20 @@
+{
+  "slug": "goel",
+  "term": "Go'el",
+  "originalScript": "גֹּאֵל",
+  "transliteration": "go'el",
+  "language": "hebraico",
+  "traditionalRendering": "remidor / redentor",
+  "directSense": "parente próximo com dever legal de resgate e proteção familiar",
+  "philologicalFacts": "Particípio de גאל (ga'al). No direito antigo de Israel (Lv 25; Rt 4), o go'el resgatava terras hipotecadas e familiares em situação de miséria ou dívida.",
+  "misconceptionHistory": "Leituras exclusivamente espirituais de 'redentor' escondem a dimensão jurídica, econômica e solidária do instituto no Antigo Testamento, central em todo o enredo de Rute.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["RUT/4/9-17"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "גאל" },
+    { "sourceId": "campbell-1975", "locator": "Ruth 4" },
+    { "sourceId": "sasson-1979", "locator": "Ruth 4" }
+  ]
+}
