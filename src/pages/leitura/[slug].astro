@@ -1,8 +1,12 @@
 ---
-import { getPassagePath, withBase } from '../../domain/url';
+import { getChapterPath, getPassagePath, withBase } from '../../domain/url';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { loadValidatedCorpus } from '../../lib/content-loader';
-import { formatBibliographyRef, getLanguageMeta } from '../../lib/presentation';
+import {
+  formatBibliographyRef,
+  getAdjacentChapters,
+  getLanguageMeta,
+} from '../../lib/presentation';
 
 export function getStaticPaths() {
   const corpus = loadValidatedCorpus();
@@ -16,6 +20,7 @@ const { chapter } = Astro.props;
 const corpus = loadValidatedCorpus();
 const base = import.meta.env.BASE_URL;
 const { isRtl, langCode, scriptClass } = getLanguageMeta(chapter.language);
+const { prev, next, bookChapters } = getAdjacentChapters(chapter, corpus.chapters);
 ---
 
 <BaseLayout
@@ -113,4 +118,45 @@ const { isRtl, langCode, scriptClass } = getLanguageMeta(chapter.language);
       </section>
     </div>
   </article>
+
+  {
+    bookChapters.length > 1 && (
+      <nav class="chapter-pager" aria-label={`Navegação entre capítulos de ${chapter.bookTitlePtBr}`}>
+        <div class="chapter-pager-side">
+          {prev && (
+            <a class="btn" href={getChapterPath(prev.slug, base)} data-nav-dir="prev">
+              ← {prev.bookTitlePtBr} {prev.chapter}
+            </a>
+          )}
+        </div>
+
+        <div class="chapter-pills chapter-pager-center">
+          {bookChapters.map((item) => (
+            <a
+              class="chapter-pill"
+              href={getChapterPath(item.slug, base)}
+              aria-current={item.slug === chapter.slug ? 'page' : undefined}
+              data-nav-dir={
+                item.chapter < chapter.chapter
+                  ? 'prev'
+                  : item.chapter > chapter.chapter
+                    ? 'next'
+                    : undefined
+              }
+            >
+              Cap. {item.chapter}
+            </a>
+          ))}
+        </div>
+
+        <div class="chapter-pager-side chapter-pager-side--end">
+          {next && (
+            <a class="btn btn-primary" href={getChapterPath(next.slug, base)} data-nav-dir="next">
+              {next.bookTitlePtBr} {next.chapter} →
+            </a>
+          )}
+        </div>
+      </nav>
+    )
+  }
 </BaseLayout>

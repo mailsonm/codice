@@ -1,0 +1,47 @@
+{
+  "id": "JON/2/2",
+  "dossierSlugs": ["inferno-julgamento-e-pos-vida"],
+  "bookTitlePtBr": "Jonas",
+  "referenceLabel": "Jonas 2:2",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיֹּאמֶר קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי מִבֶּטֶן שְׁאוֹל שִׁוַּעְתִּי שָׁמַעְתָּ קוֹלִי׃",
+  "transliterationPtBr": "vayomer qarati mitzarah li el-YHWH vaya'aneni mibeten sheol shivati shamata qoli",
+  "directTranslation": "e disse: \"Clamei em minha angústia a YHWH, e ele me respondeu; do ventre do Sheol gritei por socorro, e ouviste a minha voz.\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E disse: Na minha angústia clamei ao Senhor, e ele me respondeu; do ventre do inferno gritei, e tu ouviste a minha voz."
+  },
+  "comparisonSummary": "A Almeida Clássica (1911) traduz 'שְׁאוֹל' (Sheol) como 'inferno', criando a impressão bizarra de que Jonas gritou de dentro de um lugar de tormento eterno. Na verdade, o salmista de Jonas 2 está vivo dentro de um peixe e usa a metáfora clássica do Sheol — a sepultura ou o abismo subterrâneo dos mortos — para descrever uma situação de quase-morte.",
+  "historicalContext": "Na numeração do Texto Massorético (BHS/WLC), este versículo é Jonas 2:3. Em todo o Antigo Testamento, Sheol designa o destino comum de todos os mortos (ou a beira da sepultura em orações de resgate, como Sl 16:10 e Sl 30:3), nunca o inferno punitivo eterno desenvolvido séculos mais tarde.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["PSA/16/10", "JON/1/17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "sheol-jonah",
+      "surfacePtBr": "Sheol",
+      "originalScript": "שְׁאוֹל",
+      "transliteration": "she'ol",
+      "language": "hebraico",
+      "literalMeaning": "sepultura, morada subterrânea dos mortos",
+      "philologicalFacts": "Ocorre 66 vezes na Bíblia Hebraica, frequentemente em paralelo com 'cova' (shachat, v. 6) e 'profundezas do mar'.",
+      "scholarlyAnalysis": "Philip Johnston e Jack Sasson observam que verter Sheol por 'inferno' projeta sobre o salmo de Jonas uma geografia pós-morte cristã posterior que está ausente do texto hebraico.",
+      "glossarySlug": "sheol",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "pp. 1368-1370" },
+        { "sourceId": "johnston-2002", "locator": "pp. 69-85" },
+        { "sourceId": "sasson-1990", "locator": "Jonah 2:3 (MT)" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 2:3 (MT)" },
+    { "sourceId": "almeida-1911", "locator": "Jn 2:2" },
+    { "sourceId": "johnston-2002", "locator": "pp. 69-85" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 2:3 (MT)" },
+    { "sourceId": "simon-1999", "locator": "Jonah 2:3 (MT)" }
+  ]
+}

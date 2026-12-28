@@ -117,3 +117,24 @@ export function findChapterContextForPassage(
   }
   return null;
 }
+
+export interface AdjacentChapters {
+  prev: Chapter | null;
+  next: Chapter | null;
+  bookChapters: Chapter[];
+}
+
+export function getAdjacentChapters(
+  current: Chapter,
+  chapters: Chapter[],
+): AdjacentChapters {
+  const bookChapters = chapters
+    .filter((c) => c.book === current.book)
+    .sort((a, b) => a.chapter - b.chapter);
+  const idx = bookChapters.findIndex((c) => c.slug === current.slug);
+  return {
+    prev: idx > 0 ? (bookChapters[idx - 1] ?? null) : null,
+    next: idx >= 0 && idx < bookChapters.length - 1 ? (bookChapters[idx + 1] ?? null) : null,
+    bookChapters,
+  };
+}

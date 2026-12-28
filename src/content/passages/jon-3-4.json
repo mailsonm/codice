@@ -1,0 +1,46 @@
+{
+  "id": "JON/3/4",
+  "dossierSlugs": ["fe-graca-arrependimento-e-salvacao"],
+  "bookTitlePtBr": "Jonas",
+  "referenceLabel": "Jonas 3:4",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיָּחֶל יוֹנָה לָבוֹא בָעִיר מַהֲלַךְ יוֹם אֶחָד וַיִּקְרָא וַיֹּאמַר עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת׃",
+  "transliterationPtBr": "vayachel Yonah lavo va'ir mahalac yom echad vayiqra vayomar od arba'im yom ve-Nineveh nehpachet",
+  "directTranslation": "E começou Jonas a adentrar a cidade um dia de caminhada; e clamou e disse: \"Ainda quarenta dias, e Nínive será virada do avesso!\"",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E começou Jonas a entrar pela cidade caminho de um dia, e pregava, dizendo: Ainda quarenta dias, e Nínive será subvertida."
+  },
+  "comparisonSummary": "A pregação de Jonas tem apenas cinco palavras em hebraico e não traz nenhum convite explícito ao arrependimento. Sua força está no duplo sentido deliberado do verbo 'nehpachet' (raiz hafach): pode significar 'será destruída/arrasada' (como Sodoma em Gn 19:25) — o que Jonas esperava — ou 'será transformada por completo / virada do avesso' (como o coração transformado em 1Sm 10:6), que é o que de fato acontece.",
+  "historicalContext": "Na narrativa irônica de Jonas, a ambiguidade de 'nehpachet' funciona como pivô literário entre o capítulo 3 e o 4. A tradução 'subvertida' (Almeida) preserva apenas parte do sentido de ruína e perde o jogo de palavras sobre mudança radical.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["JON/3/10", "MAT/4/17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "nehpachet",
+      "surfacePtBr": "virada do avesso",
+      "originalScript": "נֶהְפָּכֶת",
+      "transliteration": "nehpachet",
+      "language": "hebraico",
+      "literalMeaning": "revirada, destruída ou transformada por completo",
+      "philologicalFacts": "Particípio nifal feminino singular da raiz הפך (hafach, 'virar/inverter'). É a mesma raiz usada para a destruição de Sodoma (Gn 19:25) e para a transformação pessoal (1Sm 10:6).",
+      "scholarlyAnalysis": "Jack Sasson e Phyllis Trible apontam que Jonas pronuncia uma sentença de destruição, mas o próprio vocabulário hebraico sabota o profeta ao realizar uma transformação salvífica.",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "הפך" },
+        { "sourceId": "sasson-1990", "locator": "Jonah 3:4" },
+        { "sourceId": "trible-1994", "locator": "pp. 178-184" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 3:4" },
+    { "sourceId": "almeida-1911", "locator": "Jn 3:4" },
+    { "sourceId": "halot-2000", "locator": "הפך" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 3:4" },
+    { "sourceId": "trible-1994", "locator": "pp. 178-184" }
+  ]
+}

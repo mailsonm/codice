@@ -3,6 +3,7 @@ import { validateCorpusIntegrity } from '../src/domain/integrity.js';
 import { ChapterSchema } from '../src/domain/schemas.js';
 import {
   findChapterContextForPassage,
+  getAdjacentChapters,
   groupChaptersByBook,
   toRoman,
 } from '../src/lib/presentation.js';
@@ -138,5 +139,40 @@ describe('Presentation helpers (toRoman & groupChaptersByBook)', () => {
       verseNumber: 2,
     });
     expect(findChapterContextForPassage('GEN/1/1-2', [phm1])).toBeNull();
+  });
+
+  it('resolves adjacent chapters within the same book', () => {
+    const gen1 = ChapterSchema.parse({
+      ...makeValidChapter(),
+      slug: 'gen-1',
+      book: 'GEN',
+      chapter: 1,
+      bookTitlePtBr: 'Gênesis',
+      title: 'Gênesis 1',
+      language: 'hebraico',
+      sourceEdition: 'WLC/OSHB',
+    });
+    const gen2 = ChapterSchema.parse({
+      ...gen1,
+      slug: 'gen-2',
+      chapter: 2,
+      title: 'Gênesis 2',
+    });
+    const phm1 = ChapterSchema.parse(makeValidChapter());
+    const all = [gen2, gen1, phm1];
+
+    const first = getAdjacentChapters(gen1, all);
+    expect(first.prev).toBeNull();
+    expect(first.next?.slug).toBe('gen-2');
+    expect(first.bookChapters.map((c) => c.chapter)).toEqual([1, 2]);
+
+    const second = getAdjacentChapters(gen2, all);
+    expect(second.prev?.slug).toBe('gen-1');
+    expect(second.next).toBeNull();
+
+    const single = getAdjacentChapters(phm1, all);
+    expect(single.prev).toBeNull();
+    expect(single.next).toBeNull();
+    expect(single.bookChapters).toHaveLength(1);
   });
 });
