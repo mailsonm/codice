@@ -1,0 +1,45 @@
+{
+  "id": "JON/1/17",
+  "dossierSlugs": ["ciencia-criacao-e-cosmologia-antiga"],
+  "bookTitlePtBr": "Jonas",
+  "referenceLabel": "Jonas 1:17",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיְמַן יְהוָה דָּג גָּדוֹל לִבְלֹעַ אֶת־יוֹנָה וַיְהִי יוֹנָה בִּמְעֵי הַדָּג שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת׃",
+  "transliterationPtBr": "vayeman YHWH dag gadol livloa et-Yonah vayehi Yonah bim'ei hadag sheloshah yamim usheloshah leilot",
+  "directTranslation": "E YHWH designou um grande peixe para engolir Jonas; e Jonas esteve nas entranhas do peixe três dias e três noites.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "Preparou, pois, o Senhor um grande peixe, para que tragasse a Jonas; e esteve Jonas três dias e três noites nas entranhas do peixe."
+  },
+  "comparisonSummary": "O imaginário popular fixou a ideia de 'baleia', mas o hebraico diz simplesmente 'dag gadol' ('um grande peixe'). O termo 'baleia' entrou na tradição ocidental via Septuaginta e Mateus 12:40 ('kētos', monstro marinho) e traduções europeias antigas. Além disso, a exegese crítica lê o livro de Jonas como sátira ou parábola profética didática — não relatório zoológico ou biográfico literal.",
+  "historicalContext": "Na numeração do Texto Massorético (BHS/WLC), este versículo abre o capítulo 2 (Jonas 2:1). Como ocorre em Gênesis 1:21 ('tanninim'), criaturas marinhas gigantes simbolizam as forças do caos sob controle divino — e aqui o peixe funciona como instrumento cômico de resgate para um profeta relutante.",
+  "consensusLevel": "consenso-amplo",
+  "divergences": "Tradições fundamentalistas leem o episódio como milagre biológico literal (tentando identificar cetáceos); a maioria dos biblistas (Sasson, Simon, Trible) destaca o gênero literário parabólico e satírico repleto de hipérboles.",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["GEN/1/1-2", "JOB/38/4-7"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "dag-gadol",
+      "surfacePtBr": "um grande peixe",
+      "originalScript": "דָּג גָּדוֹל",
+      "transliteration": "dag gadol",
+      "language": "hebraico",
+      "literalMeaning": "um grande peixe",
+      "philologicalFacts": "O hebraico bíblico não possui vocabulário específico para 'baleia' (mamífero marinho). Em Jonas 2:1 (PT-BR) a forma aparece inclusive no feminino (hadagah) antes de voltar ao masculino (hadag).",
+      "scholarlyAnalysis": "Jack Sasson e Uriel Simon mostram que discutir espécies de baleias desvia o leitor da ironia narrativa central do livro: até um peixe obedece a Deus mais prontamente que o profeta.",
+      "bibliography": [
+        { "sourceId": "sasson-1990", "locator": "Jonah 2:1 (MT)" },
+        { "sourceId": "simon-1999", "locator": "Jonah 2:1 (MT)" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 2:1 (MT)" },
+    { "sourceId": "almeida-1911", "locator": "Jn 1:17" },
+    { "sourceId": "sasson-1990", "locator": "pp. 147-155" },
+    { "sourceId": "simon-1999", "locator": "Jonah 2:1 (MT)" }
+  ]
+}

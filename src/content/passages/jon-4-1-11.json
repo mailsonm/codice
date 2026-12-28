@@ -1,0 +1,60 @@
+{
+  "id": "JON/4/1-11",
+  "dossierSlugs": ["raca-etnia-e-racismo"],
+  "bookTitlePtBr": "Jonas",
+  "referenceLabel": "Jonas 4:1-11",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "כִּי יָדַעְתִּי כִּי אַתָּה אֵל־חַנּוּן וְרַחוּם אֶרֶךְ אַפַּיִם וְרַב־חֶסֶד וְנִחָם עַל־הָרָעָה׃ ... וַיְמַן יְהוָה־אֱלֹהִים קִיקָיוֹן",
+  "transliterationPtBr": "ki yadati ki atah el-chanun verachum erech apayim verav-chesed venicham al-hara'ah; vayeman YHWH-Elohim qiqayon",
+  "directTranslation": "...pois eu sabia que tu és Deus clemente e compassivo, lento para a ira, rico em lealdade amorosa e pronto a mudar de intenção quanto ao mal. ... E YHWH Elohim designou uma mamoneira (qiqayon)...",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "...pois conhecia que és Deus compassivo e misericordioso, tardio em irar-te, e grande em benignidade, e que te arrependes do mal. ... E fez o Senhor Deus nascer uma aboboreira..."
+  },
+  "comparisonSummary": "Jonas não fica irado porque Nínive recusou a mensagem, mas justamente porque estrangeiros inimigos foram perdoados. O profeta cita o credo de Êxodo 34:6 ('rico em lealdade amorosa', chesed) como uma acusação — transformando a compaixão universal de Deus no motivo do seu ressentimento nacionalista. Já o termo 'qiqayon' (traduzido como 'aboboreira' na Almeida) gerou uma célebre disputa entre Jerônimo ('hera') e Agostinho ('abóbora'), sendo provavelmente a mamoneira (Ricinus communis).",
+  "historicalContext": "Nínive era a capital do temido Império Assírio, responsável por invasões e exílios contra Israel. Escrito provavelmente no período persa pós-exílico, o livro de Jonas atua como manifesto anti-xenofobia, lembrando que a misericórdia divina ultrapassa fronteiras étnicas e inclui até os animais (Jn 4:11).",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["NUM/12/1-15", "GAL/3/28"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "rav-chesed",
+      "surfacePtBr": "rico em lealdade amorosa",
+      "originalScript": "רַב־חֶסֶד",
+      "transliteration": "rav-chesed",
+      "language": "hebraico",
+      "literalMeaning": "abundante em lealdade pactual e solidariedade",
+      "philologicalFacts": "Expressão central da fé israelita (Ex 34:6; Sl 86:15; 103:8; Jl 2:13). Aqui Jonas a cita com ironia amarga para protestar contra a inclusão dos ninivitas.",
+      "scholarlyAnalysis": "Trible e Simon enfatizam que a força ética de chesed não se restringe ao próprio grupo nacional: Jonas se apega a uma planta passageira enquanto deseja a morte de uma metrópole estrangeira.",
+      "glossarySlug": "chesed",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "חֶסֶד" },
+        { "sourceId": "trible-1994", "locator": "pp. 195-210" }
+      ]
+    },
+    {
+      "id": "qiqayon",
+      "surfacePtBr": "mamoneira (qiqayon)",
+      "originalScript": "קִיקָיוֹן",
+      "transliteration": "qiqayon",
+      "language": "hebraico",
+      "literalMeaning": "planta de rícino / mamona (ou planta de sombra rápida)",
+      "philologicalFacts": "Ocorre somente em Jonas 4 (hapax no livro). Estudiosos ligam o termo ao egípcio kiki (óleo de rícino), descrito por Heródoto como planta de crescimento rápido e folhas largas.",
+      "scholarlyAnalysis": "Jack Sasson lembra que, quando Jerônimo trocou a tradução latina 'cucurbita' (abóbora) por 'hedera' (hera) na Vulgata, chegou a provocar protestos e tumulto em comunidades cristãs — um caso histórico clássico de apego à tradução herdada.",
+      "bibliography": [
+        { "sourceId": "sasson-1990", "locator": "Jonah 4:6" },
+        { "sourceId": "simon-1999", "locator": "Jonah 4:6" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 4:1-11" },
+    { "sourceId": "almeida-1911", "locator": "Jn 4:1-11" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 4" },
+    { "sourceId": "trible-1994", "locator": "pp. 195-225" },
+    { "sourceId": "simon-1999", "locator": "Jonah 4" }
+  ]
+}

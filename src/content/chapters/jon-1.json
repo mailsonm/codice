@@ -1,0 +1,140 @@
+{
+  "slug": "jon-1",
+  "book": "JON",
+  "chapter": 1,
+  "bookTitlePtBr": "Jonas",
+  "title": "Jonas 1 — A Fuga para Társis e a Tempestade",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Jonas 1 (17 versículos na numeração portuguesa). Nota editorial: no Texto Massorético (BHS/WLC), o versículo 17 ('um grande peixe', dag gadol) é numerado como Jonas 2:1. O capítulo usa ironia profética ao contrastar a desobediência de Jonas com a reverência imediata dos marinheiros estrangeiros.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וַיְהִי דְּבַר־יְהוָה אֶל־יוֹנָה בֶן־אֲמִתַּי לֵאמֹר׃",
+      "transliterationPtBr": "vayehi devar-YHWH el-Yonah ven-Amitai lemor",
+      "directTranslation": "E veio a palavra de YHWH a Jonas, filho de Amitai, dizendo:",
+      "traditionalText": "E veio a palavra do Senhor a Jonas, filho de Amitai, dizendo:"
+    },
+    {
+      "number": 2,
+      "originalText": "קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא עָלֶיהָ כִּי־עָלְתָה רָעָתָם לְפָנָי׃",
+      "transliterationPtBr": "qum lech el-Nineveh ha'ir hagedolah uqera aleha ki-altah ra'atam lefanai",
+      "directTranslation": "\"Levanta-te, vai a Nínive, a grande cidade, e clama contra ela, porque a sua maldade subiu diante de mim.\"",
+      "traditionalText": "Levanta-te, vai à grande cidade de Nínive, e clama contra ela, porque a sua malícia subiu até à minha presença."
+    },
+    {
+      "number": 3,
+      "originalText": "וַיָּקָם יוֹנָה לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה וַיֵּרֶד יָפוֹ וַיִּמְצָא אֳנִיָּה בָּאָה תַרְשִׁישׁ וַיִּתֵּן שְׂכָרָהּ וַיֵּרֶד בָּהּ לָבוֹא עִמָּהֶם תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה׃",
+      "transliterationPtBr": "vayaqom Yonah livroach Tarshishah milifnei YHWH vayered Yafo vayimtza oniyah ba'ah Tarshish vayiten secharah vayered bah lavo imahem Tarshishah milifnei YHWH",
+      "directTranslation": "Mas Jonas levantou-se para fugir a Társis, para longe da presença de YHWH; desceu a Jope, encontrou um navio que ia para Társis, pagou a passagem e desceu para dentro dele, a fim de ir com eles a Társis, para longe da presença de YHWH.",
+      "traditionalText": "Porém Jonas se levantou para fugir da presença do Senhor para Társis; e descendo a Jope, achou um navio que ia para Társis; pagou, pois, a sua passagem, e desceu para dentro dele, para ir com eles para Társis, para longe da presença do Senhor."
+    },
+    {
+      "number": 4,
+      "originalText": "וַיהוָה הֵטִיל רוּחַ־גְּדוֹלָה אֶל־הַיָּם וַיְהִי סַעַר־גָּדוֹל בַּיָּם וְהָאֳנִיָּה חִשְּׁבָה לְהִשָּׁבֵר׃",
+      "transliterationPtBr": "va-YHWH hetil ruach-gedolah el-hayam vayehi sa'ar-gadol bayam veha'oniyah chishevah lehishaver",
+      "directTranslation": "Mas YHWH lançou um grande vento sobre o mar, e houve uma grande tempestade no mar, e o navio ameaçava despedaçar-se.",
+      "traditionalText": "Mas o Senhor mandou ao mar um grande vento, e fez-se no mar uma grande tempestade, e o navio estava a ponto de quebrar-se."
+    },
+    {
+      "number": 5,
+      "originalText": "וַיִּירְאוּ הַמַּלָּחִים וַיִּזְעֲקוּ אִישׁ אֶל־אֱלֹהָיו וַיָּטִלוּ אֶת־הַכֵּלִים אֲשֶׁר בָּאֳנִיָּה אֶל־הַיָּם לְהָקֵל מֵעֲלֵיהֶם וְיוֹנָה יָרַד אֶל־יַרְכְּתֵי הַסְּפִינָה וַיִּשְׁכַּב וַיֵּרָדַם׃",
+      "transliterationPtBr": "vayir'u hamalachim vayiz'aqu ish el-elohav vayatilu et-hakelim asher ba'oniyah el-hayam lehaqel me'aleihem ve-Yonah yarad el-yarketei hasefinah vayishkav vayeradam",
+      "directTranslation": "E os marinheiros tiveram medo, e cada um clamava ao seu deus; e lançaram ao mar a carga que estava no navio, para aliviá-lo de peso. Jonas, porém, descera ao porão mais fundo da embarcação, deitara-se e caíra em sono profundo.",
+      "traditionalText": "Então temeram os marinheiros, e clamavam cada um ao seu deus, e lançaram no mar as fazendas, que estavam no navio, para o aliviarem do seu peso; Jonas, porém, desceu ao porão do navio, e, tendo-se deitado, dormia um profundo sono."
+    },
+    {
+      "number": 6,
+      "originalText": "וַיִּקְרַב אֵלָיו רַב הַחֹבֵל וַיֹּאמֶר לוֹ מַה־לְּךָ נִרְדָּם קוּם קְרָא אֶל־אֱלֹהֶיךָ אוּלַי יִתְעַשֵּׁת הָאֱלֹהִים לָנוּ וְלֹא נֹאבֵד׃",
+      "transliterationPtBr": "vayiqrav elav rav hachovel vayomer lo mah-lecha nirdam qum qera el-eloheicha ulai yit'ashet ha'Elohim lanu velo noved",
+      "directTranslation": "E aproximou-se dele o capitão e lhe disse: \"Que tens tu, dorminhoco? Levanta-te, clama ao teu deus! Talvez esse Deus pense em nós, e não pereçamos.\"",
+      "traditionalText": "E o mestre do navio chegou-se a ele, e disse-lhe: Que tens, dorminhoco? Levanta-te, clama ao teu Deus; talvez assim Deus se lembre de nós para que não pereçamos."
+    },
+    {
+      "number": 7,
+      "originalText": "וַיֹּאמְרוּ אִישׁ אֶל־רֵעֵהוּ לְכוּ וְנַפִּילָה גוֹרָלוֹת וְנֵדְעָה בְּשֶׁלְּמִי הָרָעָה הַזֹּאת לָנוּ וַיַּפִּלוּ גּוֹרָלוֹת וַיִּפֹּל הַגּוֹרָל עַל־יוֹנָה׃",
+      "transliterationPtBr": "vayomru ish el-re'ehu lechu venapilah goralot vened'ah beshelemi hara'ah hazot lanu vayapilu goralot vayipol hagoral al-Yonah",
+      "directTranslation": "E disseram uns aos outros: \"Vinde e lancemos sortes, para sabermos por causa de quem nos sobreveio esta desgraça.\" E lançaram sortes, e a sorte caiu sobre Jonas.",
+      "traditionalText": "E diziam cada um ao seu companheiro: Vinde, e lancemos sortes, para que saibamos por que causa nos sobreveio este mal. E lançaram sortes, e a sorte caiu sobre Jonas."
+    },
+    {
+      "number": 8,
+      "originalText": "וַיֹּאמְרוּ אֵלָיו הַגִּידָה־נָּא לָנוּ בַּאֲשֶׁר לְמִי־הָרָעָה הַזֹּאת לָנוּ מַה־מְּלַאכְתְּךָ וּמֵאַיִן תָּבוֹא מָה אַרְצֶךָ וְאֵי־מִזֶּה עַם אָתָּה׃",
+      "transliterationPtBr": "vayomru elav hagidah-na lanu ba'asher lemi-hara'ah hazot lanu mah-melachtecha ume'ayin tavo mah artzecha ve'ei-mizeh am atah",
+      "directTranslation": "Então lhe disseram: \"Dize-nos, por favor, por culpa de quem nos sobreveio esta desgraça: qual é a tua ocupação? De onde vens? Qual é a tua terra? E de que povo és tu?\"",
+      "traditionalText": "Então lhe disseram: Declara-nos tu agora, por que causa nos sobreveio este mal. Que ocupação é a tua? Donde vens? Qual é a tua terra? E de que povo és tu?"
+    },
+    {
+      "number": 9,
+      "originalText": "וַיֹּאמֶר אֲלֵיהֶם עִבְרִי אָנֹכִי וְאֶת־יְהוָה אֱלֹהֵי הַשָּׁמַיִם אֲנִי יָרֵא אֲשֶׁר־עָשָׂה אֶת־הַיָּם וְאֶת־הַיַּבָּשָׁה׃",
+      "transliterationPtBr": "vayomer aleihem ivri anochi ve'et-YHWH Elohei hashamayim ani yare asher-asah et-hayam ve'et-hayabashah",
+      "directTranslation": "E ele lhes disse: \"Sou hebreu, e temo a YHWH, o Deus dos céus, que fez o mar e a terra seca.\"",
+      "traditionalText": "E ele lhes disse: Eu sou hebreu, e temo ao Senhor, o Deus do céu, que fez o mar e a terra seca."
+    },
+    {
+      "number": 10,
+      "originalText": "וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה וַיֹּאמְרוּ אֵלָיו מַה־זֹּאת עָשִׂיתָ כִּי־יָדְעוּ הָאֲנָשִׁים כִּי־מִלִּפְנֵי יְהוָה הוּא בֹרֵחַ כִּי הִגִּיד לָהֶם׃",
+      "transliterationPtBr": "vayir'u ha'anashim yir'ah gedolah vayomru elav mah-zot asita ki-yad'u ha'anashim ki-milifnei YHWH hu voreach ki higid lahem",
+      "directTranslation": "Então os homens temeram com grande temor e lhe disseram: \"Que foi isso que fizeste?\" — pois sabiam que ele estava fugindo para longe da presença de YHWH, porque ele lhes contara.",
+      "traditionalText": "Então estes homens se encheram de grande temor, e disseram-lhe: Por que fizeste tu isto? Pois sabiam os homens que fugia da presença do Senhor, porque ele lho tinha declarado."
+    },
+    {
+      "number": 11,
+      "originalText": "וַיֹּאמְרוּ אֵלָיו מַה־נַּעֲשֶׂה לָּךְ וְיִשְׁתֹּק הַיָּם מֵעָלֵינוּ כִּי הַיָּם הוֹלֵךְ וְסֹעֵר׃",
+      "transliterationPtBr": "vayomru elav mah-na'aseh lach veyishtoq hayam me'aleinu ki hayam holech veso'er",
+      "directTranslation": "E lhe disseram: \"Que faremos contigo para que o mar se acalme diante de nós?\" — pois o mar ia se agitando cada vez mais.",
+      "traditionalText": "E disseram-lhe: Que te faremos nós, para que o mar se nos acalme? Porque o mar ia se tornando cada vez mais tempestuoso."
+    },
+    {
+      "number": 12,
+      "originalText": "וַיֹּאמֶר אֲלֵיהֶם שָׂאוּנִי וַהֲטִילֻנִי אֶל־הַיָּם וְיִשְׁתֹּק הַיָּם מֵעֲלֵיכֶם כִּי יוֹדֵעַ אָנִי כִּי בְשֶׁלִּי הַסַּעַר הַגָּדוֹל הַזֶּה עֲלֵיכֶם׃",
+      "transliterationPtBr": "vayomer aleihem sa'uni vahatiluni el-hayam veyishtoq hayam me'aleichem ki yodea ani ki vesheli hasa'ar hagadol hazeh aleichem",
+      "directTranslation": "E ele lhes disse: \"Erguei-me e lançai-me ao mar, e o mar se acalmará diante de vós; pois eu sei que é por minha causa que esta grande tempestade caiu sobre vós.\"",
+      "traditionalText": "E ele lhes disse: Levantai-me, e lançai-me ao mar, e o mar se vos aquietará; porque eu sei que por minha causa vos sobreveio esta grande tempestade."
+    },
+    {
+      "number": 13,
+      "originalText": "וַיַּחְתְּרוּ הָאֲנָשִׁים לְהָשִׁיב אֶל־הַיַּבָּשָׁה וְלֹא יָכֹלוּ כִּי הַיָּם הוֹלֵךְ וְסֹעֵר עֲלֵיהֶם׃",
+      "transliterationPtBr": "vayachterru ha'anashim lehashiv el-hayabashah velo yacholu ki hayam holech veso'er aleihem",
+      "directTranslation": "Contudo, os homens remaram com força para voltar à terra seca, mas não conseguiram, porque o mar ia se agitando cada vez mais contra eles.",
+      "traditionalText": "Entretanto, os homens remavam para fazer voltar o navio à terra, mas não podiam, porquanto o mar se ia embravecendo cada vez mais contra eles."
+    },
+    {
+      "number": 14,
+      "originalText": "וַיִּקְרְאוּ אֶל־יְהוָה וַיֹּאמְרוּ אָנָּה יְהוָה אַל־נָא נֹאבְדָה בְּנֶפֶשׁ הָאִישׁ הַזֶּה וְאַל־תִּתֵּן עָלֵינוּ דָּם נָקִיא כִּי־אַתָּה יְהוָה כַּאֲשֶׁר חָפַצְתָּ עָשִׂיתָ׃",
+      "transliterationPtBr": "vayiqre'u el-YHWH vayomru anah YHWH al-na novdah benefesh ha'ish hazeh ve'al-titen aleinu dam naqi ki-atah YHWH ka'asher chafatzta asita",
+      "directTranslation": "Então clamaram a YHWH e disseram: \"Ah, YHWH, não pereçamos pela vida deste homem, e não ponhas sobre nós sangue inocente; pois tu, YHWH, fizeste conforme quiseste.\"",
+      "traditionalText": "Então clamaram ao Senhor, e disseram: Ah, Senhor! Nós te rogamos que não pereçamos por causa da alma deste homem, e que não ponhas sobre nós o sangue inocente; porque tu, Senhor, fizeste como te aprouve."
+    },
+    {
+      "number": 15,
+      "originalText": "וַיִּשְׂאוּ אֶת־יוֹנָה וַיְטִלֻהוּ אֶל־הַיָּם וַיַּעֲמֹד הַיָּם מִזַּעְפּוֹ׃",
+      "transliterationPtBr": "vayis'u et-Yonah vayetiluhu el-hayam vaya'amod hayam miza'po",
+      "directTranslation": "E ergueram Jonas e o lançaram ao mar; e o mar parou da sua fúria.",
+      "traditionalText": "E levantaram a Jonas, e o lançaram no mar, e cessou o mar da sua fúria."
+    },
+    {
+      "number": 16,
+      "originalText": "וַיִּירְאוּ הָאֲנָשִׁים יִרְאָה גְדוֹלָה אֶת־יְהוָה וַיִּזְבְּחוּ־זֶבַח לַיהוָה וַיִּדְּרוּ נְדָרִים׃",
+      "transliterationPtBr": "vayir'u ha'anashim yir'ah gedolah et-YHWH vayizbechu-zevach la-YHWH vayideru nedarim",
+      "directTranslation": "E os homens temeram a YHWH com grande temor, ofereceram sacrifício a YHWH e fizeram votos.",
+      "traditionalText": "Temeram, pois, estes homens ao Senhor com grande temor; e ofereceram sacrifício ao Senhor, e fizeram votos."
+    },
+    {
+      "number": 17,
+      "originalText": "וַיְמַן יְהוָה דָּג גָּדוֹל לִבְלֹעַ אֶת־יוֹנָה וַיְהִי יוֹנָה בִּמְעֵי הַדָּג שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת׃",
+      "transliterationPtBr": "vayeman YHWH dag gadol livloa et-Yonah vayehi Yonah bim'ei hadag sheloshah yamim usheloshah leilot",
+      "directTranslation": "E YHWH designou um grande peixe para engolir Jonas; e Jonas esteve nas entranhas do peixe três dias e três noites.",
+      "traditionalText": "Preparou, pois, o Senhor um grande peixe, para que tragasse a Jonas; e esteve Jonas três dias e três noites nas entranhas do peixe.",
+      "criticalStudyId": "JON/1/17"
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 1:1-16; 2:1 (MT)" },
+    { "sourceId": "almeida-1911", "locator": "Jn 1:1-17" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 1" },
+    { "sourceId": "trible-1994", "locator": "pp. 123-155" },
+    { "sourceId": "simon-1999", "locator": "Jonah 1" }
+  ]
+}

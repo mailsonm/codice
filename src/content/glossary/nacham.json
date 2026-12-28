@@ -1,0 +1,20 @@
+{
+  "slug": "nacham",
+  "term": "Nacham",
+  "originalScript": "נָחַם",
+  "transliteration": "nacham",
+  "language": "hebraico",
+  "traditionalRendering": "arrepender-se (sobre Deus)",
+  "directSense": "sentir pesar, compadecer-se ou mudar de intenção",
+  "philologicalFacts": "Verbo usado tanto para consolo quanto para recuo de uma decisão anunciada. Em Jonas 3:10, o nifal vayinachem descreve Deus desistindo do castigo após a mudança de conduta de Nínive.",
+  "misconceptionHistory": "Traduzir nacham simplesmente como 'arrepender-se' confunde leitores influenciados pela filosofia grega da imutabilidade absoluta divina ou pela ideia moral de remorso por pecado.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["JON/3/10"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "נחם" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 3:10" },
+    { "sourceId": "simon-1999", "locator": "Jonah 3:10" }
+  ]
+}

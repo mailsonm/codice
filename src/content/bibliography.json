@@ -712,5 +712,35 @@
     "year": 2013,
     "publisher": "Oxford University Press",
     "type": "book"
+  },
+  {
+    "id": "sasson-1990",
+    "authors": [
+      "Jack M. Sasson"
+    ],
+    "title": "Jonah: A New Translation with Introduction, Commentary, and Interpretation (Anchor Bible 24B)",
+    "year": 1990,
+    "publisher": "Doubleday",
+    "type": "commentary"
+  },
+  {
+    "id": "trible-1994",
+    "authors": [
+      "Phyllis Trible"
+    ],
+    "title": "Rhetorical Criticism: Context, Method, and the Book of Jonah",
+    "year": 1994,
+    "publisher": "Fortress Press",
+    "type": "book"
+  },
+  {
+    "id": "simon-1999",
+    "authors": [
+      "Uriel Simon"
+    ],
+    "title": "Jonah: The Traditional Hebrew Text with the New JPS Translation (JPS Bible Commentary)",
+    "year": 1999,
+    "publisher": "Jewish Publication Society",
+    "type": "commentary"
   }
 ]

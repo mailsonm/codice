@@ -1,0 +1,47 @@
+{
+  "id": "JON/3/10",
+  "dossierSlugs": ["fe-graca-arrependimento-e-salvacao"],
+  "bookTitlePtBr": "Jonas",
+  "referenceLabel": "Jonas 3:10",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "originalText": "וַיַּרְא הָאֱלֹהִים אֶת־מַעֲשֵׂיהֶם כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה אֲשֶׁר־דִּבֶּר לַעֲשׂוֹת־לָהֶם וְלֹא עָשָׂה׃",
+  "transliterationPtBr": "vayar ha'Elohim et-ma'aseihem ki-shavu midarkam hara'ah vayinachem ha'Elohim al-hara'ah asher-diber la'asot-lahem velo asah",
+  "directTranslation": "E viu Deus as suas ações, que se voltaram do seu mau caminho; e Deus mudou de intenção quanto ao mal que falara fazer-lhes, e não o fez.",
+  "traditionalBaseline": {
+    "edition": "Almeida Clássica (1911)",
+    "text": "E Deus viu as obras deles, como se converteram do seu mau caminho; e Deus se arrependeu do mal que tinha anunciado lhes faria, e não o fez."
+  },
+  "comparisonSummary": "O hebraico usa 'vayinachem' (da raiz nacham) tanto para o ser humano quanto para Deus, expressando mudança de rumo, compaixão e pesar — não 'pecado'. Enquanto a filosofia grega posterior (platonismo) imaginou Deus como um ser imóvel e imutável, os profetas hebreus apresentam um Deus relacional que responde concretamente quando as pessoas abandonam a violência.",
+  "historicalContext": "Note o contraste no versículo: o povo pratica 'shuv' ('voltar-se do mau caminho', ligado às ações concretas de deixar a violência citada em Jn 3:8), e Deus responde com 'nacham' ('mudar de intenção/sentir pesar'). A mesma raiz aparece em Êxodo 32:14 e Jeremias 18:8.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "companionRefs": ["MAT/4/17"],
+  "criticalCitations": [],
+  "keyTerms": [
+    {
+      "id": "vayinachem",
+      "surfacePtBr": "mudou de intenção",
+      "originalScript": "וַיִּנָּחֶם",
+      "transliteration": "vayinachem",
+      "language": "hebraico",
+      "literalMeaning": "sentiu pesar, compadeceu-se, mudou de intenção",
+      "philologicalFacts": "Forma nifal de נחם (nacham). Na Bíblia Hebraica, é usada quase 40 vezes com Deus como sujeito para indicar suspensão de um juízo anunciado quando há mudança humana.",
+      "scholarlyAnalysis": "Phyllis Trible e Jack Sasson observam que 'arrependeu-se' soa teologicamente confuso em português moderno; 'mudou de intenção / recuou' preserva a responsividade viva da narrativa hebraica.",
+      "glossarySlug": "nacham",
+      "bibliography": [
+        { "sourceId": "halot-2000", "locator": "נחם" },
+        { "sourceId": "sasson-1990", "locator": "Jonah 3:10" },
+        { "sourceId": "trible-1994", "locator": "pp. 188-194" }
+      ]
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 3:10" },
+    { "sourceId": "almeida-1911", "locator": "Jn 3:10" },
+    { "sourceId": "halot-2000", "locator": "נחם" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 3:10" },
+    { "sourceId": "trible-1994", "locator": "pp. 188-194" }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "jon-3",
+  "book": "JON",
+  "chapter": 3,
+  "bookTitlePtBr": "Jonas",
+  "title": "Jonas 3 — Nínive, o Pano de Saco e o Recuo Divino",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Jonas 3 (10 versículos). Após uma pregação de apenas cinco palavras em hebraico (v. 4), toda a cidade de Nínive — incluindo até os animais (v. 8) — muda de conduta. O versículo 10 conecta-se diretamente ao estudo crítico sobre 'nacham' (Deus mudar de intenção/sentir pesar).",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וַיְהִי דְבַר־יְהוָה אֶל־יוֹנָה שֵׁנִית לֵאמֹר׃",
+      "transliterationPtBr": "vayehi devar-YHWH el-Yonah shenit lemor",
+      "directTranslation": "E veio a palavra de YHWH a Jonas pela segunda vez, dizendo:",
+      "traditionalText": "E veio a palavra do Senhor segunda vez a Jonas, dizendo:"
+    },
+    {
+      "number": 2,
+      "originalText": "קוּם לֵךְ אֶל־נִינְוֵה הָעִיר הַגְּדוֹלָה וּקְרָא אֵלֶיהָ אֶת־הַקְּרִיאָה אֲשֶׁר אָנֹכִי דֹּבֵר אֵלֶיךָ׃",
+      "transliterationPtBr": "qum lech el-Nineveh ha'ir hagedolah uqera eileha et-haqeri'ah asher anochi dover eileicha",
+      "directTranslation": "\"Levanta-te, vai a Nínive, a grande cidade, e proclama contra ela a proclamação que eu te disser.\"",
+      "traditionalText": "Levanta-te, e vai à grande cidade de Nínive, e prega contra ela a mensagem que eu te digo."
+    },
+    {
+      "number": 3,
+      "originalText": "וַיָּקָם יוֹנָה וַיֵּלֶךְ אֶל־נִינְוֵה כִּדְבַר יְהוָה וְנִינְוֵה הָיְתָה עִיר־גְּדוֹלָה לֵאלֹהִים מַהֲלַךְ שְׁלֹשֶׁת יָמִים׃",
+      "transliterationPtBr": "vayaqom Yonah vayelech el-Nineveh kidvar YHWH ve-Nineveh hayetah ir-gedolah le'Elohim mahalac sheloshet yamim",
+      "directTranslation": "E Jonas se levantou e foi a Nínive, conforme a palavra de YHWH. Ora, Nínive era uma cidade imensamente grande, de três dias de caminhada.",
+      "traditionalText": "E levantou-se Jonas, e foi a Nínive, segundo a palavra do Senhor. Ora, Nínive era uma cidade muito grande, de três dias de caminho."
+    },
+    {
+      "number": 4,
+      "originalText": "וַיָּחֶל יוֹנָה לָבוֹא בָעִיר מַהֲלַךְ יוֹם אֶחָד וַיִּקְרָא וַיֹּאמַר עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת׃",
+      "transliterationPtBr": "vayachel Yonah lavo va'ir mahalac yom echad vayiqra vayomar od arba'im yom ve-Nineveh nehpachet",
+      "directTranslation": "E começou Jonas a adentrar a cidade um dia de caminhada; e clamou e disse: \"Ainda quarenta dias, e Nínive será virada do avesso!\"",
+      "traditionalText": "E começou Jonas a entrar pela cidade caminho de um dia, e pregava, dizendo: Ainda quarenta dias, e Nínive será subvertida."
+    },
+    {
+      "number": 5,
+      "originalText": "וַיַּאֲמִינוּ אַנְשֵׁי נִינְוֵה בֵּאלֹהִים וַיִּקְרְאוּ־צוֹם וַיִּלְבְּשׁוּ שַׂקִּים מִגְּדוֹלָם וְעַד־קְטַנָּם׃",
+      "transliterationPtBr": "vaya'aminu anshei Nineveh be'Elohim vayiqre'u-tzom vayilbeshu saqim migdolam ve'ad-qetanam",
+      "directTranslation": "E os habitantes de Nínive confiaram em Deus, proclamaram jejum e vestiram pano de saco, desde o maior até o menor deles.",
+      "traditionalText": "E os homens de Nínive creram em Deus; e proclamaram um jejum, e vestiram-se de saco, desde o maior até ao menor."
+    },
+    {
+      "number": 6,
+      "originalText": "וַיִּגַּע הַדָּבָר אֶל־מֶלֶךְ נִינְוֵה וַיָּקָם מִכִּסְאוֹ וַיַּעֲבֵר אַדַּרְתּוֹ מֵעָלָיו וַיְכַס שַׂק וַיֵּשֶׁב עַל־הָאֵפֶר׃",
+      "transliterationPtBr": "vayiga hadavar el-melech Nineveh vayaqom mikis'o vaya'aver adarto me'alav vayechas saq vayeshev al-ha'efer",
+      "directTranslation": "E a notícia chegou ao rei de Nínive; ele se levantou de seu trono, tirou de si o manto real, cobriu-se de pano de saco e sentou-se sobre a cinza.",
+      "traditionalText": "Esta palavra chegou também ao rei de Nínive; e ele levantou-se do seu trono, e tirou de si as suas vestes, e cobriu-se de saco, e sentou-se sobre a cinza."
+    },
+    {
+      "number": 7,
+      "originalText": "וַיַּזְעֵק וַיֹּאמֶר בְּנִינְוֵה מִטַּעַם הַמֶּלֶךְ וּגְדֹלָיו לֵאמֹר הָאָדָם וְהַבְּהֵמָה הַבָּקָר וְהַצֹּאן אַל־יִטְעֲמוּ מְאוּמָה אַל־יִרְעוּ וּמַיִם אַל־יִשְׁתּוּ׃",
+      "transliterationPtBr": "vayaz'eq vayomer be-Nineveh mita'am hamelech ugdolav lemor ha'adam vehabehemah habaqar vehatzon al-yit'amu me'umah al-yir'u umayim al-yishtu",
+      "directTranslation": "E fez proclamar e dizer em Nínive, por decreto do rei e de seus grandes: \"Nem ser humano nem animal, nem boi nem ovelha, provem coisa alguma; não pastem nem bebam água!",
+      "traditionalText": "E fez uma proclamação que se divulgou em Nínive, pelo decreto do rei e dos seus grandes, dizendo: Nem homens, nem animais, nem bois, nem ovelhas provem coisa alguma, nem se lhes dê alimentos, nem bebam água;"
+    },
+    {
+      "number": 8,
+      "originalText": "וְיִתְכַּסּוּ שַׂקִּים הָאָדָם וְהַבְּהֵמָה וְיִקְרְאוּ אֶל־אֱלֹהִים בְּחָזְקָה וְיָשֻׁבוּ אִישׁ מִדַּרְכּוֹ הָרָעָה וּמִן־הֶחָמָס אֲשֶׁר בְּכַפֵּיהֶם׃",
+      "transliterationPtBr": "veyitkasu saqim ha'adam vehabehemah veyiqre'u el-Elohim bechozqah veyashuvu ish midarko hara'ah umin-hechamas asher bechapeihem",
+      "directTranslation": "Cubram-se de pano de saco tanto o ser humano quanto o animal, e clamem a Deus com força; e volte-se cada um do seu mau caminho e da violência que há em suas mãos.",
+      "traditionalText": "Mas os homens e os animais sejam cobertos de sacos, e clamem fortemente a Deus, e convertam-se, cada um do seu mau caminho, e da violência que há nas suas mãos."
+    },
+    {
+      "number": 9,
+      "originalText": "מִי־יוֹדֵעַ יָשׁוּב וְנִחַם הָאֱלֹהִים וְשָׁב מֵחֲרוֹן אַפּוֹ וְלֹא נֹאבֵד׃",
+      "transliterationPtBr": "mi-yodea yashuv venicham ha'Elohim veshav mecharon apo velo noved",
+      "directTranslation": "Quem sabe Deus se volte e mude de intenção, e recue do ardor da sua ira, para que não pereçamos!\"",
+      "traditionalText": "Quem sabe se se voltará Deus, e se arrependerá, e se apartará do furor da sua ira, de sorte que não pereçamos?"
+    },
+    {
+      "number": 10,
+      "originalText": "וַיַּרְא הָאֱלֹהִים אֶת־מַעֲשֵׂיהֶם כִּי־שָׁבוּ מִדַּרְכָּם הָרָעָה וַיִּנָּחֶם הָאֱלֹהִים עַל־הָרָעָה אֲשֶׁר־דִּבֶּר לַעֲשׂוֹת־לָהֶם וְלֹא עָשָׂה׃",
+      "transliterationPtBr": "vayar ha'Elohim et-ma'aseihem ki-shavu midarkam hara'ah vayinachem ha'Elohim al-hara'ah asher-diber la'asot-lahem velo asah",
+      "directTranslation": "E viu Deus as suas ações, que se voltaram do seu mau caminho; e Deus mudou de intenção quanto ao mal que falara fazer-lhes, e não o fez.",
+      "traditionalText": "E Deus viu as obras deles, como se converteram do seu mau caminho; e Deus se arrependeu do mal que tinha anunciado lhes faria, e não o fez.",
+      "criticalStudyId": "JON/3/10"
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 3:1-10" },
+    { "sourceId": "almeida-1911", "locator": "Jn 3:1-10" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 3" },
+    { "sourceId": "trible-1994", "locator": "pp. 175-194" },
+    { "sourceId": "simon-1999", "locator": "Jonah 3" }
+  ]
+}

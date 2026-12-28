@@ -1,0 +1,20 @@
+{
+  "slug": "chesed",
+  "term": "Chesed",
+  "originalScript": "חֶסֶד",
+  "transliteration": "chesed",
+  "language": "hebraico",
+  "traditionalRendering": "benignidade / misericórdia",
+  "directSense": "lealdade amorosa, solidariedade ativa e fidelidade relacional",
+  "philologicalFacts": "Um dos termos mais ricos e intraduzíveis da Bíblia Hebraica, combinando afeto compassivo com compromisso ético firme (por isso traduções acadêmicas usam 'lealdade amorosa' ou 'amor leal').",
+  "misconceptionHistory": "Reduzir chesed a uma 'benignidade' abstrata ou piedade sentimental enfraquece sua força social e universal — exatamente o que incomoda o nacionalismo de Jonas em Jonas 4:2.",
+  "consensusLevel": "consenso-amplo",
+  "editorialStatus": "curated-bibliography",
+  "reviewers": [],
+  "relatedPassages": ["JON/4/1-11"],
+  "bibliography": [
+    { "sourceId": "halot-2000", "locator": "חֶסֶד" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 4:2" },
+    { "sourceId": "trible-1994", "locator": "pp. 195-210" }
+  ]
+}

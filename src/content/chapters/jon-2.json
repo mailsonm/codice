@@ -1,0 +1,90 @@
+{
+  "slug": "jon-2",
+  "book": "JON",
+  "chapter": 2,
+  "bookTitlePtBr": "Jonas",
+  "title": "Jonas 2 — O Salmo no Ventre do Peixe",
+  "language": "hebraico",
+  "sourceEdition": "WLC/OSHB",
+  "intro": "Leitura contínua completa de Jonas 2 (10 versículos na numeração portuguesa; corresponde a Jonas 2:2–11 no Texto Massorético). A oração é um salmo de ação de graças composto no estilo clássico do Saltério, usando a imagem do Sheol ('ventre da sepultura/submundo', v. 2) — não de 'inferno' punitivo eterno.",
+  "traditionalEdition": "Almeida Clássica (1911)",
+  "verses": [
+    {
+      "number": 1,
+      "originalText": "וַיִּתְפַּלֵּל יוֹנָה אֶל־יְהוָה אֱלֹהָיו מִמְּעֵי הַדָּגָה׃",
+      "transliterationPtBr": "vayitpalel Yonah el-YHWH elohav mime'ei hadagah",
+      "directTranslation": "E Jonas orou a YHWH, seu Deus, desde as entranhas do peixe,",
+      "traditionalText": "E orou Jonas ao Senhor, seu Deus, das entranhas do peixe."
+    },
+    {
+      "number": 2,
+      "originalText": "וַיֹּאמֶר קָרָאתִי מִצָּרָה לִי אֶל־יְהוָה וַיַּעֲנֵנִי מִבֶּטֶן שְׁאוֹל שִׁוַּעְתִּי שָׁמַעְתָּ קוֹלִי׃",
+      "transliterationPtBr": "vayomer qarati mitzarah li el-YHWH vaya'aneni mibeten sheol shivati shamata qoli",
+      "directTranslation": "e disse: \"Clamei em minha angústia a YHWH, e ele me respondeu; do ventre do Sheol gritei por socorro, e ouviste a minha voz.",
+      "traditionalText": "E disse: Na minha angústia clamei ao Senhor, e ele me respondeu; do ventre do inferno gritei, e tu ouviste a minha voz."
+    },
+    {
+      "number": 3,
+      "originalText": "וַתַּשְׁלִיכֵנִי מְצוּלָה בִּלְבַב יַמִּים וְנָהָר יְסֹבְבֵנִי כָּל־מִשְׁבָּרֶיךָ וְגַלֶּיךָ עָלַי עָבָרוּ׃",
+      "transliterationPtBr": "vatashlicheni metzulah bilvav yamim venahar yesoveveni kol-mishbareicha vegaleicha alai avaru",
+      "directTranslation": "Pois me lançaste às profundezas, no coração dos mares, e a correnteza me cercava; todas as tuas ondas e vagas passaram sobre mim.",
+      "traditionalText": "Porque tu me lançaste no profundo, no coração dos mares, e a correnteza das águas me cercou; todas as tuas ondas e as tuas vagas têm passado por cima de mim."
+    },
+    {
+      "number": 4,
+      "originalText": "וַאֲנִי אָמַרְתִּי נִגְרַשְׁתִּי מִנֶּגֶד עֵינֶיךָ אַךְ אוֹסִיף לְהַבִּיט אֶל־הֵיכַל קָדְשֶׁךָ׃",
+      "transliterationPtBr": "va'ani amarti nigrashti mineged eineicha ach osif lehabit el-heichal qodshecha",
+      "directTranslation": "E eu disse: 'Fui expulso de diante dos teus olhos; contudo, tornarei a olhar para o teu santo templo.'",
+      "traditionalText": "E eu disse: Lançado estou de diante dos teus olhos; todavia tornarei a ver o teu santo templo."
+    },
+    {
+      "number": 5,
+      "originalText": "אֲפָפוּנִי מַיִם עַד־נֶפֶשׁ תְּהוֹם יְסֹבְבֵנִי סוּף חָבוּשׁ לְרֹאשִׁי׃",
+      "transliterationPtBr": "afafuni mayim ad-nefesh tehom yesoveveni suf chavush leroshi",
+      "directTranslation": "As águas me envolveram até o pescoço; o abismo me cercou; algas se enrolaram em volta da minha cabeça.",
+      "traditionalText": "As águas me cercaram até à alma, o abismo me rodeou, e as algas se enrolaram na minha cabeça."
+    },
+    {
+      "number": 6,
+      "originalText": "לְקִצְבֵי הָרִים יָרַדְתִּי הָאָרֶץ בְּרִחֶיהָ בַעֲדִי לְעוֹלָם וַתַּעַל מִשַּׁחַת חַיַּי יְהוָה אֱלֹהָי׃",
+      "transliterationPtBr": "leqitzvei harim yaradti ha'aretz bericheha va'adi le'olam vata'al mishachat chayai YHWH elohai",
+      "directTranslation": "Desci até as raízes dos montes; a terra fechava suas trancas atrás de mim para sempre; mas fizeste subir da cova a minha vida, ó YHWH meu Deus!",
+      "traditionalText": "Eu desci até aos fundamentos dos montes; a terra me encerrou para sempre com os seus ferrolhos; mas tu fizeste subir a minha vida da perdição, ó Senhor meu Deus."
+    },
+    {
+      "number": 7,
+      "originalText": "בְּהִתְעַטֵּף עָלַי נַפְשִׁי אֶת־יְהוָה זָכָרְתִּי וַתָּבוֹא אֵלֶיךָ תְּפִלָּתִי אֶל־הֵיכַל קָדְשֶׁךָ׃",
+      "transliterationPtBr": "behit'atef alai nafshi et-YHWH zacharti vatavo eileicha tefilati el-heichal qodshecha",
+      "directTranslation": "Quando minha vida desfalecia dentro de mim, lembrei-me de YHWH; e a minha oração chegou até ti, ao teu santo templo.",
+      "traditionalText": "Quando desfalecia em mim a minha alma, lembrei-me do Senhor; e entrou a ti a minha oração, no teu santo templo."
+    },
+    {
+      "number": 8,
+      "originalText": "מְשַׁמְּרִים הַבְלֵי־שָׁוְא חַסְדָּם יַעֲזֹבוּ׃",
+      "transliterationPtBr": "meshamrim havlei-shav chasdam ya'azovu",
+      "directTranslation": "Os que se apegam a ídolos vãos abandonam a lealdade que lhes é própria.",
+      "traditionalText": "Os que observam as falsas vaidades deixam a sua misericórdia."
+    },
+    {
+      "number": 9,
+      "originalText": "וַאֲנִי בְּקוֹל תּוֹדָה אֶזְבְּחָה־לָּךְ אֲשֶׁר נָדַרְתִּי אֲשַׁלֵּמָה יְשׁוּעָתָה לַיהוָה׃",
+      "transliterationPtBr": "va'ani beqol todah ezbechah-lach asher nadarti ashalemah yeshu'atah la-YHWH",
+      "directTranslation": "Eu, porém, com voz de ação de graças te oferecerei sacrifício; o que votei, pagarei. A salvação pertence a YHWH!\"",
+      "traditionalText": "Mas eu te oferecerei sacrifício com a voz do agradecimento; o que votei pagarei. Do Senhor vem a salvação."
+    },
+    {
+      "number": 10,
+      "originalText": "וַיֹּאמֶר יְהוָה לַדָּג וַיָּקֵא אֶת־יוֹנָה אֶל־הַיַּבָּשָׁה׃",
+      "transliterationPtBr": "vayomer YHWH ladag vayaqe et-Yonah el-hayabashah",
+      "directTranslation": "Então YHWH falou ao peixe, e ele vomitou Jonas na terra seca.",
+      "traditionalText": "Falou, pois, o Senhor ao peixe, e este vomitou a Jonas na terra seca."
+    }
+  ],
+  "bibliography": [
+    { "sourceId": "oshb-wlc", "locator": "Jonah 2:2-11 (MT)" },
+    { "sourceId": "almeida-1911", "locator": "Jn 2:1-10" },
+    { "sourceId": "sasson-1990", "locator": "Jonah 2" },
+    { "sourceId": "trible-1994", "locator": "pp. 156-174" },
+    { "sourceId": "simon-1999", "locator": "Jonah 2" }
+  ]
+}
